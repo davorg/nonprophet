@@ -1,0 +1,48 @@
+{
+   "caption" : "Jesus closely fits Psalm 35’s wrongfully accused sufferer. But hostile witnesses are a recurring injustice, and Matthew never identifies this verse as a specific forecast.",
+   "claim_id" : "prophecy-100",
+   "editorial_status" : "ready_to_publish",
+   "hashtags" : [
+      "#Bible",
+      "#Jesus",
+      "#Prophecy",
+      "#Christianity",
+      "#NonProphet"
+   ],
+   "schema_version" : 1,
+   "slides" : [
+      {
+         "alt_text" : "Editorial slide: Did Psalm 35 predict hostile witnesses? The psalmist faces hostile witnesses and unknown charges. Matthew says leaders sought false testimony against Jesus.",
+         "body" : "The psalmist faces hostile witnesses and unknown charges. Matthew says leaders sought false testimony against Jesus.",
+         "heading" : "Did Psalm 35 predict hostile witnesses?",
+         "type" : "editorial"
+      },
+      {
+         "alt_text" : "The BSB text of Ps 35:11: Hostile witnesses come forward; they make charges I know nothing about.",
+         "body" : "Hostile witnesses come forward; they make charges I know nothing about.",
+         "heading" : "Ps 35:11",
+         "type" : "scripture"
+      },
+      {
+         "alt_text" : "The claimed New Testament fulfilment in Matt 26:59, BSB: Now the chief priests and the whole Sanhedrin were seeking false testimony against Jesus in order to put Him to death.",
+         "body" : "Now the chief priests and the whole Sanhedrin were seeking false testimony against Jesus in order to put Him to death.",
+         "heading" : "Claimed fulfilment · Matt 26:59",
+         "type" : "scripture"
+      },
+      {
+         "alt_text" : "Editorial slide: The courtroom pattern is close Both scenes show a sufferer targeted through hostile evidence. Jesus fits the psalm naturally.",
+         "body" : "Both scenes show a sufferer targeted through hostile evidence. Jesus fits the psalm naturally.",
+         "heading" : "The courtroom pattern is close",
+         "type" : "editorial"
+      },
+      {
+         "alt_text" : "Editorial slide: But the injustice is recurring Hostile witnesses appear in other biblical trials too. Matthew never quotes Psalm 35 or calls the hearing its fulfilment.",
+         "body" : "Hostile witnesses appear in other biblical trials too. Matthew never quotes Psalm 35 or calls the hearing its fulfilment.",
+         "heading" : "But the injustice is recurring",
+         "type" : "editorial"
+      }
+   ],
+   "source_url" : "https://nonprophet.app/claims/prophecy-100/",
+   "title" : "Hostile witnesses come forward",
+   "verdict_category" : "plausible_typology_not_prediction"
+}

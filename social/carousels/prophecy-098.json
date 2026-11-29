@@ -1,0 +1,48 @@
+{
+   "caption" : "Psalm 31 shares the trust-under-pressure theme, but Matthew’s mockers most closely echo Psalm 22:8. The list has attached the taunt to the weaker source.",
+   "claim_id" : "prophecy-098",
+   "editorial_status" : "ready_to_publish",
+   "hashtags" : [
+      "#Bible",
+      "#Jesus",
+      "#Prophecy",
+      "#Christianity",
+      "#NonProphet"
+   ],
+   "schema_version" : 1,
+   "slides" : [
+      {
+         "alt_text" : "Editorial slide: Did Psalm 31 predict this taunt? Psalm 31 says, ‘I trust in You.’ Matthew’s mockers say Jesus trusted God and challenge God to rescue him.",
+         "body" : "Psalm 31 says, ‘I trust in You.’ Matthew’s mockers say Jesus trusted God and challenge God to rescue him.",
+         "heading" : "Did Psalm 31 predict this taunt?",
+         "type" : "editorial"
+      },
+      {
+         "alt_text" : "The BSB text of Ps 31:14-15: But I trust in You, O LORD; I say, “You are my God.”",
+         "body" : "But I trust in You, O LORD; I say, “You are my God.”",
+         "heading" : "Ps 31:14-15",
+         "type" : "scripture"
+      },
+      {
+         "alt_text" : "The claimed New Testament fulfilment in Matt 27:43, BSB: He trusts in God. Let God deliver Him now if He wants Him. For He said, ‘I am the Son of God.’”",
+         "body" : "He trusts in God. Let God deliver Him now if He wants Him. For He said, ‘I am the Son of God.’”",
+         "heading" : "Claimed fulfilment · Matt 27:43",
+         "type" : "scripture"
+      },
+      {
+         "alt_text" : "Editorial slide: The theme does fit Both texts picture trust under deadly pressure. Luke also uses Psalm 31 elsewhere in Jesus’s passion.",
+         "body" : "Both texts picture trust under deadly pressure. Luke also uses Psalm 31 elsewhere in Jesus’s passion.",
+         "heading" : "The theme does fit",
+         "type" : "editorial"
+      },
+      {
+         "alt_text" : "Editorial slide: But Matthew echoes Psalm 22 Psalm 22 has enemies saying this exact kind of taunt. Psalm 31 is the sufferer speaking directly to God.",
+         "body" : "Psalm 22 has enemies saying this exact kind of taunt. Psalm 31 is the sufferer speaking directly to God.",
+         "heading" : "But Matthew echoes Psalm 22",
+         "type" : "editorial"
+      }
+   ],
+   "source_url" : "https://nonprophet.app/claims/prophecy-098/",
+   "title" : "He trusted in God",
+   "verdict_category" : "source_claim_incorrect"
+}

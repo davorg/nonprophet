@@ -1,0 +1,48 @@
+{
+   "caption" : "Psalm 31’s slandered sufferer faces a plot to kill him, much like Jesus in the Gospels. The pattern is plausible; the verse does not uniquely forecast either plot scene.",
+   "claim_id" : "prophecy-097",
+   "editorial_status" : "ready_to_publish",
+   "hashtags" : [
+      "#Bible",
+      "#Jesus",
+      "#Prophecy",
+      "#Christianity",
+      "#NonProphet"
+   ],
+   "schema_version" : 1,
+   "slides" : [
+      {
+         "alt_text" : "Editorial slide: Did Psalm 31 predict the plot to kill Jesus? The psalmist says enemies conspire to take his life. Matthew and John describe leaders plotting Jesus’s death.",
+         "body" : "The psalmist says enemies conspire to take his life. Matthew and John describe leaders plotting Jesus’s death.",
+         "heading" : "Did Psalm 31 predict the plot to kill Jesus?",
+         "type" : "editorial"
+      },
+      {
+         "alt_text" : "The BSB text of Ps 31:13: They conspire against me and plot to take my life.",
+         "body" : "They conspire against me and plot to take my life.",
+         "heading" : "Ps 31:13",
+         "type" : "scripture"
+      },
+      {
+         "alt_text" : "The claimed New Testament fulfilment in Matt 27:1, BSB: When morning came, all the chief priests and elders of the people conspired against Jesus to put Him to death.",
+         "body" : "When morning came, all the chief priests and elders of the people conspired against Jesus to put Him to death.",
+         "heading" : "Claimed fulfilment · Matt 27:1",
+         "type" : "scripture"
+      },
+      {
+         "alt_text" : "Editorial slide: The passion pattern is plausible Psalm 31 joins slander, a death plot and trust in God. Luke also gives part of this psalm to Jesus.",
+         "body" : "Psalm 31 joins slander, a death plot and trust in God. Luke also gives part of this psalm to Jesus.",
+         "heading" : "The passion pattern is plausible",
+         "type" : "editorial"
+      },
+      {
+         "alt_text" : "Editorial slide: But death plots are not unique The psalm describes its own speaker’s crisis. Neither Gospel quotes this verse or presents the plot as its fulfilment.",
+         "body" : "The psalm describes its own speaker’s crisis. Neither Gospel quotes this verse or presents the plot as its fulfilment.",
+         "heading" : "But death plots are not unique",
+         "type" : "editorial"
+      }
+   ],
+   "source_url" : "https://nonprophet.app/claims/prophecy-097/",
+   "title" : "They plot to take my life",
+   "verdict_category" : "plausible_typology_not_prediction"
+}

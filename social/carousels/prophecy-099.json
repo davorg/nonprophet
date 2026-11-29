@@ -1,0 +1,48 @@
+{
+   "caption" : "John explicitly calls Jesus’s unbroken bones fulfilled Scripture. Psalm 34 and the Passover rules both fit—making this strong typology with an unresolved source.",
+   "claim_id" : "prophecy-099",
+   "editorial_status" : "ready_to_publish",
+   "hashtags" : [
+      "#Bible",
+      "#Jesus",
+      "#Prophecy",
+      "#Christianity",
+      "#NonProphet"
+   ],
+   "schema_version" : 1,
+   "slides" : [
+      {
+         "alt_text" : "Editorial slide: John says Scripture was fulfilled Psalm 34 says not one bone of the righteous sufferer is broken. John says Jesus’s legs were left intact.",
+         "body" : "Psalm 34 says not one bone of the righteous sufferer is broken. John says Jesus’s legs were left intact.",
+         "heading" : "John says Scripture was fulfilled",
+         "type" : "editorial"
+      },
+      {
+         "alt_text" : "The BSB text of Ps 34:20: He protects all his bones; not one of them will be broken.",
+         "body" : "He protects all his bones; not one of them will be broken.",
+         "heading" : "Ps 34:20",
+         "type" : "scripture"
+      },
+      {
+         "alt_text" : "The claimed New Testament fulfilment in Jn 19:31–36, BSB: When they came to Jesus and saw that He was already dead, they did not break His legs … These things happened so that the Scripture would be fulfilled: ‘Not one of His bones will be broken.’",
+         "body" : "When they came to Jesus and saw that He was already dead, they did not break His legs … These things happened so that the Scripture would be fulfilled: ‘Not one of His bones will be broken.’",
+         "heading" : "Claimed fulfilment · Jn 19:31–36",
+         "type" : "scripture"
+      },
+      {
+         "alt_text" : "Editorial slide: John makes the link explicit He highlights the unbroken legs and calls them fulfilment. Passover rules about unbroken bones deepen the case.",
+         "body" : "He highlights the unbroken legs and calls them fulfilment. Passover rules about unbroken bones deepen the case.",
+         "heading" : "John makes the link explicit",
+         "type" : "editorial"
+      },
+      {
+         "alt_text" : "Editorial slide: But which Scripture did John mean? Psalm 34 and the Passover rules both fit. John may combine them, but neither identifies Jesus in advance.",
+         "body" : "Psalm 34 and the Passover rules both fit. John may combine them, but neither identifies Jesus in advance.",
+         "heading" : "But which Scripture did John mean?",
+         "type" : "editorial"
+      }
+   ],
+   "source_url" : "https://nonprophet.app/claims/prophecy-099/",
+   "title" : "Not one bone broken",
+   "verdict_category" : "plausible_typology_not_prediction"
+}

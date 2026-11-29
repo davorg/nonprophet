@@ -1,0 +1,48 @@
+{
+   "caption" : "Jesus fits Psalm 31’s picture of a righteous sufferer abandoned by friends. Mark’s arrest scene is meaningful typology, but the psalm does not distinctly predict it.",
+   "claim_id" : "prophecy-096",
+   "editorial_status" : "ready_to_publish",
+   "hashtags" : [
+      "#Bible",
+      "#Jesus",
+      "#Prophecy",
+      "#Christianity",
+      "#NonProphet"
+   ],
+   "schema_version" : 1,
+   "slides" : [
+      {
+         "alt_text" : "Editorial slide: Did Psalm 31 predict the disciples fleeing? The psalmist says his friends avoid him. Mark says every disciple deserted Jesus and fled.",
+         "body" : "The psalmist says his friends avoid him. Mark says every disciple deserted Jesus and fled.",
+         "heading" : "Did Psalm 31 predict the disciples fleeing?",
+         "type" : "editorial"
+      },
+      {
+         "alt_text" : "The BSB text of Ps 31:11: I am dreaded by my friends—they flee when they see me on the street.",
+         "body" : "I am dreaded by my friends—they flee when they see me on the street.",
+         "heading" : "Ps 31:11",
+         "type" : "scripture"
+      },
+      {
+         "alt_text" : "The claimed New Testament fulfilment in Mk 14:50, BSB: Then everyone deserted Him and fled.",
+         "body" : "Then everyone deserted Him and fled.",
+         "heading" : "Claimed fulfilment · Mk 14:50",
+         "type" : "scripture"
+      },
+      {
+         "alt_text" : "Editorial slide: The wider pattern fits Luke also uses Psalm 31 in Jesus’s final prayer. Christians can see Jesus as its abandoned righteous sufferer.",
+         "body" : "Luke also uses Psalm 31 in Jesus’s final prayer. Christians can see Jesus as its abandoned righteous sufferer.",
+         "heading" : "The wider pattern fits",
+         "type" : "editorial"
+      },
+      {
+         "alt_text" : "Editorial slide: But the match is broad The psalm describes friends avoiding someone in public. Mark describes disciples fleeing an arrest and never cites this verse.",
+         "body" : "The psalm describes friends avoiding someone in public. Mark describes disciples fleeing an arrest and never cites this verse.",
+         "heading" : "But the match is broad",
+         "type" : "editorial"
+      }
+   ],
+   "source_url" : "https://nonprophet.app/claims/prophecy-096/",
+   "title" : "Friends flee the sufferer",
+   "verdict_category" : "plausible_typology_not_prediction"
+}
