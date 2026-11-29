@@ -1,0 +1,48 @@
+{
+   "caption" : "Luke clearly gives Psalm 31’s prayer to Jesus as his final words. That is powerful scriptural interpretation—but quotation does not make the original prayer a prediction.",
+   "claim_id" : "prophecy-095",
+   "editorial_status" : "ready_to_publish",
+   "hashtags" : [
+      "#Bible",
+      "#Jesus",
+      "#Prophecy",
+      "#Christianity",
+      "#NonProphet"
+   ],
+   "schema_version" : 1,
+   "slides" : [
+      {
+         "alt_text" : "Editorial slide: Did Psalm 31 predict Jesus’s final prayer? Jesus dies saying, ‘Father, into Your hands I commit My Spirit’—a clear quotation of Psalm 31’s first clause.",
+         "body" : "Jesus dies saying, ‘Father, into Your hands I commit My Spirit’—a clear quotation of Psalm 31’s first clause.",
+         "heading" : "Did Psalm 31 predict Jesus’s final prayer?",
+         "type" : "editorial"
+      },
+      {
+         "alt_text" : "The BSB text of Ps 31:5: Into Your hands I commit my spirit; You have redeemed me, O LORD, God of truth.",
+         "body" : "Into Your hands I commit my spirit; You have redeemed me, O LORD, God of truth.",
+         "heading" : "Ps 31:5",
+         "type" : "scripture"
+      },
+      {
+         "alt_text" : "The claimed New Testament fulfilment in Lk 23:46, BSB: Then Jesus called out in a loud voice, “Father, into Your hands I commit My Spirit.” And when He had said this, He breathed His last.",
+         "body" : "Then Jesus called out in a loud voice, “Father, into Your hands I commit My Spirit.” And when He had said this, He breathed His last.",
+         "heading" : "Claimed fulfilment · Lk 23:46",
+         "type" : "scripture"
+      },
+      {
+         "alt_text" : "Editorial slide: The verbal link is clear The psalm became a prayer of trust for persecuted righteous people. Luke presents Jesus in that tradition.",
+         "body" : "The psalm became a prayer of trust for persecuted righteous people. Luke presents Jesus in that tradition.",
+         "heading" : "The verbal link is clear",
+         "type" : "editorial"
+      },
+      {
+         "alt_text" : "Editorial slide: Quotation is not the same as prediction The psalm asks for rescue and never says a future Messiah will repeat it. Luke gives an old prayer a new setting.",
+         "body" : "The psalm asks for rescue and never says a future Messiah will repeat it. Luke gives an old prayer a new setting.",
+         "heading" : "Quotation is not the same as prediction",
+         "type" : "editorial"
+      }
+   ],
+   "source_url" : "https://nonprophet.app/claims/prophecy-095/",
+   "title" : "Into Your hands I commit My Spirit",
+   "verdict_category" : "retrospective_rereading"
+}

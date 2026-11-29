@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "claim_id": "prophecy-091",
+  "status": "ready_to_publish",
+  "claim": {
+    "precise": "Psalm 22:31 predicted Jesus's final words, ‘It is finished,’ in John 19:30 and the completion of his once-for-all sacrifice described in Hebrews 10.",
+    "type": "verbal_allusion_and_canonical_theology",
+    "scope_notes": "The Hebrew conclusion can be rendered ‘he has done it’ and, less commonly, ‘it is done.’ John uses a different Greek verb and does not identify Psalm 22:31 as the source of Jesus's words."
+  },
+  "context": {
+    "summary": "Psalm 22 ends with future generations proclaiming what God has done for the rescued sufferer. John presents Jesus's death as the completion of the work given him by the Father, while Hebrews describes his sacrifice as sufficient once for all.",
+    "shared_context_id": "psalms-22-31"
+  },
+  "strongest_case": {
+    "summary": "Psalm 22 already shapes John's passion scene, and its final Hebrew word can be understood impersonally as ‘it is done.’ On this reading Jesus closes his life with the psalm's closing thought, while Hebrews explains the completed saving work the saying announces.",
+    "reasoning": [
+      "John has explicitly quoted Psalm 22:18 six verses earlier.",
+      "A defensible grammatical reading of the psalm's final verb is ‘it is done.’",
+      "John and Hebrews both present Jesus's death as completing a unique saving work."
+    ],
+    "source_ids": ["src-banks-scripture-memory", "src-janowski-ps22", "src-bsb-v59"]
+  },
+  "critical_case": {
+    "summary": "The usual sense of Psalm 22:31 is that later generations proclaim what God has done, namely the deliverance celebrated in the psalm. John uses tetelestai, not a quotation of the psalm's Hebrew or Greek wording, and his own Gospel repeatedly speaks of Jesus finishing the Father's work. Hebrews supplies a compatible theology but never connects it to Psalm 22:31.",
+    "reasoning": [
+      "The subject and referent in the psalm are supplied by its proclamation-and-deliverance context.",
+      "John gives no fulfilment formula or citation for the final saying.",
+      "A related Johannine completion theme occurs before the crucifixion.",
+      "Hebrews does not cite this psalm verse."
+    ],
+    "source_ids": ["src-keith-last-words", "src-janowski-ps22", "src-bsb-v59"]
+  },
+  "textual_issues": [
+    {
+      "issue": "The Hebrew final verb is third-person masculine singular, normally ‘he has done [it].’ An impersonal passive sense, ‘it is done,’ is grammatically proposed by some Christian interpreters but is not the only or usual contextual rendering.",
+      "significance": "The alleged verbal prediction is much stronger in the minority impersonal rendering than in the standard subject-based translation."
+    }
+  ],
+  "verdict": {
+    "category": "depends_on_disputed_text_or_translation",
+    "summary": "The whole-psalm connection is possible, especially within John's Psalm 22-rich passion account. The exact final-words claim depends on a disputed rendering and an allusion John never marks.",
+    "confidence": "medium_high"
+  },
+  "sources": [
+    {
+      "id": "src-banks-scripture-memory",
+      "tier": 2,
+      "stance": "supportive",
+      "type": "journal_article",
+      "title": "Scripture in Memory: Jesus as a Model for Spiritual Formation",
+      "author": "Robert H. Banks",
+      "publisher": "Journal of the Adventist Theological Society 13/2",
+      "url": "https://www.andrews.edu/library/car/cardigital/Periodicals/Journal_of_the_Adventist_Theological_Society/2002/2002_02.pdf",
+      "locator": "pp. 132–135, especially pp. 133–134 and n. 8",
+      "accessed": "2026-11-29",
+      "checked": true,
+      "notes": "Explicitly argues that John 19:30 quotes Psalm 22:31 and defends the impersonal rendering ‘It is done.’"
+    },
+    {
+      "id": "src-keith-last-words",
+      "tier": 2,
+      "stance": "critical",
+      "type": "reference_article",
+      "title": "Last Words of Jesus",
+      "author": "Chris Keith",
+      "publisher": "Encyclopedia of the Bible and Its Reception",
+      "url": "https://s3.amazonaws.com/5mt.bf.org/2021/10/ebr.mainlemma_Last-Words-of-Jesus.pdf",
+      "locator": "discussion of John 19:28–30",
+      "accessed": "2026-11-29",
+      "checked": true,
+      "notes": "Says John's last words are not those of a psalm and relates them to completing the Father's work in John 4:34 and 17:4."
+    },
+    {
+      "id": "src-janowski-ps22",
+      "tier": 2,
+      "stance": "both",
+      "type": "book_chapter",
+      "title": "From Death to Life: Psalm 22",
+      "author": "Bernd Janowski",
+      "publisher": "Arguing with God",
+      "url": "https://discere.pusc.it/pluginfile.php/131064/mod_folder/content/0/3.4.%20Sal%2022_Janowski%2C%20Arguing%20with%20God%2C%202013%2C%20pp.%20322-346.pdf?forcedownload=1",
+      "locator": "the concluding proclamation in Psalm 22:27–31",
+      "accessed": "2026-11-29",
+      "checked": true,
+      "notes": "Places the final declaration within the rescued speaker's widening community of praise."
+    },
+    {
+      "id": "src-bsb-v59",
+      "tier": 1,
+      "stance": "primary_text",
+      "type": "biblical_text",
+      "title": "Berean Standard Bible v5.9",
+      "author": "BSB Publishing",
+      "publisher": "BSB Publishing",
+      "url": "https://github.com/BSB-publishing/bsb2usfm/releases/tag/v5.9",
+      "locator": "Psalm 22:27–31; John 4:34; 17:4; 19:28–30; Hebrews 10:10–18",
+      "accessed": "2026-11-29",
+      "checked": true,
+      "notes": "Wording and immediate contexts checked locally."
+    }
+  ],
+  "reviews": [{
+    "reviewer": "adversarial_llm", "model": "GPT-6.2 Astra", "date": "2026-11-29", "prompt_version": "2",
+    "prompt_path": "editorial/review-prompts/prophecy-091-adversarial-2026-11-29.md", "raw_output_path": "editorial/reviews/prophecy-091-adversarial-2026-11-29-raw.md",
+    "objections": [
+      {"objection": "The draft blurred a possible Johannine echo, an exact-word prediction and Hebrews' sacrificial theology.", "disposition": "accepted", "reason": "The final copy separates those claims and treats only the possible echo as open."},
+      {"objection": "The claim that John uses the same verb elsewhere was unsupported and likely inaccurate.", "disposition": "accepted", "reason": "The wording now refers only to a related completion theme."},
+      {"objection": "Broad claims about scholars and translations rested on one advocate and insufficient evidence.", "disposition": "accepted", "reason": "The final copy attributes the reading narrowly and describes the contextual reading without counting translations."}
+    ]
+  }],
+  "human_review": {"required": false, "questions": []},
+  "publication_copy": {
+    "title": "‘He has done it’ and ‘It is finished’",
+    "scripture_excerpt": "They will come and proclaim His righteousness to a people yet unborn—all that He has done.",
+    "website": {
+      "description": "Did Psalm 22 predict Jesus saying ‘It is finished’ on the cross?",
+      "summary": "The proposed link is possible, but it depends heavily on how the psalm's final Hebrew verb is translated.",
+      "christian_case": "John has already used Psalm 22 in the crucifixion story. One scholarly advocate translates the psalm's final words as ‘It is done,’ making Jesus's ‘It is finished’ sound like a deliberate closing echo.",
+      "critical_case": "In context, later generations proclaim what God ‘has done.’ John uses different wording and elsewhere develops the theme of Jesus completing the work his Father gave him.",
+      "verdict_label": "Possible allusion, disputed wording",
+      "verdict": "Psalm 22 may contribute to John's scene, but the claim of a predicted final saying depends on a contested translation and an unmarked verbal link."
+    },
+    "carousel": [
+      {"heading": "Did Psalm 22 predict ‘It is finished’?", "body": "Psalm 22 ends with what God ‘has done.’ John says Jesus's final words were ‘It is finished.’"},
+      {"heading": "The whole-psalm case is real", "body": "John has already quoted Psalm 22. The final Hebrew verb can sometimes be translated impersonally: ‘It is done.’"},
+      {"heading": "But the wording is disputed", "body": "The usual reading is ‘what God has done.’ John does not cite this verse and explains completion through Jesus finishing the Father's work."}
+    ]
+  }
+}

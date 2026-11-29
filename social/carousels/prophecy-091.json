@@ -1,0 +1,48 @@
+{
+   "caption" : "‘It is finished’ may echo Psalm 22’s ending, especially in John’s Psalm-rich crucifixion scene. But the exact link depends on disputed wording that John never identifies.",
+   "claim_id" : "prophecy-091",
+   "editorial_status" : "ready_to_publish",
+   "hashtags" : [
+      "#Bible",
+      "#Jesus",
+      "#Prophecy",
+      "#Christianity",
+      "#NonProphet"
+   ],
+   "schema_version" : 1,
+   "slides" : [
+      {
+         "alt_text" : "Editorial slide: Did Psalm 22 predict ‘It is finished’? Psalm 22 ends with what God ‘has done.’ John says Jesus’s final words were ‘It is finished.’",
+         "body" : "Psalm 22 ends with what God ‘has done.’ John says Jesus’s final words were ‘It is finished.’",
+         "heading" : "Did Psalm 22 predict ‘It is finished’?",
+         "type" : "editorial"
+      },
+      {
+         "alt_text" : "The BSB text of Ps 22:31: They will come and proclaim His righteousness to a people yet unborn—all that He has done.",
+         "body" : "They will come and proclaim His righteousness to a people yet unborn—all that He has done.",
+         "heading" : "Ps 22:31",
+         "type" : "scripture"
+      },
+      {
+         "alt_text" : "The claimed New Testament fulfilment in Jn 19:30, BSB: When Jesus had received the sour wine, He said, “It is finished.” And bowing His head, He yielded up His spirit.",
+         "body" : "When Jesus had received the sour wine, He said, “It is finished.” And bowing His head, He yielded up His spirit.",
+         "heading" : "Claimed fulfilment · Jn 19:30",
+         "type" : "scripture"
+      },
+      {
+         "alt_text" : "Editorial slide: The whole-psalm case is real John has already quoted Psalm 22. Its final Hebrew verb can sometimes be read impersonally: ‘It is done.’",
+         "body" : "John has already quoted Psalm 22. Its final Hebrew verb can sometimes be read impersonally: ‘It is done.’",
+         "heading" : "The whole-psalm case is real",
+         "type" : "editorial"
+      },
+      {
+         "alt_text" : "Editorial slide: But the wording is disputed In context, later generations proclaim what God has done. John never identifies this verse as Jesus’s source.",
+         "body" : "In context, later generations proclaim what God has done. John never identifies this verse as Jesus’s source.",
+         "heading" : "But the wording is disputed",
+         "type" : "editorial"
+      }
+   ],
+   "source_url" : "https://nonprophet.app/claims/prophecy-091/",
+   "title" : "‘He has done it’ and ‘It is finished’",
+   "verdict_category" : "depends_on_disputed_text_or_translation"
+}

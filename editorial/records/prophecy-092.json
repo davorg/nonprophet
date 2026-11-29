@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "claim_id": "prophecy-092",
+  "status": "ready_to_publish",
+  "claim": {
+    "precise": "Psalm 23:1 predicted Jesus's claim to be the Good Shepherd in John 10:11 and the Shepherd of souls in 1 Peter 2:25.",
+    "type": "christological_identification_and_typology",
+    "scope_notes": "Psalm 23 identifies the LORD as the psalmist's shepherd. John and 1 Peter call Jesus a shepherd but do not quote Psalm 23:1."
+  },
+  "context": {
+    "summary": "Psalm 23 is a song of personal trust in the LORD's guidance and protection. John presents Jesus as the good shepherd who dies for his sheep; 1 Peter combines shepherd language with a direct quotation from Isaiah 53:6.",
+    "shared_context_id": "psalms-22-31"
+  },
+  "strongest_case": {
+    "summary": "The biblical shepherd theme develops from the LORD as shepherd through promises that God will shepherd his people and raise a Davidic shepherd. Jesus's self-identification as the Good Shepherd, his sacrificial care and his gathering of sheep can therefore be read as embodying the divine shepherd of Psalm 23.",
+    "reasoning": [
+      "Psalm 23 gives the shepherd role directly to the LORD.",
+      "John 10 makes Jesus the uniquely good, self-sacrificing shepherd.",
+      "A substantial biblical tradition connects divine and Davidic shepherd imagery."
+    ],
+    "source_ids": ["src-bailey-good-shepherd", "src-jacobson-ps23", "src-bsb-v59"]
+  },
+  "critical_case": {
+    "summary": "Psalm 23 describes the psalmist's present relationship with God and makes no future prediction. John 10 draws especially on the wider shepherd tradition, including Ezekiel 34, while 1 Peter 2:25 directly signals Isaiah 53:6. The Christian identification is theologically rich but is not a forecast uniquely pointing to Jesus.",
+    "reasoning": [
+      "The psalm uses habitual, present trust language rather than prediction.",
+      "Neither New Testament passage cites Psalm 23.",
+      "Other Old Testament shepherd passages supply closer messianic and communal backgrounds."
+    ],
+    "source_ids": ["src-bailey-good-shepherd", "src-jacobson-ps23", "src-bsb-v59"]
+  },
+  "textual_issues": [],
+  "verdict": {
+    "category": "plausible_typology_not_prediction",
+    "summary": "Jesus meaningfully embodies the Bible's divine and Davidic shepherd theme. Psalm 23:1 itself is a confession about the LORD, not an advance prediction of Jesus's later saying.",
+    "confidence": "high"
+  },
+  "sources": [
+    {
+      "id": "src-bailey-good-shepherd",
+      "tier": 2,
+      "stance": "supportive",
+      "type": "academic_book_review",
+      "title": "The Good Shepherd: A Thousand-Year Journey from Psalm 23 to the New Testament",
+      "author": "Kenneth E. Bailey; review by Silviu Tatu",
+      "publisher": "Themelios 40/2",
+      "url": "https://www.thegospelcoalition.org/themelios/review/the-good-shepherd-thousand-year-journey-from-psalm-23-to-the-new-testament/",
+      "locator": "review summary of Psalm 23, John 10 and the wider shepherd tradition",
+      "accessed": "2026-11-29",
+      "checked": true,
+      "notes": "Documents a close thematic trajectory from God as shepherd to New Testament shepherd texts while noting intervening Jeremiah, Ezekiel and Zechariah traditions."
+    },
+    {
+      "id": "src-jacobson-ps23",
+      "tier": 2,
+      "stance": "both",
+      "type": "academic_commentary",
+      "title": "Commentary on Psalm 23",
+      "author": "Rolf A. Jacobson",
+      "publisher": "Working Preacher, Luther Seminary",
+      "url": "https://www.workingpreacher.org/commentaries/revised-common-lectionary/ordinary-16-2/commentary-on-psalm-23-26",
+      "locator": "Psalm 23:1 and biblical shepherd imagery",
+      "accessed": "2026-11-29",
+      "checked": true,
+      "notes": "Reads the psalm as trust in the LORD and locates its image within a wider biblical shepherd tradition."
+    },
+    {
+      "id": "src-bsb-v59",
+      "tier": 1,
+      "stance": "primary_text",
+      "type": "biblical_text",
+      "title": "Berean Standard Bible v5.9",
+      "author": "BSB Publishing",
+      "publisher": "BSB Publishing",
+      "url": "https://github.com/BSB-publishing/bsb2usfm/releases/tag/v5.9",
+      "locator": "Psalm 23; Ezekiel 34:11–24; John 10:1–18; 1 Peter 2:21–25",
+      "accessed": "2026-11-29",
+      "checked": true,
+      "notes": "Speakers, notes and immediate contexts checked locally."
+    }
+  ],
+  "reviews": [{
+    "reviewer": "adversarial_llm", "model": "GPT-6.2 Astra", "date": "2026-11-29", "prompt_version": "2",
+    "prompt_path": "editorial/review-prompts/prophecy-092-adversarial-2026-11-29.md", "raw_output_path": "editorial/reviews/prophecy-092-adversarial-2026-11-29-raw.md",
+    "objections": [
+      {"objection": "The seed may intend typological identification rather than a forecast of Jesus's exact saying.", "disposition": "accepted", "reason": "The final assessment affirms the identification while rejecting only the predictive claim."},
+      {"objection": "Ezekiel's one promised Davidic shepherd provides the closest specific canonical bridge to John 10.", "disposition": "accepted", "reason": "The strongest case and public copy now identify Ezekiel's singular promise."},
+      {"objection": "‘Psalm 23 predicts nothing’ was too broad and dismissive.", "disposition": "accepted", "reason": "The heading now says only that Psalm 23 is not itself a prediction."}
+    ]
+  }],
+  "human_review": {"required": false, "questions": []},
+  "publication_copy": {
+    "title": "The LORD is my shepherd",
+    "scripture_excerpt": "The LORD is my shepherd; I shall not want.",
+    "website": {
+      "description": "Did Psalm 23 predict Jesus calling himself the Good Shepherd?",
+      "summary": "Jesus strongly fits the Bible's shepherd theme, but Psalm 23 is not phrased as a prediction.",
+      "christian_case": "Psalm 23 gives the shepherd role to God. Jesus calls himself the Good Shepherd who gives his life for the sheep, making the divine connection especially powerful.",
+      "critical_case": "Psalm 23 describes God's present care for its speaker. John develops a much wider shepherd tradition, and neither John nor 1 Peter says this verse predicted Jesus.",
+      "verdict_label": "Strong typology, not a forecast",
+      "verdict": "Jesus can meaningfully embody the divine shepherd image. Psalm 23:1 itself does not announce that a future person will make this claim."
+    },
+    "carousel": [
+      {"heading": "Did Psalm 23 predict the Good Shepherd?", "body": "Psalm 23 calls the LORD its shepherd. Jesus later calls himself the Good Shepherd who dies for his sheep."},
+      {"heading": "The Christian connection is strong", "body": "Ezekiel promises one Davidic shepherd for God's flock. Jesus gathers that promise and God's own shepherding around himself."},
+      {"heading": "But Psalm 23 is not a prediction", "body": "It is a present statement of trust in God. John gives the image a new focus in Jesus rather than reporting a forecast coming true."}
+    ]
+  }
+}

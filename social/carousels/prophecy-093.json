@@ -1,0 +1,48 @@
+{
+   "caption" : "Christians have long read Psalm 24 as an ascension psalm. But verse 3 asks who may approach God’s sanctuary; it does not forecast the event in Acts.",
+   "claim_id" : "prophecy-093",
+   "editorial_status" : "ready_to_publish",
+   "hashtags" : [
+      "#Bible",
+      "#Jesus",
+      "#Prophecy",
+      "#Christianity",
+      "#NonProphet"
+   ],
+   "schema_version" : 1,
+   "slides" : [
+      {
+         "alt_text" : "Editorial slide: Did Psalm 24 predict Jesus’s ascension? The psalm asks who may ascend the LORD’s hill. Acts says Jesus was taken into heaven.",
+         "body" : "The psalm asks who may ascend the LORD’s hill. Acts says Jesus was taken into heaven.",
+         "heading" : "Did Psalm 24 predict Jesus’s ascension?",
+         "type" : "editorial"
+      },
+      {
+         "alt_text" : "The BSB text of Ps 24:3: Who may ascend the hill of the LORD? Who may stand in His holy place?",
+         "body" : "Who may ascend the hill of the LORD? Who may stand in His holy place?",
+         "heading" : "Ps 24:3",
+         "type" : "scripture"
+      },
+      {
+         "alt_text" : "The claimed New Testament fulfilment in Acts 1:9–11, BSB: They watched as He was taken up, and a cloud hid Him from their sight … This same Jesus, who has been taken from you into heaven, will come back.",
+         "body" : "They watched as He was taken up, and a cloud hid Him from their sight … This same Jesus, who has been taken from you into heaven, will come back.",
+         "heading" : "Claimed fulfilment · Acts 1:9–11",
+         "type" : "scripture"
+      },
+      {
+         "alt_text" : "Editorial slide: Christians made this link very early Justin Martyr read the King of Glory entering the gates as Christ ascending into heaven.",
+         "body" : "Justin Martyr read the King of Glory entering the gates as Christ ascending into heaven.",
+         "heading" : "Christians made this link very early",
+         "type" : "editorial"
+      },
+      {
+         "alt_text" : "Editorial slide: But verse 3 means the sanctuary Verse 4 answers: clean hands and a pure heart. It is about worship, not Acts.",
+         "body" : "Verse 4 answers: clean hands and a pure heart. It is about worship, not Acts.",
+         "heading" : "But verse 3 means the sanctuary",
+         "type" : "editorial"
+      }
+   ],
+   "source_url" : "https://nonprophet.app/claims/prophecy-093/",
+   "title" : "Who may ascend the LORD's hill?",
+   "verdict_category" : "plausible_typology_not_prediction"
+}

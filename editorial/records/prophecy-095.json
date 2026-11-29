@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "claim_id": "prophecy-095",
+  "status": "ready_to_publish",
+  "claim": {
+    "precise": "Psalm 31:5 predicted Jesus's final prayer, ‘Into Your hands I commit My Spirit,’ quoted in Luke 23:46.",
+    "type": "explicit_quotation_and_righteous_sufferer_typology",
+    "scope_notes": "Luke clearly quotes the psalm and adds ‘Father.’ The question is whether the earlier prayer predicted these future words or was appropriated to portray Jesus as the trusting righteous sufferer."
+  },
+  "context": {
+    "summary": "Psalm 31 is a prayer of trust amid persecution and danger; its speaker entrusts his life to the faithful God who has redeemed him and continues praying for deliverance. Luke gives the opening half of verse 5 to Jesus as his final prayer and omits the statement about having been redeemed.",
+    "shared_context_id": "psalms-22-31"
+  },
+  "strongest_case": {
+    "summary": "The quotation of the first clause is clear and deliberate. Scholarship places Psalm 31:5 within an early Jewish tradition of persecuted righteous people entrusting their souls to God at death, and Luke portrays Jesus as that righteous sufferer. The whole psalm's opposition, trust and hoped-for vindication deepen the fit.",
+    "reasoning": [
+      "Luke unmistakably quotes Psalm 31:5.",
+      "The verse already had associations with a persecuted righteous person's death.",
+      "Luke's passion repeatedly emphasizes Jesus's innocence, trust and vindication."
+    ],
+    "source_ids": ["src-dochhorn-ps31", "src-workingpreacher-ps31", "src-bsb-v59"]
+  },
+  "critical_case": {
+    "summary": "Psalm 31 records a reusable prayer spoken by someone seeking rescue; it does not announce that a future Messiah will repeat it. Luke adapts the line by adding ‘Father’ and omitting the completed-redemption clause, fitting it to his portrait of Jesus. This is strong scriptural characterization and reception, not independently identifiable advance prediction.",
+    "reasoning": [
+      "The psalm's speaker expects continuing life and deliverance from enemies.",
+      "A widely used righteous-death prayer can be applied without being predictive.",
+      "Luke's clear reuse establishes literary dependence, not the original genre or referent."
+    ],
+    "source_ids": ["src-dochhorn-ps31", "src-workingpreacher-ps31", "src-bsb-v59"]
+  },
+  "textual_issues": [
+    {
+      "issue": "Luke adds ‘Father’ and quotes only the entrusting clause, omitting ‘You have redeemed me, O LORD, God of truth.’",
+      "significance": "Luke shapes the clause as an address to the Father and uses the portion relevant to entrusting one's life."
+    }
+  ],
+  "verdict": {
+    "category": "retrospective_rereading",
+    "summary": "Luke's quotation is certain and the righteous-sufferer fit is profound. The psalm supplied a prayer for Jesus's death scene rather than a prediction that uniquely identified his future last words.",
+    "confidence": "high"
+  },
+  "sources": [
+    {
+      "id": "src-dochhorn-ps31",
+      "tier": 2,
+      "stance": "both",
+      "type": "peer_reviewed_journal_article",
+      "title": "‘Father, into your hands I commit my spirit’: Luke 23:46 and the reception of Psalm 31:6 in early Judaism and Christianity",
+      "author": "Jan Dochhorn",
+      "publisher": "Early Christianity 2",
+      "url": "https://www.mohrsiebeck.com/en/article/vater-in-deine-haende-uebergebe-ich-meinen-geist-das-kreuzeswort-jesu-in-lk-2346-und-die-rezeption-von-ps-316-im-fruehen-judentum-und-christentum-101628186870311798825277/",
+      "locator": "pp. 468–491; abstract and reception analysis",
+      "accessed": "2026-11-29",
+      "checked": true,
+      "notes": "Argues that the verse was widely associated in early Judaism with persecuted righteous people entrusting their souls to God at death."
+    },
+    {
+      "id": "src-workingpreacher-ps31",
+      "tier": 2,
+      "stance": "both",
+      "type": "academic_commentary",
+      "title": "Commentary on Psalm 31:1–5, 15–16",
+      "author": "Rolf A. Jacobson",
+      "publisher": "Working Preacher, Luther Seminary",
+      "url": "https://www.workingpreacher.org/commentaries/revised-common-lectionary/fifth-sunday-of-easter/commentary-on-psalm-311-5-15-16-2",
+      "locator": "Psalm 31:5 and Luke 23:46",
+      "accessed": "2026-11-29",
+      "checked": true,
+      "notes": "Situates the quotation within the psalm's opposition, trust and appeal for deliverance."
+    },
+    {
+      "id": "src-bsb-v59",
+      "tier": 1,
+      "stance": "primary_text",
+      "type": "biblical_text",
+      "title": "Berean Standard Bible v5.9",
+      "author": "BSB Publishing",
+      "publisher": "BSB Publishing",
+      "url": "https://github.com/BSB-publishing/bsb2usfm/releases/tag/v5.9",
+      "locator": "Psalm 31; Luke 23:44–47",
+      "accessed": "2026-11-29",
+      "checked": true,
+      "notes": "Exact quotation, omitted clause and surrounding contexts checked locally."
+    }
+  ],
+  "reviews": [{
+    "reviewer": "adversarial_llm", "model": "GPT-6.2 Astra", "date": "2026-11-29", "prompt_version": "2",
+    "prompt_path": "editorial/review-prompts/prophecy-095-adversarial-2026-11-29.md", "raw_output_path": "editorial/reviews/prophecy-095-adversarial-2026-11-29-raw.md",
+    "objections": [
+      {"objection": "Calling Luke's wording exact ignored his addition of ‘Father’ and his use of only the first clause.", "disposition": "accepted", "reason": "The final copy calls it a clear quotation of the first clause."},
+      {"objection": "The proposed reason for omitting the redemption clause was speculative.", "disposition": "accepted", "reason": "The motive has been removed; the record now describes only what Luke does."},
+      {"objection": "‘Undeniable’ and ‘fullest example’ overstated the evidence and introduced theological judgment.", "disposition": "accepted", "reason": "The public copy uses narrower language about a clear verbal link and Luke's portrayal."}
+    ]
+  }],
+  "human_review": {"required": false, "questions": []},
+  "publication_copy": {
+    "title": "Into Your hands I commit My Spirit",
+    "scripture_excerpt": "Into Your hands I commit my spirit; You have redeemed me, O LORD, God of truth.",
+    "website": {
+      "description": "Did Psalm 31 predict Jesus's final prayer from the cross?",
+      "summary": "Luke certainly quotes the psalm, using it to portray Jesus as the trusting righteous sufferer.",
+      "christian_case": "This is a clear and ancient scriptural connection. Luke places the prayer of a persecuted righteous person on Jesus's lips as he freely entrusts himself to the Father.",
+      "critical_case": "Psalm 31 is a reusable prayer for rescue, not a forecast that someone else will repeat it. Luke adapts it by adding ‘Father’ and leaving out ‘You have redeemed me.’",
+      "verdict_label": "Clear quotation, later application",
+      "verdict": "Luke deliberately interprets Jesus through Psalm 31. That is powerful literary and theological fulfilment, but the earlier prayer did not uniquely predict his last words."
+    },
+    "carousel": [
+      {"heading": "Did Psalm 31 predict Jesus’s final prayer?", "body": "Jesus dies saying, ‘Father, into Your hands I commit My Spirit’—a clear quotation of Psalm 31's first clause."},
+      {"heading": "The verbal link is clear", "body": "The psalm became a prayer of trust for persecuted righteous people. Luke presents Jesus in that tradition."},
+      {"heading": "Quotation is not the same as prediction", "body": "The psalm asks for rescue and never says a future Messiah will repeat it. Luke gives an old prayer a new setting."}
+    ]
+  }
+}

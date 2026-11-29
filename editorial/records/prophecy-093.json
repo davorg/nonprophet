@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "claim_id": "prophecy-093",
+  "status": "ready_to_publish",
+  "claim": {
+    "precise": "Psalm 24:3 predicted Jesus's ascension and exaltation, fulfilled in Acts 1:11 and Philippians 2:9.",
+    "type": "traditional_christological_rereading",
+    "scope_notes": "Early Christians interpreted Psalm 24:7–10 as Christ entering heaven. The inherited item cites verse 3, whose question is answered in verse 4 with the qualifications of a worshipper."
+  },
+  "context": {
+    "summary": "Psalm 24 asks who may ascend the LORD's mountain and stand in the holy place, then answers: the person with clean hands and a pure heart. Its final section celebrates the King of Glory entering through gates. Acts narrates Jesus being taken into heaven; Philippians says God highly exalted him.",
+    "shared_context_id": "psalms-22-31"
+  },
+  "strongest_case": {
+    "summary": "Psalm 24 has an ancient Christian ascension reading: Justin Martyr applied its King-of-Glory entrance in verses 7–10 to Christ rising and ascending into heaven. A whole-psalm Christian reading can see Jesus as the righteous worshipper who is then exalted as Lord.",
+    "reasoning": [
+      "The psalm joins ascent, holiness and the entrance of the glorious king.",
+      "Jesus is presented as sinless and exalted in the New Testament.",
+      "The ascension interpretation is early and historically substantial rather than a modern list-maker's invention."
+    ],
+    "source_ids": ["src-justin-ps24", "src-botha-ps24", "src-bsb-v59"]
+  },
+  "critical_case": {
+    "summary": "Verse 3's ‘ascend’ concerns approach to the LORD's earthly holy place and is answered by the ethical profile in verse 4. The traditional Christian ascension interpretation focuses on verses 7–10, not verse 3. Neither Acts nor Philippians quotes Psalm 24, so the cited verse does not independently predict Jesus's movement into heaven.",
+    "reasoning": [
+      "The mountain and holy place belong to the psalm's worship setting.",
+      "Verse 4 answers verse 3 in general ethical terms.",
+      "Early Christian evidence strengthens the reception history of verses 7–10 but exposes the seed claim's verse mismatch."
+    ],
+    "source_ids": ["src-botha-ps24", "src-justin-ps24", "src-bsb-v59"]
+  },
+  "textual_issues": [],
+  "verdict": {
+    "category": "plausible_typology_not_prediction",
+    "summary": "Psalm 24 became a meaningful Christian ascension psalm, especially its closing gate liturgy. Verse 3 originally asks who qualifies to approach God's holy place and does not predict Jesus's ascension.",
+    "confidence": "high"
+  },
+  "sources": [
+    {
+      "id": "src-justin-ps24",
+      "tier": 2,
+      "stance": "supportive",
+      "type": "early_christian_primary_source",
+      "title": "Dialogue with Trypho",
+      "author": "Justin Martyr",
+      "publisher": "Ante-Nicene Fathers",
+      "url": "https://api-direct.thehistoricfaith.com/en/library/ante-nicene-fathers/apostolic-fathers/dialogue-with-trypho",
+      "locator": "chapters 36 and 85; Psalm 24:7–10",
+      "accessed": "2026-11-29",
+      "checked": true,
+      "notes": "Argues that Psalm 24's King of Glory is Christ risen and ascended; the cited proof text is the gate section rather than verse 3."
+    },
+    {
+      "id": "src-botha-ps24",
+      "tier": 2,
+      "stance": "critical",
+      "type": "journal_article",
+      "title": "Answers Disguised as Questions: Rhetoric and Reasoning in Psalm 24",
+      "author": "Phil J. Botha",
+      "publisher": "Old Testament Essays 22/3",
+      "url": "https://citeseerx.ist.psu.edu/document?doi=4d54e847e5146a67b977af20ac955e07389c0004&repid=rep1&type=pdf",
+      "locator": "pp. 535–553, especially vv. 3–6 and 7–10",
+      "accessed": "2026-11-29",
+      "checked": true,
+      "notes": "Explains verse 3 as a rhetorical worshipper-profile question within a temple-oriented psalm and distinguishes the later gate section."
+    },
+    {
+      "id": "src-bsb-v59",
+      "tier": 1,
+      "stance": "primary_text",
+      "type": "biblical_text",
+      "title": "Berean Standard Bible v5.9",
+      "author": "BSB Publishing",
+      "publisher": "BSB Publishing",
+      "url": "https://github.com/BSB-publishing/bsb2usfm/releases/tag/v5.9",
+      "locator": "Psalm 24; Acts 1:9–11; Philippians 2:6–11",
+      "accessed": "2026-11-29",
+      "checked": true,
+      "notes": "The question, its answer and both New Testament contexts checked locally."
+    }
+  ],
+  "reviews": [{
+    "reviewer": "adversarial_llm", "model": "GPT-6.2 Astra", "date": "2026-11-29", "prompt_version": "2",
+    "prompt_path": "editorial/review-prompts/prophecy-093-adversarial-2026-11-29.md", "raw_output_path": "editorial/reviews/prophecy-093-adversarial-2026-11-29-raw.md",
+    "objections": [
+      {"objection": "The public copy addressed ascent more fully than Philippians' claim about exaltation.", "disposition": "accepted", "reason": "The final case distinguishes movement into heaven from the honour granted to Jesus."},
+      {"objection": "Justin supports a christological reading of verses 7–10, not necessarily verse 3 or a combined figure.", "disposition": "accepted", "reason": "The historical attribution is now restricted to the closing gate scene."},
+      {"objection": "‘Uniquely righteous’ and ‘wrong kind of ascent’ prejudged disputed interpretive steps.", "disposition": "accepted", "reason": "Both formulations have been replaced with neutral, narrower language."}
+    ]
+  }],
+  "human_review": {"required": false, "questions": []},
+  "publication_copy": {
+    "title": "Who may ascend the LORD's hill?",
+    "scripture_excerpt": "Who may ascend the hill of the LORD? Who may stand in His holy place?",
+    "website": {
+      "description": "Did Psalm 24 predict Jesus ascending into heaven?",
+      "summary": "Christians have long read Psalm 24 as an ascension psalm, but the cited verse originally asks about approaching God's sanctuary.",
+      "christian_case": "Justin Martyr read Psalm 24's closing picture of the King of Glory entering the gates as Christ ascending into heaven. A wider Christian reading also sees Jesus as the righteous worshipper who receives supreme honour.",
+      "critical_case": "Verse 4 immediately answers verse 3: the person with clean hands and a pure heart may approach God's holy place. The tradition about Christ mainly uses verses 7–10, and Acts does not cite the psalm.",
+      "verdict_label": "Ancient typology, not direct prediction",
+      "verdict": "Psalm 24 supports a historic Christian picture of Christ entering glory. Verse 3 is not a prediction of the event narrated in Acts."
+    },
+    "carousel": [
+      {"heading": "Did Psalm 24 predict Jesus’s ascension?", "body": "The psalm asks who may ascend the LORD's hill. Acts says Jesus was taken into heaven."},
+      {"heading": "Christians made this link very early", "body": "Justin Martyr read the psalm's King of Glory entering the gates as Christ ascending into heaven."},
+      {"heading": "But verse 3 means the sanctuary", "body": "Verse 4 answers: clean hands and a pure heart. It is about worship, not Acts."}
+    ]
+  }
+}

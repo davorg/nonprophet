@@ -1,0 +1,48 @@
+{
+   "caption" : "Jesus powerfully embodies the Bible’s divine and Davidic shepherd theme. Psalm 23 itself is a statement of trust in God, not a prediction of Jesus’s later words.",
+   "claim_id" : "prophecy-092",
+   "editorial_status" : "ready_to_publish",
+   "hashtags" : [
+      "#Bible",
+      "#Jesus",
+      "#Prophecy",
+      "#Christianity",
+      "#NonProphet"
+   ],
+   "schema_version" : 1,
+   "slides" : [
+      {
+         "alt_text" : "Editorial slide: Did Psalm 23 predict the Good Shepherd? Psalm 23 calls the LORD its shepherd. Jesus later calls himself the Good Shepherd who dies for his sheep.",
+         "body" : "Psalm 23 calls the LORD its shepherd. Jesus later calls himself the Good Shepherd who dies for his sheep.",
+         "heading" : "Did Psalm 23 predict the Good Shepherd?",
+         "type" : "editorial"
+      },
+      {
+         "alt_text" : "The BSB text of Ps 23:1: The LORD is my shepherd; I shall not want.",
+         "body" : "The LORD is my shepherd; I shall not want.",
+         "heading" : "Ps 23:1",
+         "type" : "scripture"
+      },
+      {
+         "alt_text" : "The claimed New Testament fulfilment in Jn 10:11, BSB: I am the good shepherd. The good shepherd lays down His life for the sheep.",
+         "body" : "I am the good shepherd. The good shepherd lays down His life for the sheep.",
+         "heading" : "Claimed fulfilment · Jn 10:11",
+         "type" : "scripture"
+      },
+      {
+         "alt_text" : "Editorial slide: The Christian connection is strong Ezekiel promises one Davidic shepherd for God’s flock. Jesus gathers that promise and God’s shepherding around himself.",
+         "body" : "Ezekiel promises one Davidic shepherd for God’s flock. Jesus gathers that promise and God’s shepherding around himself.",
+         "heading" : "The Christian connection is strong",
+         "type" : "editorial"
+      },
+      {
+         "alt_text" : "Editorial slide: But Psalm 23 is not a prediction It is a statement of trust in God. John gives the image a new focus in Jesus rather than reporting a forecast coming true.",
+         "body" : "It is a statement of trust in God. John gives the image a new focus in Jesus rather than reporting a forecast coming true.",
+         "heading" : "But Psalm 23 is not a prediction",
+         "type" : "editorial"
+      }
+   ],
+   "source_url" : "https://nonprophet.app/claims/prophecy-092/",
+   "title" : "The LORD is my shepherd",
+   "verdict_category" : "plausible_typology_not_prediction"
+}

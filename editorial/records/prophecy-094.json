@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "claim_id": "prophecy-094",
+  "status": "ready_to_publish",
+  "claim": {
+    "precise": "Psalm 30:3 predicted Jesus's resurrection, fulfilled when God raised him in Acts 2:32.",
+    "type": "resurrection_typology",
+    "scope_notes": "The psalm uses Sheol-and-Pit language for rescue from mortal danger. Acts 2 explicitly grounds its resurrection argument in Psalm 16, not Psalm 30."
+  },
+  "context": {
+    "summary": "Psalm 30 thanks God for recovery from a crisis described poetically as being brought up from Sheol and kept alive from the Pit. Acts proclaims Jesus physically raised from death and, in the surrounding sermon, quotes Psalm 16 as scriptural support.",
+    "shared_context_id": "psalms-22-31"
+  },
+  "strongest_case": {
+    "summary": "The language of being brought up from Sheol readily supports a resurrection reading in Christian reception. Augustine read Psalm 30 as the voice of the whole Christ rejoicing in resurrection and bodily renewal, so the psalm can function as a canonical pattern fulfilled climactically in Jesus.",
+    "reasoning": [
+      "The surface imagery is movement up from the realm of death.",
+      "Jesus's resurrection is the fullest Christian instance of death changed to life.",
+      "A major early Christian interpreter explicitly applied the psalm to Christ's resurrection."
+    ],
+    "source_ids": ["src-augustine-ps30", "src-workingpreacher-ps30", "src-bsb-v59"]
+  },
+  "critical_case": {
+    "summary": "The parallel line says God kept the speaker alive from descending to the Pit, indicating a narrow escape rather than return after death. The rest of the psalm describes healing and a reversal from mourning to celebration. Acts 2:32 does not cite Psalm 30; Peter's nearby proof text is Psalm 16.",
+    "reasoning": [
+      "Hebrew poetry frequently describes near-death rescue as deliverance from Sheol.",
+      "Verse 3b clarifies that the speaker was spared from going down.",
+      "Acts supplies neither a quotation nor a Psalm 30 signal."
+    ],
+    "source_ids": ["src-bratcher-reyburn-ps30", "src-acts-ps16-study", "src-bsb-v59"]
+  },
+  "textual_issues": [],
+  "verdict": {
+    "category": "plausible_typology_not_prediction",
+    "summary": "Psalm 30 offers vivid death-to-life imagery that Christians have long applied to resurrection. In its own context the speaker was spared from death, and Acts does not treat the verse as a prediction of Jesus.",
+    "confidence": "high"
+  },
+  "sources": [
+    {
+      "id": "src-augustine-ps30",
+      "tier": 2,
+      "stance": "supportive",
+      "type": "early_christian_primary_source",
+      "title": "Exposition on Psalm 30",
+      "author": "Augustine of Hippo",
+      "publisher": "New Advent, Nicene and Post-Nicene Fathers",
+      "url": "https://www.newadvent.org/fathers/1801030.htm",
+      "locator": "sections 1–4",
+      "accessed": "2026-11-29",
+      "checked": true,
+      "notes": "Reads the psalm as joy in Christ's resurrection and the renewal of his body, extended to the church."
+    },
+    {
+      "id": "src-workingpreacher-ps30",
+      "tier": 2,
+      "stance": "supportive",
+      "type": "academic_commentary",
+      "title": "Commentary on Psalm 30",
+      "author": "J. Clinton McCann Jr.",
+      "publisher": "Working Preacher, Luther Seminary",
+      "url": "https://www.workingpreacher.org/commentaries/revised-common-lectionary/third-sunday-of-easter-3/commentary-on-psalm-30-12",
+      "locator": "Psalm 30's death-to-life pattern and Christian resurrection reception",
+      "accessed": "2026-11-29",
+      "checked": true,
+      "notes": "Treats Jesus's resurrection as a unique instance consistent with the psalm's pattern of transformation."
+    },
+    {
+      "id": "src-bratcher-reyburn-ps30",
+      "tier": 2,
+      "stance": "critical",
+      "type": "translation_handbook",
+      "title": "A Handbook on the Book of Psalms",
+      "author": "Robert G. Bratcher and William D. Reyburn",
+      "publisher": "United Bible Societies",
+      "url": "https://tips.translation.bible/story/translation-commentary-on-psalm-301-303/",
+      "locator": "comments on Psalm 30:3",
+      "accessed": "2026-11-29",
+      "checked": true,
+      "notes": "Explains the verse as vivid near-death language: the speaker was kept alive rather than resurrected."
+    },
+    {
+      "id": "src-acts-ps16-study",
+      "tier": 2,
+      "stance": "critical",
+      "type": "journal_article",
+      "title": "The Divine Necessity of the Resurrection: A Re-Assessment of the Use of Psalm 16 in Acts 2",
+      "author": "David G. Peterson",
+      "publisher": "New Testament Studies",
+      "url": "https://www.cambridge.org/core/journals/new-testament-studies/article/abs/divine-necessity-of-the-resurrection-a-reassessment-of-the-use-of-psalm-16-in-acts-2/4A352A46F38E4277DA164A989DF7762F",
+      "locator": "Acts 2:25–32 and Psalm 16",
+      "accessed": "2026-11-29",
+      "checked": true,
+      "notes": "Confirms that Acts 2's scriptural resurrection argument is built around Psalm 16."
+    },
+    {
+      "id": "src-bsb-v59",
+      "tier": 1,
+      "stance": "primary_text",
+      "type": "biblical_text",
+      "title": "Berean Standard Bible v5.9",
+      "author": "BSB Publishing",
+      "publisher": "BSB Publishing",
+      "url": "https://github.com/BSB-publishing/bsb2usfm/releases/tag/v5.9",
+      "locator": "Psalm 30; Acts 2:24–32",
+      "accessed": "2026-11-29",
+      "checked": true,
+      "notes": "Parallel lines and Acts's explicit Psalm 16 quotation checked locally."
+    }
+  ],
+  "reviews": [{
+    "reviewer": "adversarial_llm", "model": "GPT-6.2 Astra", "date": "2026-11-29", "prompt_version": "2",
+    "prompt_path": "editorial/review-prompts/prophecy-094-adversarial-2026-11-29.md", "raw_output_path": "editorial/reviews/prophecy-094-adversarial-2026-11-29-raw.md",
+    "objections": [
+      {"objection": "Saying the speaker did not die was more certain than the poetic evidence permits.", "disposition": "accepted", "reason": "The final copy says the poem presents rescue from death and points to the parallel line."},
+      {"objection": "The alleged translation issue was vague and confused parallel clauses with textual variation.", "disposition": "accepted", "reason": "The unsupported textual issue has been removed."},
+      {"objection": "One witness supports saying Augustine read the psalm this way, not a broad claim about all early Christians.", "disposition": "accepted", "reason": "The final attribution names Augustine directly."}
+    ]
+  }],
+  "human_review": {"required": false, "questions": []},
+  "publication_copy": {
+    "title": "Brought up from Sheol",
+    "scripture_excerpt": "You pulled me up from Sheol; You spared me from descending into the Pit.",
+    "website": {
+      "description": "Did Psalm 30 predict Jesus rising from the dead?",
+      "summary": "The psalm's death-to-life imagery works as Christian typology, but its speaker describes being spared from death.",
+      "christian_case": "Being brought up from Sheol sounds naturally like resurrection. Augustine read the psalm as Christ rejoicing in his victory over death.",
+      "critical_case": "The parallel line says God spared the speaker from going down to the Pit, so the poem presents rescue from death. Acts uses Psalm 16—not Psalm 30—to argue for Jesus's resurrection.",
+      "verdict_label": "Resurrection pattern, not prediction",
+      "verdict": "Psalm 30 can be read typologically through Easter. Its original thanksgiving does not announce Jesus's future resurrection."
+    },
+    "carousel": [
+      {"heading": "Did Psalm 30 predict the resurrection?", "body": "The speaker says God brought him up from Sheol. Acts says God raised Jesus to life."},
+      {"heading": "Christians heard Easter here", "body": "Augustine read the psalm as Christ celebrating resurrection. Its movement from death to life makes that pattern understandable."},
+      {"heading": "The poem describes rescue from death", "body": "The parallel line says God spared him from entering the Pit. Acts bases its resurrection argument on Psalm 16 instead."}
+    ]
+  }
+}

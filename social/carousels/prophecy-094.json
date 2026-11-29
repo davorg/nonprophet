@@ -1,0 +1,48 @@
+{
+   "caption" : "Psalm 30’s movement from Sheol to life makes meaningful resurrection imagery. Its parallel line describes rescue from death, and Acts bases its argument on Psalm 16.",
+   "claim_id" : "prophecy-094",
+   "editorial_status" : "ready_to_publish",
+   "hashtags" : [
+      "#Bible",
+      "#Jesus",
+      "#Prophecy",
+      "#Christianity",
+      "#NonProphet"
+   ],
+   "schema_version" : 1,
+   "slides" : [
+      {
+         "alt_text" : "Editorial slide: Did Psalm 30 predict the resurrection? The speaker says God brought him up from Sheol. Acts says God raised Jesus to life.",
+         "body" : "The speaker says God brought him up from Sheol. Acts says God raised Jesus to life.",
+         "heading" : "Did Psalm 30 predict the resurrection?",
+         "type" : "editorial"
+      },
+      {
+         "alt_text" : "The BSB text of Ps 30:3: You pulled me up from Sheol; You spared me from descending into the Pit.",
+         "body" : "You pulled me up from Sheol; You spared me from descending into the Pit.",
+         "heading" : "Ps 30:3",
+         "type" : "scripture"
+      },
+      {
+         "alt_text" : "The claimed New Testament fulfilment in Acts 2:32, BSB: God has raised this Jesus to life, to which we are all witnesses.",
+         "body" : "God has raised this Jesus to life, to which we are all witnesses.",
+         "heading" : "Claimed fulfilment · Acts 2:32",
+         "type" : "scripture"
+      },
+      {
+         "alt_text" : "Editorial slide: Christians heard Easter here Augustine read the psalm as Christ celebrating resurrection. Its movement from death to life makes that pattern understandable.",
+         "body" : "Augustine read the psalm as Christ celebrating resurrection. Its movement from death to life makes that pattern understandable.",
+         "heading" : "Christians heard Easter here",
+         "type" : "editorial"
+      },
+      {
+         "alt_text" : "Editorial slide: The poem describes rescue from death The parallel line says God spared him from entering the Pit. Acts bases its argument on Psalm 16 instead.",
+         "body" : "The parallel line says God spared him from entering the Pit. Acts bases its argument on Psalm 16 instead.",
+         "heading" : "The poem describes rescue from death",
+         "type" : "editorial"
+      }
+   ],
+   "source_url" : "https://nonprophet.app/claims/prophecy-094/",
+   "title" : "Brought up from Sheol",
+   "verdict_category" : "plausible_typology_not_prediction"
+}
