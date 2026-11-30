@@ -9,7 +9,7 @@ permalink: /status/
 robots: "noindex, nofollow"
 ---
 <div class="status-grid">
-  <section class="status-card"><span>Published</span><strong>88</strong><p>claims currently live</p></section>
-  <section class="status-card"><span>Queued</span><strong>12</strong><p>reviewed claims waiting</p></section>
+  <section class="status-card"><span>Published</span><strong>89</strong><p>claims currently live</p></section>
+  <section class="status-card"><span>Queued</span><strong>11</strong><p>reviewed claims waiting</p></section>
   <section class="status-card status-card-date"><span>Queue runs out</span><strong><time datetime="2026-12-11">11 December 2026</time></strong><p>assuming one publication each day</p></section>
 </div>
