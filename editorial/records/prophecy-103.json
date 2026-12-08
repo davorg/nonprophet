@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "claim_id": "prophecy-103",
+  "status": "ready_to_publish",
+  "claim": {
+    "precise": "Psalm 38:12 is connected with the covert plan to kill Jesus in Mark 14:1 and the attempt to trap him in his words in Matthew 22:15.",
+    "type": "later_christian_typology",
+    "scope_notes": "Keep the murderous arrest plot and the tax-question trap distinct. Neither Gospel verse explicitly names Psalm 38. The assessment tests evidence for a specific advance forecast; it does not assume that the seed author or every Christian advocate requires that form of fulfilment."
+  },
+  "context": {
+    "summary": "Psalm 38:12 describes enemies setting snares and plotting the afflicted speaker’s ruin. Mark 14:1 concerns a covert arrest and killing; Matthew 22:15 introduces the question about paying tax to Caesar.",
+    "shared_context_id": "psalms-35-38"
+  },
+  "strongest_case": {
+    "summary": "Gill explicitly compares the snares in Psalm 38:12 with schemes against Christ, while also applying the pattern to other believers. The two Gospel references supply complementary examples: planning a lethal arrest and laying a verbal trap. A Christian reader can see Jesus embodying the persecuted sufferer’s experience.",
+    "reasoning": [
+      "The psalm and Mark both portray enemies seeking the sufferer’s life.",
+      "Matthew supplies a particularly clear example of entrapment through speech.",
+      "Gill documents the Christian correspondence without restricting the pattern to one event."
+    ],
+    "source_ids": [
+      "src-gill",
+      "src-bsb-v59"
+    ]
+  },
+  "critical_case": {
+    "summary": "The UBS handbook identifies the psalm’s snares and plots as conventional hostility imagery also used in other psalms. Neither Gospel passage cites Psalm 38, and the two incidents are different. The correspondence supports a broad Christian pattern but lacks features that identify these particular events in advance.",
+    "reasoning": [
+      "The shared combination supports a Christian comparison but does not establish a specific advance forecast.",
+      "The Gospel references should not be collapsed into one conspiracy scene.",
+      "Absence of citation leaves deliberate authorial allusion unestablished; it does not rule out a later theological comparison.",
+      "Psalm 38’s speaker confesses personal sin in vv. 3–4 and 18. This complicates direct identification with Jesus without defeating a comparison of selected features."
+    ],
+    "source_ids": [
+      "src-ubs-38-12",
+      "src-ubs-38-18-19",
+      "src-bsb-v59"
+    ]
+  },
+  "textual_issues": [],
+  "verdict": {
+    "category": "plausible_typology_not_prediction",
+    "summary": "A documented Christian pattern connects the plotting enemies with opposition to Jesus. The language is recurring and does not establish a specific prediction of either Gospel incident.",
+    "confidence": "medium"
+  },
+  "sources": [
+    {
+      "id": "src-gill",
+      "tier": 3,
+      "stance": "christian_case",
+      "type": "commentary",
+      "title": "Exposition of the Old Testament",
+      "author": "John Gill",
+      "publisher": "OpenBible",
+      "url": "https://www.openbible.com/gill/psalms/38.htm",
+      "locator": "Exposition of Psalm 38:12",
+      "accessed": "2026-12-08",
+      "checked": true,
+      "notes": "Historical confessional interpretation. Actor descriptions are restated using the specific Gospel participants."
+    },
+    {
+      "id": "src-ubs-38-12",
+      "tier": 2,
+      "stance": "critical_case",
+      "type": "commentary",
+      "title": "A Handbook on the Book of Psalms (1991)",
+      "author": "Robert G. Bratcher and William D. Reyburn",
+      "publisher": "United Bible Societies; excerpt hosted by TIPs",
+      "url": "https://tips.translation.bible/story/translation-commentary-on-psalm-3812/",
+      "locator": "Commentary on Psalm 38:12",
+      "accessed": "2026-12-08",
+      "checked": true,
+      "notes": ""
+    },
+    {
+      "id": "src-ubs-38-18-19",
+      "tier": 2,
+      "stance": "critical_case",
+      "type": "commentary",
+      "title": "A Handbook on the Book of Psalms (1991)",
+      "author": "Robert G. Bratcher and William D. Reyburn",
+      "publisher": "United Bible Societies; excerpt hosted by TIPs",
+      "url": "https://tips.translation.bible/story/translation-commentary-on-psalm-3818-3819/",
+      "locator": "Commentary on Psalm 38:18–19",
+      "accessed": "2026-12-08",
+      "checked": true,
+      "notes": ""
+    },
+    {
+      "id": "src-bsb-v59",
+      "tier": 1,
+      "stance": "primary_text",
+      "type": "biblical_text",
+      "title": "Berean Standard Bible v5.9",
+      "author": "BSB Publishing",
+      "publisher": "BSB Publishing",
+      "url": "https://github.com/BSB-publishing/bsb2usfm/releases/tag/v5.9",
+      "locator": "Psalm 35:19–20; Psalm 38; Psalm 69:4–5; John 15:18–25; Luke 23:47–49; Mark 14:1–2; Matthew 22:15–22; 27:11–14; Acts 10:38–40; Psalm 31:4; 35:7,20",
+      "accessed": "2026-12-08",
+      "checked": true,
+      "notes": "Checked against the pinned local BSB corpus; displayed text is BSB."
+    }
+  ],
+  "reviews": [
+    {
+      "reviewer": "adversarial_llm",
+      "model": "gpt-6.1-terra (selected and reported by Codex runner)",
+      "date": "2026-12-08",
+      "prompt_version": "2",
+      "prompt_path": "editorial/review-prompts/prophecy-103-adversarial-2026-12-08.md",
+      "raw_output_path": "editorial/reviews/prophecy-103-adversarial-2026-12-08-raw.md",
+      "objections": [
+        {
+          "objection": "An exclusive forecast is stronger than the Christian pattern claim.",
+          "disposition": "accepted",
+          "reason": "Removed exclusive and clarified that this is an assessment of a specific advance forecast, alongside an affirmed Christian correspondence."
+        },
+        {
+          "objection": "Give the cumulative snares, deceit and threat-to-life correspondence due weight.",
+          "disposition": "accepted",
+          "reason": "The strongest case and website now explicitly preserve all three motifs, while keeping the two Gospel incidents distinct."
+        },
+        {
+          "objection": "No citation does not disprove allusion, and Gill does not establish Gospel intent.",
+          "disposition": "accepted",
+          "reason": "The record says deliberate allusion is unestablished, not absent; Gill is evidence for later Christian interpretation."
+        },
+        {
+          "objection": "Confession of sin complicates direct identification but does not defeat selected correspondences.",
+          "disposition": "accepted",
+          "reason": "Added this distinction to the critical record; the verdict continues to affirm selective typology."
+        },
+        {
+          "objection": "Verify the Gill and UBS descriptions.",
+          "disposition": "accepted",
+          "reason": "Opened Gill on Psalm 38:12, which explicitly compares the snares with those against Christ and believers. Opened the UBS commentary, which calls the language conventional and identifies parallels."
+        },
+        {
+          "objection": "Recurrence needs comparative passages.",
+          "disposition": "accepted",
+          "reason": "Checked Psalm 31:4 and 35:7,20 in the local BSB alongside the handbook’s references; they contain nets, snares and deceit. This establishes recurrence, not a statistical claim about how common the full combination is."
+        }
+      ]
+    }
+  ],
+  "human_review": {
+    "required": false,
+    "questions": []
+  },
+  "publication_copy": {
+    "title": "Enemies plotting against him",
+    "scripture_excerpt": "Those who seek my life lay snares; those who wish me harm speak destruction, plotting deceit all day long.",
+    "website": {
+      "description": "Did Psalm 38 predict plots against Jesus?",
+      "summary": "The plotting resembles opposition to Jesus, but the language describes a recurring danger.",
+      "christian_case": "Gill compares the psalm’s threats to life, snares and deceit with schemes against Jesus. Mark describes a plan to arrest and kill him; Matthew describes a separate verbal trap.",
+      "critical_case": "Snares and deceit are recurring pictures of hostility in the Psalms. Neither Gospel names Psalm 38, and the two cited incidents differ. The connection fits a Christian pattern without identifying those events in advance.",
+      "verdict_label": "A recurring pattern of persecution",
+      "verdict": "A documented Christian pattern connects the plotting enemies with opposition to Jesus. The language is recurring and does not establish a specific prediction of either Gospel incident."
+    },
+    "carousel": [
+      {
+        "heading": "Did Psalm 38 predict plots against Jesus?",
+        "body": "The psalmist says enemies set traps and plan his ruin. Mark describes a covert plan to arrest and kill Jesus.",
+        "alt_text": "Did Psalm 38 predict plots against Jesus? The psalmist says enemies set traps and plan his ruin. Mark describes a covert plan to arrest and kill Jesus."
+      },
+      {
+        "heading": "The stories share a pattern",
+        "body": "Gill connects the snares with schemes against Jesus. Matthew also describes a separate attempt to trap Jesus with a question.",
+        "alt_text": "The stories share a pattern Gill connects the snares with schemes against Jesus. Matthew also describes a separate attempt to trap Jesus with a question."
+      },
+      {
+        "heading": "The danger is a recurring one",
+        "body": "Other psalms describe enemies setting traps too. Neither Gospel names Psalm 38 as its source. The comparison fits, but a specific forecast is not established.",
+        "alt_text": "The danger is a recurring one Other psalms describe enemies setting traps too. Neither Gospel names Psalm 38 as its source. The comparison fits, but a specific forecast is not established."
+      }
+    ]
+  }
+}

@@ -1,0 +1,207 @@
+{
+  "schema_version": 1,
+  "claim_id": "prophecy-105",
+  "status": "ready_to_publish",
+  "claim": {
+    "precise": "Psalm 38:20 is connected with Acts 10:38’s description of Jesus going around doing good.",
+    "type": "thematic_parallel",
+    "scope_notes": "The psalm’s central complaint is good repaid with evil. Acts 10:38 describes healing; verse 39 adds Jesus’s execution. Assess the seed pairing without treating the word good as a distinctive prediction. The assessment tests evidence for a specific advance forecast; it does not assume that the seed author or every Christian advocate requires that form of fulfilment."
+  },
+  "context": {
+    "summary": "Psalm 38:20 says the speaker’s good conduct receives hostility in return. Acts 10:38 summarizes Jesus’s anointing, healing and good works; the next verse reports his death.",
+    "shared_context_id": "psalms-35-38"
+  },
+  "strongest_case": {
+    "summary": "Gill’s exposition of Psalm 38:20 refers readers to Psalm 35:12, where he explicitly compares David’s good being repaid with evil to Jesus’s healing and subsequent persecution and death. Read with Acts 10:39, the claim is stronger than a bare shared adjective: benevolence is followed by hostile treatment.",
+    "reasoning": [
+      "Gill provides a documented interpretive route from Psalm 38:20 to Jesus through the parallel Psalm 35:12.",
+      "Acts 10:38 establishes benevolent healing and verse 39 adds execution.",
+      "The psalm’s personal confession does not invalidate its claim to have treated particular enemies well."
+    ],
+    "source_ids": [
+      "src-gill",
+      "src-gill-ps35",
+      "src-bsb-v59"
+    ]
+  },
+  "critical_case": {
+    "summary": "The pairing of Psalm 38:20 with Acts 10:38 establishes a broad moral resemblance. The Acts verse does not mention hostility or cite the psalm; its continuation adds death but does not identify the killers as the people Jesus had helped. Neither text supplies a distinctive connection proving a forecast. Gill’s fuller theological comparison remains available as Christian reception.",
+    "reasoning": [
+      "Doing good is too general by itself to identify Jesus uniquely.",
+      "The evil-for-good element requires context beyond the seed’s cited Acts verse.",
+      "Literary dependence or intended allusion to Psalm 38 is unestablished.",
+      "Personal confession and fair treatment of particular opponents can coexist; neither the confession nor the broad moral verdict rules out later Christian typology."
+    ],
+    "source_ids": [
+      "src-ubs-38-20",
+      "src-ubs-38-18-19",
+      "src-bsb-v59"
+    ]
+  },
+  "textual_issues": [
+    {
+      "issue": "The UBS handbook records a reading of the final clause as seeking the opponents’ good alongside pursuing good. Both retain benevolence met with hostility; neither specifies Jesus’s healing ministry.",
+      "significance": "material",
+      "source_ids": [
+        "src-ubs-38-20"
+      ]
+    }
+  ],
+  "verdict": {
+    "category": "thematic_parallel_only",
+    "summary": "Jesus’s good works fit the psalm’s moral theme, and the wider story permits a Christian comparison of good repaid with evil. The seed’s cited pairing establishes neither a distinctive allusion nor an advance prediction.",
+    "confidence": "high"
+  },
+  "sources": [
+    {
+      "id": "src-gill",
+      "tier": 3,
+      "stance": "christian_case",
+      "type": "commentary",
+      "title": "Exposition of the Old Testament",
+      "author": "John Gill",
+      "publisher": "OpenBible",
+      "url": "https://www.openbible.com/gill/psalms/38.htm",
+      "locator": "Exposition of Psalm 38:20, cross-reference to Psalm 35:12",
+      "accessed": "2026-12-08",
+      "checked": true,
+      "notes": "Historical confessional interpretation. Actor descriptions are restated using the specific Gospel participants."
+    },
+    {
+      "id": "src-gill-ps35",
+      "tier": 3,
+      "stance": "christian_case",
+      "type": "commentary",
+      "title": "Exposition of the Old Testament",
+      "author": "John Gill",
+      "publisher": "Bible Hub",
+      "url": "https://biblehub.com/commentaries/gill/psalms/35.htm",
+      "locator": "Exposition of Psalm 35:12",
+      "accessed": "2026-12-08",
+      "checked": true,
+      "notes": "Explicitly connects good repaid with evil to Jesus’s healing, persecution and death."
+    },
+    {
+      "id": "src-ubs-38-20",
+      "tier": 2,
+      "stance": "critical_case",
+      "type": "commentary",
+      "title": "A Handbook on the Book of Psalms (1991)",
+      "author": "Robert G. Bratcher and William D. Reyburn",
+      "publisher": "United Bible Societies; excerpt hosted by TIPs",
+      "url": "https://tips.translation.bible/story/translation-commentary-on-psalm-3820/",
+      "locator": "Commentary on Psalm 38:20",
+      "accessed": "2026-12-08",
+      "checked": true,
+      "notes": ""
+    },
+    {
+      "id": "src-ubs-38-18-19",
+      "tier": 2,
+      "stance": "critical_case",
+      "type": "commentary",
+      "title": "A Handbook on the Book of Psalms (1991)",
+      "author": "Robert G. Bratcher and William D. Reyburn",
+      "publisher": "United Bible Societies; excerpt hosted by TIPs",
+      "url": "https://tips.translation.bible/story/translation-commentary-on-psalm-3818-3819/",
+      "locator": "Commentary on Psalm 38:18–19",
+      "accessed": "2026-12-08",
+      "checked": true,
+      "notes": ""
+    },
+    {
+      "id": "src-bsb-v59",
+      "tier": 1,
+      "stance": "primary_text",
+      "type": "biblical_text",
+      "title": "Berean Standard Bible v5.9",
+      "author": "BSB Publishing",
+      "publisher": "BSB Publishing",
+      "url": "https://github.com/BSB-publishing/bsb2usfm/releases/tag/v5.9",
+      "locator": "Psalm 35:19–20; Psalm 38; Psalm 69:4–5; John 15:18–25; Luke 23:47–49; Mark 14:1–2; Matthew 22:15–22; 27:11–14; Acts 10:38–40",
+      "accessed": "2026-12-08",
+      "checked": true,
+      "notes": "Checked against the pinned local BSB corpus; displayed text is BSB."
+    }
+  ],
+  "reviews": [
+    {
+      "reviewer": "adversarial_llm",
+      "model": "gpt-6.1-terra (selected and reported by Codex runner)",
+      "date": "2026-12-08",
+      "prompt_version": "2",
+      "prompt_path": "editorial/review-prompts/prophecy-105-adversarial-2026-12-08.md",
+      "raw_output_path": "editorial/reviews/prophecy-105-adversarial-2026-12-08-raw.md",
+      "objections": [
+        {
+          "objection": "Unique prediction may impose a stronger claim than the seed wording.",
+          "disposition": "accepted",
+          "reason": "Added an explicit scope limitation to the cited pairing as evidence for a specific advance forecast. The verdict preserves the wider Christian interpretation."
+        },
+        {
+          "objection": "The best parallel combines good works and ensuing hostility, not just good.",
+          "disposition": "accepted",
+          "reason": "The final social assessment acknowledges the fuller Christian pattern and notes that it requires the next Acts verse. It still distinguishes sequence from an assertion that the healed people killed Jesus."
+        },
+        {
+          "objection": "Confession, original setting and later typology must be distinguished.",
+          "disposition": "accepted",
+          "reason": "Added that the psalm’s confession does not invalidate its claim to have treated people well, and that the broad verdict does not deny a Christian theological comparison."
+        },
+        {
+          "objection": "Lack of citation cannot disprove an intended allusion.",
+          "disposition": "accepted",
+          "reason": "The finding is that no distinctive allusion is established by the cited pairing; no categorical claim that Acts cannot allude is made."
+        },
+        {
+          "objection": "Seeking the opponents’ good can strengthen the moral connection.",
+          "disposition": "accepted",
+          "reason": "The UBS note explicitly allows this reading. Increased its recorded significance to material for the strength of the comparison, while noting that Acts still does not identify the killers as the healed beneficiaries."
+        },
+        {
+          "objection": "The Gill cross-reference chain and Psalm 35:12 need checking.",
+          "disposition": "accepted",
+          "reason": "Opened Gill on Psalm 38:20 and Psalm 35:12 and checked both psalms locally. The first directs readers to the second, where Gill expressly connects Jesus’s healing and subsequent persecution and death."
+        },
+        {
+          "objection": "High confidence must concern the cited pairing rather than rejection of all fulfilment.",
+          "disposition": "accepted",
+          "reason": "The precise scope now limits the high-confidence verdict to what Psalm 38:20 and Acts 10:38 establish as prediction evidence. Broader theological intention remains outside that verdict."
+        }
+      ]
+    }
+  ],
+  "human_review": {
+    "required": false,
+    "questions": []
+  },
+  "publication_copy": {
+    "title": "Doing good despite hostility",
+    "scripture_excerpt": "Those who repay my good with evil attack me for pursuing the good.",
+    "website": {
+      "description": "Did Psalm 38 predict Jesus going around doing good?",
+      "summary": "The shared goodness is real, but the cited Acts verse omits the psalm’s central complaint about hostile repayment.",
+      "christian_case": "Gill connects this verse through Psalm 35:12 with Jesus doing good and receiving persecution in return. Acts describes Jesus healing people and then, in the following verse, being killed.",
+      "critical_case": "Acts 10:38 says Jesus did good; it does not cite Psalm 38 or mention hostility. Verse 39 adds his death, but does not identify the killers as those he helped. The shared moral theme is too broad to establish this as a forecast.",
+      "verdict_label": "A broad moral resemblance",
+      "verdict": "Jesus’s good works fit the psalm’s moral theme, and the wider story permits a Christian comparison of good repaid with evil. The seed’s cited pairing establishes neither a distinctive allusion nor an advance prediction."
+    },
+    "carousel": [
+      {
+        "heading": "Did Psalm 38 predict Jesus doing good?",
+        "body": "The psalmist says enemies repay his good with evil. Acts says Jesus went around doing good and healing people.",
+        "alt_text": "Did Psalm 38 predict Jesus doing good? The psalmist says enemies repay his good with evil. Acts says Jesus went around doing good and healing people."
+      },
+      {
+        "heading": "Good met with hostility",
+        "body": "Gill connects good repaid with evil to Jesus’s healing and persecution. The next verse in Acts also reports Jesus’s death.",
+        "alt_text": "Good met with hostility Gill connects good repaid with evil to Jesus’s healing and persecution. The next verse in Acts also reports Jesus’s death."
+      },
+      {
+        "heading": "Doing good is a broad resemblance",
+        "body": "The cited Acts verse describes good works; the next adds death. That supports a wider Christian comparison, but neither verse identifies Psalm 38 as a forecast.",
+        "alt_text": "Doing good is a broad resemblance The cited Acts verse describes good works; the next adds death. That supports a wider Christian comparison, but neither verse identifies Psalm 38 as a forecast."
+      }
+    ]
+  }
+}

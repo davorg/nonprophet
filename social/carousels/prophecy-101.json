@@ -1,0 +1,48 @@
+{
+   "caption" : "John explicitly calls the hatred of Jesus a fulfilment of Scripture. Psalm 35 supplies a pattern of undeserved rejection, also found in Psalm 69; it does not identify Jesus in advance.",
+   "claim_id" : "prophecy-101",
+   "editorial_status" : "ready_to_publish",
+   "hashtags" : [
+      "#Bible",
+      "#Jesus",
+      "#Prophecy",
+      "#Christianity",
+      "#NonProphet"
+   ],
+   "schema_version" : 1,
+   "slides" : [
+      {
+         "alt_text" : "Editorial slide: Did Psalm 35 predict hatred of Jesus? Psalm 35 describes hatred without reason. In John, Jesus says those words are fulfilled in the hatred directed at him.",
+         "body" : "Psalm 35 describes hatred without reason. In John, Jesus says those words are fulfilled in the hatred directed at him.",
+         "heading" : "Did Psalm 35 predict hatred of Jesus?",
+         "type" : "editorial"
+      },
+      {
+         "alt_text" : "The BSB text of Ps 35:19: Let not my enemies gloat over me without cause, nor those who hate me without reason wink in malice.",
+         "body" : "Let not my enemies gloat over me without cause, nor those who hate me without reason wink in malice.",
+         "heading" : "Ps 35:19",
+         "type" : "scripture"
+      },
+      {
+         "alt_text" : "The claimed New Testament fulfilment in Jn 15:25, BSB: But this is to fulfill what is written in their Law: ‘They hated Me without reason.’",
+         "body" : "But this is to fulfill what is written in their Law: ‘They hated Me without reason.’",
+         "heading" : "Claimed fulfilment · Jn 15:25",
+         "type" : "scripture"
+      },
+      {
+         "alt_text" : "Editorial slide: John makes the connection himself This is an explicit use of Scripture. Christians see Jesus completing the earlier pattern of undeserved rejection.",
+         "body" : "This is an explicit use of Scripture. Christians see Jesus completing the earlier pattern of undeserved rejection.",
+         "heading" : "John makes the connection himself",
+         "type" : "editorial"
+      },
+      {
+         "alt_text" : "Editorial slide: The application comes in John The psalm asks for help against its speaker’s enemies. John applies its language to Jesus. Psalm 69 also uses similar language about hatred.",
+         "body" : "The psalm asks for help against its speaker’s enemies. John applies its language to Jesus. Psalm 69 also uses similar language about hatred.",
+         "heading" : "The application comes in John",
+         "type" : "editorial"
+      }
+   ],
+   "source_url" : "https://nonprophet.app/claims/prophecy-101/",
+   "title" : "Hated without a cause",
+   "verdict_category" : "retrospective_rereading"
+}

@@ -1,0 +1,208 @@
+{
+  "schema_version": 1,
+  "claim_id": "prophecy-102",
+  "status": "ready_to_publish",
+  "claim": {
+    "precise": "Psalm 38:11 is connected with Jesus’s acquaintances and the women watching his crucifixion from a distance in Luke 23:49.",
+    "type": "nt_typology",
+    "scope_notes": "Assess the spatial and relational correspondence without assuming that Luke says these followers deserted Jesus or avoided disease. The assessment tests evidence for a specific advance forecast; it does not assume that the seed author or every Christian advocate requires that form of fulfilment."
+  },
+  "context": {
+    "summary": "Psalm 38 combines illness, confession of personal sin, distant companions and hostile opponents. Luke 23:49 describes Jesus’s acquaintances and women from Galilee remaining at a distance and watching his death.",
+    "shared_context_id": "psalms-35-38"
+  },
+  "strongest_case": {
+    "summary": "Spurgeon explicitly compares the distant friends of Psalm 38:11 with the people watching Jesus’s cross. Kendall A. Davis identifies Luke 23:49 as an echo of the verse within Luke’s wider scriptural portrayal of Jesus’s suffering. The combination of acquaintances, distance and suffering gives the connection more substance than a generic similarity.",
+    "reasoning": [
+      "People close to the sufferer stand at a distance in both passages.",
+      "Davis explicitly identifies the Lukan verse as an echo of Psalm 38:11.",
+      "Christians can recognize a pattern in selected features without transferring every detail of the psalm to Jesus."
+    ],
+    "source_ids": [
+      "src-spurgeon",
+      "src-davis",
+      "src-bsb-v59"
+    ]
+  },
+  "critical_case": {
+    "summary": "The psalm’s friends avoid an afflicted speaker who also confesses his own sin. Luke does not say that disease, disgust or rejection explains the distance; the followers remain present as observers. A possible deliberate echo supports a Christian portrayal through Scripture, but does not establish that the psalm forecast this crucifixion scene.",
+    "reasoning": [
+      "Matching location does not prove matching motives.",
+      "The original lament is not explicitly a prediction of a future execution.",
+      "The speaker’s confession makes a complete biographical identification with the sinless Jesus difficult, while leaving selective typology possible."
+    ],
+    "source_ids": [
+      "src-ubs-38-11",
+      "src-ubs-38-18-19",
+      "src-davis",
+      "src-bsb-v59"
+    ]
+  },
+  "textual_issues": [
+    {
+      "issue": "BSB renders the affliction as disease; the UBS handbook records broader renderings such as affliction and sickness. The distant people are variously rendered kinsmen or neighbors. Neither choice establishes why Luke’s followers stand at a distance.",
+      "significance": "minor",
+      "source_ids": [
+        "src-ubs-38-11",
+        "src-bsb-v59"
+      ]
+    }
+  ],
+  "verdict": {
+    "category": "plausible_typology_not_prediction",
+    "summary": "Luke’s scene can plausibly be read alongside the psalm’s distant companions, and Davis proposes a literary echo. This Christian correspondence survives; shared motives and a specific advance prediction are not established.",
+    "confidence": "medium"
+  },
+  "sources": [
+    {
+      "id": "src-spurgeon",
+      "tier": 3,
+      "stance": "christian_case",
+      "type": "commentary",
+      "title": "The Treasury of David",
+      "author": "Charles H. Spurgeon",
+      "publisher": "Spurgeon Archive",
+      "url": "https://archive.spurgeon.org/treasury/ps038.php",
+      "locator": "Exposition of vv. 11 and 18",
+      "accessed": "2026-12-08",
+      "checked": true,
+      "notes": "Historical confessional interpretation; not evidence of an independently predicted event."
+    },
+    {
+      "id": "src-ubs-38-11",
+      "tier": 2,
+      "stance": "critical_case",
+      "type": "commentary",
+      "title": "A Handbook on the Book of Psalms (1991)",
+      "author": "Robert G. Bratcher and William D. Reyburn",
+      "publisher": "United Bible Societies; excerpt hosted by TIPs",
+      "url": "https://tips.translation.bible/story/translation-commentary-on-psalm-3811/",
+      "locator": "Commentary on Psalm 38:11",
+      "accessed": "2026-12-08",
+      "checked": true,
+      "notes": ""
+    },
+    {
+      "id": "src-ubs-38-18-19",
+      "tier": 2,
+      "stance": "critical_case",
+      "type": "commentary",
+      "title": "A Handbook on the Book of Psalms (1991)",
+      "author": "Robert G. Bratcher and William D. Reyburn",
+      "publisher": "United Bible Societies; excerpt hosted by TIPs",
+      "url": "https://tips.translation.bible/story/translation-commentary-on-psalm-3818-3819/",
+      "locator": "Commentary on Psalm 38:18–19",
+      "accessed": "2026-12-08",
+      "checked": true,
+      "notes": ""
+    },
+    {
+      "id": "src-davis",
+      "tier": 1,
+      "stance": "background",
+      "type": "other",
+      "title": "Jesus and the Anointing of God: Messianic Christology According to Luke and Acts (PhD thesis, 2025)",
+      "author": "Kendall A. Davis",
+      "publisher": "University of Edinburgh",
+      "url": "https://era.ed.ac.uk/server/api/core/bitstreams/08386d1d-15f9-4081-8f66-9c307557dd6f/content",
+      "locator": "pp. 98–99, especially p. 99 (PDF p. 109)",
+      "accessed": "2026-12-08",
+      "checked": true,
+      "notes": "Identifies Luke 23:49 as an echo of Psalm 38:11; used for this limited literary observation."
+    },
+    {
+      "id": "src-bsb-v59",
+      "tier": 1,
+      "stance": "primary_text",
+      "type": "biblical_text",
+      "title": "Berean Standard Bible v5.9",
+      "author": "BSB Publishing",
+      "publisher": "BSB Publishing",
+      "url": "https://github.com/BSB-publishing/bsb2usfm/releases/tag/v5.9",
+      "locator": "Psalm 35:19–20; Psalm 38; Psalm 69:4–5; John 15:18–25; Luke 23:47–49; Mark 14:1–2; Matthew 22:15–22; 27:11–14; Acts 10:38–40; Luke 23:44–49",
+      "accessed": "2026-12-08",
+      "checked": true,
+      "notes": "Checked against the pinned local BSB corpus; displayed text is BSB."
+    }
+  ],
+  "reviews": [
+    {
+      "reviewer": "adversarial_llm",
+      "model": "gpt-6.1-terra (selected and reported by Codex runner)",
+      "date": "2026-12-08",
+      "prompt_version": "2",
+      "prompt_path": "editorial/review-prompts/prophecy-102-adversarial-2026-12-08.md",
+      "raw_output_path": "editorial/reviews/prophecy-102-adversarial-2026-12-08-raw.md",
+      "objections": [
+        {
+          "objection": "The psalm’s two groups and their motives should not be collapsed.",
+          "disposition": "accepted",
+          "reason": "The UBS commentary distinguishes companions and those near the speaker; disease-related avoidance is its contextual explanation. Luke’s motive remains unstated, and no shared motive is inferred."
+        },
+        {
+          "objection": "An intentional Lukan echo and a long reception history require more evidence.",
+          "disposition": "partly_accepted",
+          "reason": "Davis p. 99 explicitly identifies the echo, and Spurgeon v. 11 supplies a historical comparison. Neither establishes authorial intent beyond doubt; final wording says possible echo and names Spurgeon instead of claiming a broad reception history."
+        },
+        {
+          "objection": "Confessed sin does not defeat selective typology or all Christian theological accounts.",
+          "disposition": "accepted",
+          "reason": "The objection is expressly limited to a complete biographical identification. No undocumented sin-bearing interpretation is attributed to the checked advocates."
+        },
+        {
+          "objection": "Define prediction without demanding that all Christian fulfilment be explicit.",
+          "disposition": "accepted",
+          "reason": "Added scope stating that the issue is evidence for a specific advance forecast. The verdict affirms a plausible Christian correspondence without deciding divine intention."
+        },
+        {
+          "objection": "Original setting, possible authorial echo and later reception differ.",
+          "disposition": "accepted",
+          "reason": "The record names Davis’s literary proposal separately from Spurgeon’s later Christian comparison. The possible Lukan echo remains qualified."
+        },
+        {
+          "objection": "Verify that Luke’s observers watch the crucifixion and death.",
+          "disposition": "accepted",
+          "reason": "Checked Luke 23:44–49 directly in the pinned BSB: death is reported in v. 46 before the centurion, crowds and acquaintances are described."
+        },
+        {
+          "objection": "Translation notes and named-source attributions need underlying verification.",
+          "disposition": "accepted",
+          "reason": "Opened the UBS commentary on Psalm 38:11, Spurgeon’s v. 11 exposition and Davis p. 99. The record reports only the propositions found there; no original-language identity is asserted."
+        }
+      ]
+    }
+  ],
+  "human_review": {
+    "required": false,
+    "questions": []
+  },
+  "publication_copy": {
+    "title": "Friends standing at a distance",
+    "scripture_excerpt": "My beloved and friends shun my disease, and my kinsmen stand at a distance.",
+    "website": {
+      "description": "Did Psalm 38 predict Jesus’s friends standing far away?",
+      "summary": "The scene may echo the psalm, but Luke’s watching followers need not be rejecting Jesus.",
+      "christian_case": "Spurgeon connects the distant companions with the witnesses at Jesus’s cross. Scholar Kendall A. Davis also identifies Luke’s scene as an echo of Psalm 38:11.",
+      "critical_case": "The psalm describes friends avoiding an afflicted person who confesses his own sin. Luke says Jesus’s followers stood watching; it gives no motive for their distance. The resemblance can shape the story without proving an advance prediction.",
+      "verdict_label": "A plausible scriptural pattern",
+      "verdict": "Luke’s scene can plausibly be read alongside the psalm’s distant companions, and Davis proposes a literary echo. This Christian correspondence survives; shared motives and a specific advance prediction are not established."
+    },
+    "carousel": [
+      {
+        "heading": "Did Psalm 38 predict distant friends?",
+        "body": "The psalmist’s friends keep their distance. Luke says people who knew Jesus, including women from Galilee, watched his crucifixion from far away.",
+        "alt_text": "Did Psalm 38 predict distant friends? The psalmist’s friends keep their distance. Luke says people who knew Jesus, including women from Galilee, watched his crucifixion from far away."
+      },
+      {
+        "heading": "The scene may echo the psalm",
+        "body": "Both passages place people close to the sufferer at a distance. Spurgeon connects these scenes, and scholar Kendall A. Davis proposes an echo in Luke.",
+        "alt_text": "The scene may echo the psalm Both passages place people close to the sufferer at a distance. Spurgeon connects these scenes, and scholar Kendall A. Davis proposes an echo in Luke."
+      },
+      {
+        "heading": "Distance need not mean rejection",
+        "body": "The psalm describes avoidance of an afflicted person. Luke’s followers remain and watch. The link is plausible, but the psalm does not identify this event in advance.",
+        "alt_text": "Distance need not mean rejection The psalm describes avoidance of an afflicted person. Luke’s followers remain and watch. The link is plausible, but the psalm does not identify this event in advance."
+      }
+    ]
+  }
+}

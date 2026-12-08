@@ -1,0 +1,48 @@
+{
+   "caption" : "Luke’s friends watching Jesus from a distance may echo Psalm 38. But watching is not the same as rejecting him, and the psalm does not identify the crucifixion in advance.",
+   "claim_id" : "prophecy-102",
+   "editorial_status" : "ready_to_publish",
+   "hashtags" : [
+      "#Bible",
+      "#Jesus",
+      "#Prophecy",
+      "#Christianity",
+      "#NonProphet"
+   ],
+   "schema_version" : 1,
+   "slides" : [
+      {
+         "alt_text" : "Editorial slide: Did Psalm 38 predict distant friends? The psalmist’s friends keep their distance. Luke says people who knew Jesus, including women from Galilee, watched his crucifixion from far away.",
+         "body" : "The psalmist’s friends keep their distance. Luke says people who knew Jesus, including women from Galilee, watched his crucifixion from far away.",
+         "heading" : "Did Psalm 38 predict distant friends?",
+         "type" : "editorial"
+      },
+      {
+         "alt_text" : "The BSB text of Ps 38:11: My beloved and friends shun my disease, and my kinsmen stand at a distance.",
+         "body" : "My beloved and friends shun my disease, and my kinsmen stand at a distance.",
+         "heading" : "Ps 38:11",
+         "type" : "scripture"
+      },
+      {
+         "alt_text" : "The claimed New Testament fulfilment in Lk 23:49, BSB: But all those who knew Jesus, including the women who had followed Him from Galilee, stood at a distance watching these things.",
+         "body" : "But all those who knew Jesus, including the women who had followed Him from Galilee, stood at a distance watching these things.",
+         "heading" : "Claimed fulfilment · Lk 23:49",
+         "type" : "scripture"
+      },
+      {
+         "alt_text" : "Editorial slide: The scene may echo the psalm Both passages place people close to the sufferer at a distance. Spurgeon connects these scenes, and scholar Kendall A. Davis proposes an echo in Luke.",
+         "body" : "Both passages place people close to the sufferer at a distance. Spurgeon connects these scenes, and scholar Kendall A. Davis proposes an echo in Luke.",
+         "heading" : "The scene may echo the psalm",
+         "type" : "editorial"
+      },
+      {
+         "alt_text" : "Editorial slide: Distance need not mean rejection The psalm describes avoidance of an afflicted person. Luke’s followers remain and watch. The link is plausible, but the psalm does not identify this event in advance.",
+         "body" : "The psalm describes avoidance of an afflicted person. Luke’s followers remain and watch. The link is plausible, but the psalm does not identify this event in advance.",
+         "heading" : "Distance need not mean rejection",
+         "type" : "editorial"
+      }
+   ],
+   "source_url" : "https://nonprophet.app/claims/prophecy-102/",
+   "title" : "Friends standing at a distance",
+   "verdict_category" : "plausible_typology_not_prediction"
+}

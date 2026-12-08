@@ -1,0 +1,48 @@
+{
+   "caption" : "Acts says Jesus went around doing good. Psalm 38 complains of good repaid with evil. The wider story allows a Christian comparison, but doing good alone is too broad to prove a prediction.",
+   "claim_id" : "prophecy-105",
+   "editorial_status" : "ready_to_publish",
+   "hashtags" : [
+      "#Bible",
+      "#Jesus",
+      "#Prophecy",
+      "#Christianity",
+      "#NonProphet"
+   ],
+   "schema_version" : 1,
+   "slides" : [
+      {
+         "alt_text" : "Editorial slide: Did Psalm 38 predict Jesus doing good? The psalmist says enemies repay his good with evil. Acts says Jesus went around doing good and healing people.",
+         "body" : "The psalmist says enemies repay his good with evil. Acts says Jesus went around doing good and healing people.",
+         "heading" : "Did Psalm 38 predict Jesus doing good?",
+         "type" : "editorial"
+      },
+      {
+         "alt_text" : "The BSB text of Ps 38:20: Those who repay my good with evil attack me for pursuing the good.",
+         "body" : "Those who repay my good with evil attack me for pursuing the good.",
+         "heading" : "Ps 38:20",
+         "type" : "scripture"
+      },
+      {
+         "alt_text" : "The claimed New Testament fulfilment in Acts 10:38, BSB: how God anointed Jesus of Nazareth with the Holy Spirit and with power, and how Jesus went around doing good and healing all who were oppressed by the devil, because God was with Him.",
+         "body" : "how God anointed Jesus of Nazareth with the Holy Spirit and with power, and how Jesus went around doing good and healing all who were oppressed by the devil, because God was with Him.",
+         "heading" : "Claimed fulfilment · Acts 10:38",
+         "type" : "scripture"
+      },
+      {
+         "alt_text" : "Editorial slide: Good met with hostility Gill connects good repaid with evil to Jesus’s healing and persecution. The next verse in Acts also reports Jesus’s death.",
+         "body" : "Gill connects good repaid with evil to Jesus’s healing and persecution. The next verse in Acts also reports Jesus’s death.",
+         "heading" : "Good met with hostility",
+         "type" : "editorial"
+      },
+      {
+         "alt_text" : "Editorial slide: Doing good is a broad resemblance The cited Acts verse describes good works; the next adds death. That supports a wider Christian comparison, but neither verse identifies Psalm 38 as a forecast.",
+         "body" : "The cited Acts verse describes good works; the next adds death. That supports a wider Christian comparison, but neither verse identifies Psalm 38 as a forecast.",
+         "heading" : "Doing good is a broad resemblance",
+         "type" : "editorial"
+      }
+   ],
+   "source_url" : "https://nonprophet.app/claims/prophecy-105/",
+   "title" : "Doing good despite hostility",
+   "verdict_category" : "thematic_parallel_only"
+}

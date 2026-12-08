@@ -1,0 +1,48 @@
+{
+   "caption" : "Jesus’s silence before accusations closely fits Psalm 38’s sufferer. Spurgeon makes that connection, but Matthew does not identify the psalm as a forecast of the hearing.",
+   "claim_id" : "prophecy-104",
+   "editorial_status" : "ready_to_publish",
+   "hashtags" : [
+      "#Bible",
+      "#Jesus",
+      "#Prophecy",
+      "#Christianity",
+      "#NonProphet"
+   ],
+   "schema_version" : 1,
+   "slides" : [
+      {
+         "alt_text" : "Editorial slide: Did Psalm 38 predict Jesus staying silent? The psalmist describes giving no reply while enemies plot against him. Matthew says Jesus did not answer the accusations before Pilate.",
+         "body" : "The psalmist describes giving no reply while enemies plot against him. Matthew says Jesus did not answer the accusations before Pilate.",
+         "heading" : "Did Psalm 38 predict Jesus staying silent?",
+         "type" : "editorial"
+      },
+      {
+         "alt_text" : "The BSB text of Ps 38:12-13: But like a deaf man, I do not hear; and like a mute man, I do not open my mouth.",
+         "body" : "But like a deaf man, I do not hear; and like a mute man, I do not open my mouth.",
+         "heading" : "Ps 38:12-13",
+         "type" : "scripture"
+      },
+      {
+         "alt_text" : "The claimed New Testament fulfilment in Matt 27:12–14, BSB: And when He was accused by the chief priests and elders, He gave no answer.",
+         "body" : "And when He was accused by the chief priests and elders, He gave no answer.",
+         "heading" : "Claimed fulfilment · Matt 27:12–14",
+         "type" : "scripture"
+      },
+      {
+         "alt_text" : "Editorial slide: The comparison is close Spurgeon connects the psalmist’s silence amid malicious speech with Jesus giving no answer to accusations before Pilate.",
+         "body" : "Spurgeon connects the psalmist’s silence amid malicious speech with Jesus giving no answer to accusations before Pilate.",
+         "heading" : "The comparison is close",
+         "type" : "editorial"
+      },
+      {
+         "alt_text" : "Editorial slide: The psalm does not identify the hearing Matthew never names Psalm 38. Jesus also answers Pilate’s earlier question, so the silence concerns the charges rather than the whole hearing.",
+         "body" : "Matthew never names Psalm 38. Jesus also answers Pilate’s earlier question, so the silence concerns the charges rather than the whole hearing.",
+         "heading" : "The psalm does not identify the hearing",
+         "type" : "editorial"
+      }
+   ],
+   "source_url" : "https://nonprophet.app/claims/prophecy-104/",
+   "title" : "Silent before his accusers",
+   "verdict_category" : "plausible_typology_not_prediction"
+}

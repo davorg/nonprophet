@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "claim_id": "prophecy-101",
+  "status": "ready_to_publish",
+  "claim": {
+    "precise": "John 15:25 applies scriptural words about undeserved hatred to Jesus; the seed list connects this fulfilment to Psalm 35:19.",
+    "type": "nt_rereading",
+    "scope_notes": "Test whether the explicit Gospel application establishes a specific advance prediction. The seed wording itself does not distinguish prediction from typological fulfilment. Psalm 69:4 is another possible source of the quotation. The assessment tests evidence for a specific advance forecast; it does not assume that the seed author or every Christian advocate requires that form of fulfilment."
+  },
+  "context": {
+    "summary": "Psalm 35:19 asks God to stop the speaker’s enemies gloating over him. John 15:18–25 presents Jesus preparing his followers for opposition and explaining the hatred directed at him and his Father.",
+    "shared_context_id": "psalms-35-38"
+  },
+  "strongest_case": {
+    "summary": "John explicitly uses a fulfilment formula and gives Jesus the psalmic language of undeserved hatred. Gill identifies Psalm 35:19 as a passage Jesus applies to himself. A Christian reading sees David’s experience brought to its fullest expression in the rejected Messiah.",
+    "reasoning": [
+      "This is explicit scriptural fulfilment in John, not an incidental resemblance.",
+      "A Davidic sufferer can function as a pattern whose fullest embodiment is Jesus.",
+      "The quotation can draw on a shared psalmic motif without naming one psalm exclusively."
+    ],
+    "source_ids": [
+      "src-gill",
+      "src-bsb-v59"
+    ]
+  },
+  "critical_case": {
+    "summary": "Psalm 35:19 is a plea about the speaker’s enemies, with no explicit identification of a future Messiah. John supplies the application to Jesus. Because Psalm 69:4 contains the same hatred motif, the quotation cannot establish Psalm 35 as its sole source. This supports a deliberate Christian rereading rather than demonstrating a specific forecast.",
+    "reasoning": [
+      "John’s fulfilment claim is real, but literary application and advance prediction are separate conclusions.",
+      "The local psalmic context concerns the speaker’s own predicament.",
+      "The quotation alone does not identify Psalm 35 as John’s exclusive source."
+    ],
+    "source_ids": [
+      "src-ubs-35-19",
+      "src-bsb-v59"
+    ]
+  },
+  "textual_issues": [
+    {
+      "issue": "John does not identify the psalm he quotes. The UBS handbook points to Psalm 35 or Psalm 69 (its Psalm 69:5 uses a different verse-numbering convention from BSB 69:4); BSB also cross-references Psalm 38:19. The record makes no claim of an exclusive source or identical wording in Hebrew or Greek.",
+      "significance": "material",
+      "source_ids": [
+        "src-ubs-35-19",
+        "src-bsb-v59"
+      ]
+    }
+  ],
+  "verdict": {
+    "category": "retrospective_rereading",
+    "summary": "John explicitly presents the hatred of Jesus as scriptural fulfilment. That meaningful Christian application is clear; a distinct prediction in Psalm 35:19 is not established.",
+    "confidence": "high"
+  },
+  "sources": [
+    {
+      "id": "src-gill",
+      "tier": 3,
+      "stance": "christian_case",
+      "type": "commentary",
+      "title": "Exposition of the Old Testament",
+      "author": "John Gill",
+      "publisher": "Bible Hub",
+      "url": "https://biblehub.com/commentaries/gill/psalms/35.htm",
+      "locator": "Introduction and exposition of Psalm 35:19",
+      "accessed": "2026-12-08",
+      "checked": true,
+      "notes": "Historical confessional interpretation. Actor descriptions are restated using the specific Gospel participants."
+    },
+    {
+      "id": "src-ubs-35-19",
+      "tier": 2,
+      "stance": "critical_case",
+      "type": "commentary",
+      "title": "A Handbook on the Book of Psalms (1991)",
+      "author": "Robert G. Bratcher and William D. Reyburn",
+      "publisher": "United Bible Societies; excerpt hosted by TIPs",
+      "url": "https://tips.translation.bible/story/translation-commentary-on-psalm-3519/",
+      "locator": "Commentary on Psalm 35:19",
+      "accessed": "2026-12-08",
+      "checked": true,
+      "notes": ""
+    },
+    {
+      "id": "src-bsb-v59",
+      "tier": 1,
+      "stance": "primary_text",
+      "type": "biblical_text",
+      "title": "Berean Standard Bible v5.9",
+      "author": "BSB Publishing",
+      "publisher": "BSB Publishing",
+      "url": "https://github.com/BSB-publishing/bsb2usfm/releases/tag/v5.9",
+      "locator": "Psalm 35:19–20; Psalm 38; Psalm 69:4–5; John 15:18–25; Luke 23:47–49; Mark 14:1–2; Matthew 22:15–22; 27:11–14; Acts 10:38–40",
+      "accessed": "2026-12-08",
+      "checked": true,
+      "notes": "Checked against the pinned local BSB corpus; displayed text is BSB."
+    }
+  ],
+  "reviews": [
+    {
+      "reviewer": "adversarial_llm",
+      "model": "gpt-6.1-terra (selected and reported by Codex runner)",
+      "date": "2026-12-08",
+      "prompt_version": "2",
+      "prompt_path": "editorial/review-prompts/prophecy-101-adversarial-2026-12-08.md",
+      "raw_output_path": "editorial/reviews/prophecy-101-adversarial-2026-12-08-raw.md",
+      "objections": [
+        {
+          "objection": "Gill’s Davidic reading needs verification.",
+          "disposition": "accepted",
+          "reason": "Opened Gill’s introduction and exposition of Psalm 35:19: he distinguishes David’s setting from Jesus’s application. Davidic describes the traditional attribution, not established authorship."
+        },
+        {
+          "objection": "The source question merits a textual note; Psalm 38:19 is also cross-referenced.",
+          "disposition": "accepted",
+          "reason": "Added a note preserving the uncertainty. The UBS discussion identifies Psalm 35 or Psalm 69; BSB also cross-references Psalm 38. No source-language identity or exclusive source is asserted."
+        },
+        {
+          "objection": "The social phrase same words overstates the English match.",
+          "disposition": "accepted",
+          "reason": "Changed to similar language; the displayed BSB wording is not identical."
+        },
+        {
+          "objection": "The independent-counting claim lacks a stated rule or comparison entry.",
+          "disposition": "accepted",
+          "reason": "Removed the numerical-counting inference; this record now assesses only the relationship of the texts."
+        },
+        {
+          "objection": "The category must not imply that theological fulfilment is disproved.",
+          "disposition": "accepted",
+          "reason": "The scope explicitly affirms John’s fulfilment and limits the finding to a specific advance forecast. Retrospective rereading describes the visible later application, not a judgment about divine intention."
+        },
+        {
+          "objection": "John’s presentation is not independent historical confirmation of motives.",
+          "disposition": "accepted",
+          "reason": "Publication copy attributes the fulfilment and hatred presentation to John; no independent verification of every opponent’s motive is claimed."
+        }
+      ]
+    }
+  ],
+  "human_review": {
+    "required": false,
+    "questions": []
+  },
+  "publication_copy": {
+    "title": "Hated without a cause",
+    "scripture_excerpt": "Let not my enemies gloat over me without cause, nor those who hate me without reason wink in malice.",
+    "website": {
+      "description": "Did Psalm 35 predict that Jesus would be hated?",
+      "summary": "John explicitly applies this scriptural pattern to Jesus, but the psalm does not identify him in advance.",
+      "christian_case": "John says the hatred of Jesus fulfils Scripture. Gill connects this statement with Psalm 35:19: Jesus embodies the earlier sufferer’s undeserved rejection.",
+      "critical_case": "Psalm 35 is a prayer about its speaker’s enemies. John applies that language to Jesus, and Psalm 69:4 is another possible source. The quotation establishes a Christian reading more directly than a separate prediction.",
+      "verdict_label": "Explicit fulfilment through a later application",
+      "verdict": "John explicitly presents the hatred of Jesus as scriptural fulfilment. That meaningful Christian application is clear; a distinct prediction in Psalm 35:19 is not established."
+    },
+    "carousel": [
+      {
+        "heading": "Did Psalm 35 predict hatred of Jesus?",
+        "body": "Psalm 35 describes hatred without reason. In John, Jesus says those words are fulfilled in the hatred directed at him.",
+        "alt_text": "Did Psalm 35 predict hatred of Jesus? Psalm 35 describes hatred without reason. In John, Jesus says those words are fulfilled in the hatred directed at him."
+      },
+      {
+        "heading": "John makes the connection himself",
+        "body": "This is an explicit use of Scripture. Christians see Jesus completing the earlier pattern of undeserved rejection.",
+        "alt_text": "John makes the connection himself This is an explicit use of Scripture. Christians see Jesus completing the earlier pattern of undeserved rejection."
+      },
+      {
+        "heading": "The application comes in John",
+        "body": "The psalm asks for help against its speaker’s enemies. John applies its language to Jesus. Psalm 69 also uses similar language about hatred.",
+        "alt_text": "The application comes in John The psalm asks for help against its speaker’s enemies. John applies its language to Jesus. Psalm 69 also uses similar language about hatred."
+      }
+    ]
+  }
+}

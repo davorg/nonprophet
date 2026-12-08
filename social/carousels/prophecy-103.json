@@ -1,0 +1,48 @@
+{
+   "caption" : "Psalm 38’s traps and plots resemble schemes against Jesus. The pattern makes sense to Christian readers, but recurring language about enemies does not identify a particular event in advance.",
+   "claim_id" : "prophecy-103",
+   "editorial_status" : "ready_to_publish",
+   "hashtags" : [
+      "#Bible",
+      "#Jesus",
+      "#Prophecy",
+      "#Christianity",
+      "#NonProphet"
+   ],
+   "schema_version" : 1,
+   "slides" : [
+      {
+         "alt_text" : "Editorial slide: Did Psalm 38 predict plots against Jesus? The psalmist says enemies set traps and plan his ruin. Mark describes a covert plan to arrest and kill Jesus.",
+         "body" : "The psalmist says enemies set traps and plan his ruin. Mark describes a covert plan to arrest and kill Jesus.",
+         "heading" : "Did Psalm 38 predict plots against Jesus?",
+         "type" : "editorial"
+      },
+      {
+         "alt_text" : "The BSB text of Ps 38:12: Those who seek my life lay snares; those who wish me harm speak destruction, plotting deceit all day long.",
+         "body" : "Those who seek my life lay snares; those who wish me harm speak destruction, plotting deceit all day long.",
+         "heading" : "Ps 38:12",
+         "type" : "scripture"
+      },
+      {
+         "alt_text" : "The claimed New Testament fulfilment in Mk 14:1, BSB: Now the Passover and the Feast of Unleavened Bread were two days away, and the chief priests and scribes were looking for a covert way to arrest Jesus and kill Him.",
+         "body" : "Now the Passover and the Feast of Unleavened Bread were two days away, and the chief priests and scribes were looking for a covert way to arrest Jesus and kill Him.",
+         "heading" : "Claimed fulfilment · Mk 14:1",
+         "type" : "scripture"
+      },
+      {
+         "alt_text" : "Editorial slide: The stories share a pattern Gill connects the snares with schemes against Jesus. Matthew also describes a separate attempt to trap Jesus with a question.",
+         "body" : "Gill connects the snares with schemes against Jesus. Matthew also describes a separate attempt to trap Jesus with a question.",
+         "heading" : "The stories share a pattern",
+         "type" : "editorial"
+      },
+      {
+         "alt_text" : "Editorial slide: The danger is a recurring one Other psalms describe enemies setting traps too. Neither Gospel names Psalm 38 as its source. The comparison fits, but a specific forecast is not established.",
+         "body" : "Other psalms describe enemies setting traps too. Neither Gospel names Psalm 38 as its source. The comparison fits, but a specific forecast is not established.",
+         "heading" : "The danger is a recurring one",
+         "type" : "editorial"
+      }
+   ],
+   "source_url" : "https://nonprophet.app/claims/prophecy-103/",
+   "title" : "Enemies plotting against him",
+   "verdict_category" : "plausible_typology_not_prediction"
+}

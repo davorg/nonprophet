@@ -1,0 +1,192 @@
+{
+  "schema_version": 1,
+  "claim_id": "prophecy-104",
+  "status": "ready_to_publish",
+  "claim": {
+    "precise": "Psalm 38:12–13 is connected with Jesus’s refusal to answer accusations before Pilate in Matthew 27:12–14.",
+    "type": "later_christian_typology",
+    "scope_notes": "Jesus answers Pilate in Matthew 27:11; the silence concerns the accusations, not every utterance during the hearing. Isaiah 53:7 supplies another scriptural silence motif. The assessment tests evidence for a specific advance forecast; it does not assume that the seed author or every Christian advocate requires that form of fulfilment."
+  },
+  "context": {
+    "summary": "Psalm 38:12–15 places the speaker’s silence amid hostile plots and hope that God will answer. Matthew 27:11–14 contrasts Jesus’s reply to Pilate with his refusal to answer the accusations.",
+    "shared_context_id": "psalms-35-38"
+  },
+  "strongest_case": {
+    "summary": "Spurgeon explicitly compares the psalmist’s silence with Jesus before Pilate. The psalm portrays silence amid malicious speech; Matthew describes silence before formal accusations. Psalm 38:15 adds waiting for God to answer, offering Christians a pattern of trust, although Matthew does not state that motive for the silence.",
+    "reasoning": [
+      "The correspondence concerns silence in the face of hostile charges.",
+      "Spurgeon directly documents this Christian interpretation.",
+      "A Christian pattern need not require the psalm to be an explicit future oracle."
+    ],
+    "source_ids": [
+      "src-spurgeon",
+      "src-bsb-v59"
+    ]
+  },
+  "critical_case": {
+    "summary": "The psalm describes the speaker acting as if unable to hear or speak; the UBS handbook reads it as refusal to answer slander. Matthew does not cite Psalm 38. Isaiah 53:7 offers another relevant silence text. The psalm’s confession of sin also prevents treating the entire voice as an uncomplicated account of Jesus, though selective correspondence remains possible.",
+    "reasoning": [
+      "Matthew’s silence is limited by the preceding reply to Pilate.",
+      "A defensible Christian comparison does not demonstrate a specific advance forecast.",
+      "Personal confession in the psalm belongs to its original speaker; typology can preserve differences."
+    ],
+    "source_ids": [
+      "src-ubs-38-13-14",
+      "src-ubs-38-18-19",
+      "src-bsb-v59"
+    ]
+  },
+  "textual_issues": [
+    {
+      "issue": "The comparisons with a person unable to hear or speak describe giving no reply; the UBS handbook distinguishes acting in this way from literal inability. BSB’s repeated like preserves the comparison.",
+      "significance": "minor",
+      "source_ids": [
+        "src-ubs-38-13-14",
+        "src-bsb-v59"
+      ]
+    }
+  ],
+  "verdict": {
+    "category": "plausible_typology_not_prediction",
+    "summary": "The silence before hostile accusations is a close, documented Christian correspondence. Matthew does not establish Psalm 38 as its source, and a specific forecast is not demonstrated.",
+    "confidence": "medium"
+  },
+  "sources": [
+    {
+      "id": "src-spurgeon",
+      "tier": 3,
+      "stance": "christian_case",
+      "type": "commentary",
+      "title": "The Treasury of David",
+      "author": "Charles H. Spurgeon",
+      "publisher": "Spurgeon Archive",
+      "url": "https://archive.spurgeon.org/treasury/ps038.php",
+      "locator": "Exposition of vv. 13–15 and 18",
+      "accessed": "2026-12-08",
+      "checked": true,
+      "notes": "Historical confessional interpretation; not evidence of an independently predicted event."
+    },
+    {
+      "id": "src-ubs-38-13-14",
+      "tier": 2,
+      "stance": "critical_case",
+      "type": "commentary",
+      "title": "A Handbook on the Book of Psalms (1991)",
+      "author": "Robert G. Bratcher and William D. Reyburn",
+      "publisher": "United Bible Societies; excerpt hosted by TIPs",
+      "url": "https://tips.translation.bible/story/translation-commentary-on-psalm-3813-3814/",
+      "locator": "Commentary on Psalm 38:13–14",
+      "accessed": "2026-12-08",
+      "checked": true,
+      "notes": ""
+    },
+    {
+      "id": "src-ubs-38-18-19",
+      "tier": 2,
+      "stance": "critical_case",
+      "type": "commentary",
+      "title": "A Handbook on the Book of Psalms (1991)",
+      "author": "Robert G. Bratcher and William D. Reyburn",
+      "publisher": "United Bible Societies; excerpt hosted by TIPs",
+      "url": "https://tips.translation.bible/story/translation-commentary-on-psalm-3818-3819/",
+      "locator": "Commentary on Psalm 38:18–19",
+      "accessed": "2026-12-08",
+      "checked": true,
+      "notes": ""
+    },
+    {
+      "id": "src-bsb-v59",
+      "tier": 1,
+      "stance": "primary_text",
+      "type": "biblical_text",
+      "title": "Berean Standard Bible v5.9",
+      "author": "BSB Publishing",
+      "publisher": "BSB Publishing",
+      "url": "https://github.com/BSB-publishing/bsb2usfm/releases/tag/v5.9",
+      "locator": "Psalm 35:19–20; Psalm 38; Psalm 69:4–5; John 15:18–25; Luke 23:47–49; Mark 14:1–2; Matthew 22:15–22; 27:11–14; Acts 10:38–40",
+      "accessed": "2026-12-08",
+      "checked": true,
+      "notes": "Checked against the pinned local BSB corpus; displayed text is BSB."
+    }
+  ],
+  "reviews": [
+    {
+      "reviewer": "adversarial_llm",
+      "model": "gpt-6.1-terra (selected and reported by Codex runner)",
+      "date": "2026-12-08",
+      "prompt_version": "2",
+      "prompt_path": "editorial/review-prompts/prophecy-104-adversarial-2026-12-08.md",
+      "raw_output_path": "editorial/reviews/prophecy-104-adversarial-2026-12-08-raw.md",
+      "objections": [
+        {
+          "objection": "The seed’s silence correspondence does not necessarily claim a specific forecast.",
+          "disposition": "accepted",
+          "reason": "Scope now expressly tests a forecast while affirming the documented Christian comparison; the seed wording remains in the canonical record and review packet."
+        },
+        {
+          "objection": "Hostile charges makes the psalm sound too much like a formal hearing.",
+          "disposition": "accepted",
+          "reason": "Publication copy now distinguishes malicious speech in the psalm from formal accusations before Pilate. UBS on vv. 13–14 supports refusal to answer slander but does not locate the psalm at Pilate’s hearing."
+        },
+        {
+          "objection": "A shared motive for silence is not established.",
+          "disposition": "accepted",
+          "reason": "Psalm 38:15 supports the psalmist’s waiting on God. The strongest case presents a Christian inference about the pattern rather than attributing an unstated motive to Matthew’s Jesus."
+        },
+        {
+          "objection": "Absence of citation does not exclude a possible Matthean echo.",
+          "disposition": "accepted",
+          "reason": "The final assessment states that Matthew does not establish the psalm as his source; it does not assert that no influence is possible."
+        },
+        {
+          "objection": "Longstanding reception is broader than the evidence shown.",
+          "disposition": "accepted",
+          "reason": "The summary names Spurgeon’s interpretation rather than claiming a general reception history."
+        },
+        {
+          "objection": "Isaiah 53:7 is an alternative parallel, not proof of exclusive dependence.",
+          "disposition": "accepted",
+          "reason": "The record treats Isaiah as another relevant silence image and makes no source-priority claim."
+        },
+        {
+          "objection": "The confession objection must leave selective typology available.",
+          "disposition": "accepted",
+          "reason": "The website explicitly says that the speaker’s personal confession limits a complete identification while selected features can still fit Jesus. Spurgeon himself discusses the confession and makes the silence comparison."
+        }
+      ]
+    }
+  ],
+  "human_review": {
+    "required": false,
+    "questions": []
+  },
+  "publication_copy": {
+    "title": "Silent before his accusers",
+    "scripture_excerpt": "But like a deaf man, I do not hear; and like a mute man, I do not open my mouth.",
+    "website": {
+      "description": "Did Psalm 38 predict Jesus’s silence before Pilate?",
+      "summary": "Jesus’s silence fits Spurgeon’s Christian reading, but Matthew does not identify this psalm as a prediction.",
+      "christian_case": "Spurgeon compares the psalmist’s silence amid malicious speech with Jesus giving no answer to accusations before Pilate. Both can be read as suffering without self-defence.",
+      "critical_case": "The psalm’s troubled speaker also confesses personal sin, limiting a complete identification with Jesus while allowing selected parallels. Matthew does not cite Psalm 38; Isaiah 53 has another silence image. Jesus answers Pilate in the preceding verse, so his silence concerns the accusations.",
+      "verdict_label": "A close Christian correspondence",
+      "verdict": "The silence before hostile accusations is a close, documented Christian correspondence. Matthew does not establish Psalm 38 as its source, and a specific forecast is not demonstrated."
+    },
+    "carousel": [
+      {
+        "heading": "Did Psalm 38 predict Jesus staying silent?",
+        "body": "The psalmist describes giving no reply while enemies plot against him. Matthew says Jesus did not answer the accusations before Pilate.",
+        "alt_text": "Did Psalm 38 predict Jesus staying silent? The psalmist describes giving no reply while enemies plot against him. Matthew says Jesus did not answer the accusations before Pilate."
+      },
+      {
+        "heading": "The comparison is close",
+        "body": "Spurgeon connects the psalmist’s silence amid malicious speech with Jesus giving no answer to accusations before Pilate.",
+        "alt_text": "The comparison is close Spurgeon connects the psalmist’s silence amid malicious speech with Jesus giving no answer to accusations before Pilate."
+      },
+      {
+        "heading": "The psalm does not identify the hearing",
+        "body": "Matthew never names Psalm 38. Jesus also answers Pilate’s earlier question, so the silence concerns the charges rather than the whole hearing.",
+        "alt_text": "The psalm does not identify the hearing Matthew never names Psalm 38. Jesus also answers Pilate’s earlier question, so the silence concerns the charges rather than the whole hearing."
+      }
+    ]
+  }
+}

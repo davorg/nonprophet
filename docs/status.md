@@ -10,6 +10,6 @@ robots: "noindex, nofollow"
 ---
 <div class="status-grid">
   <section class="status-card"><span>Published</span><strong>97</strong><p>claims currently live</p></section>
-  <section class="status-card"><span>Queued</span><strong>3</strong><p>reviewed claims waiting</p></section>
-  <section class="status-card status-card-date"><span>Queue runs out</span><strong><time datetime="2026-12-11">11 December 2026</time></strong><p>assuming one publication each day</p></section>
+  <section class="status-card"><span>Queued</span><strong>8</strong><p>reviewed claims waiting</p></section>
+  <section class="status-card status-card-date"><span>Queue runs out</span><strong><time datetime="2026-12-16">16 December 2026</time></strong><p>assuming one publication each day</p></section>
 </div>
