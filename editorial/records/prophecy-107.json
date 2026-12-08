@@ -1,0 +1,235 @@
+{
+  "schema_version": 1,
+  "claim_id": "prophecy-107",
+  "status": "ready_to_publish",
+  "claim": {
+    "precise": "Gill connects Psalm 40:6–8 with Jesus’s willing obedience in John 4:34; Hebrews 10:5–10 explicitly places the psalm’s words on Christ’s lips.",
+    "type": "nt_rereading",
+    "scope_notes": "Distinguish the clear NT appropriation from a specific advance forecast. The obedience theme does not depend on ears becoming body, although that textual difference matters to Hebrews’ sacrificial argument. The verdict tests what the cited texts establish as a specific advance forecast; it does not disprove a Christian account of divinely intended fulfilment. The reception categories describe the visible textual relationship."
+  },
+  "context": {
+    "summary": "Psalm 40:6–8 describes willingness to obey God rather than rely on offerings. John 4:34 depicts Jesus devoted to his sender’s work. Hebrews gives Christ the psalm’s words and interprets his bodily offering as accomplishing God’s will.",
+    "shared_context_id": "psalms-40-41"
+  },
+  "strongest_case": {
+    "summary": "Gill connects Psalm 40:8 directly with John 4:34. More decisively, Hebrews explicitly gives Christ the psalmic words. Ribbens explains that the argument identifies Christ’s bodily self-offering as the sacrifice accomplishing God’s saving will, rather than reducing the passage to generic moral obedience.",
+    "reasoning": [
+      "Hebrews quotes the passage and identifies Christ as its speaker; this is stronger evidence of Christian reception than resemblance alone.",
+      "John 4:34 separately portrays Jesus’s willing obedience, though it does not itself quote Psalm 40; this is not a claim of literary independence.",
+      "The body wording serves Hebrews’ account of self-offering, while willingness to do God’s will survives across the text forms.",
+      "Christians accepting Hebrews’ scriptural authority may take its identification as revealing the psalm’s fullest intended significance. The later date of the application alone does not refute that theological claim."
+    ],
+    "source_ids": [
+      "src-gill",
+      "src-ribbens",
+      "src-bsb-v59"
+    ]
+  },
+  "critical_case": {
+    "summary": "The Hebrew psalm describes its speaker’s willingness to obey God, including keeping the law in the heart. Hebrews supplies the identification with Christ and develops the sacrifice of his body. The differing ears/body forms require care, but do not justify accusing Hebrews of inventing body or claiming the obedience theme disappears in Hebrew. Clear Christian rereading is established; a specific original forecast is not demonstrated by the citation alone.",
+    "reasoning": [
+      "A later author’s identification of the speaker must be distinguished from evidence of the psalm’s original intended referent.",
+      "The scroll clause admits for me as well as about me; BSB’s wording alone cannot establish a prediction about a named Messiah.",
+      "The psalm’s v. 12 speaks of the speaker’s sins; Gill interprets these as sins borne for others, a further Christian theological step rather than a plainly shared biography."
+    ],
+    "source_ids": [
+      "src-gill",
+      "src-ribbens",
+      "src-ubs-40-6",
+      "src-ubs-40-7-8",
+      "src-nets",
+      "src-bsb-v59"
+    ]
+  },
+  "textual_issues": [
+    {
+      "issue": "BSB Psalm 40:6 follows Hebrew ears; Hebrews 10:5 has body. BSB flags the Greek variant. The Rahlfs-based NETS also renders ears, while Ribbens argues Hebrews inherited body from its Greek source. Greek witnesses differ; this is not evidence that Hebrews fabricated the reading. The difference affects the bodily-offering argument more directly than the shared obedience theme.",
+      "significance": "material",
+      "source_ids": [
+        "src-bsb-v59",
+        "src-ribbens",
+        "src-nets",
+        "src-ubs-40-6"
+      ]
+    },
+    {
+      "issue": "The scroll clause can mean written for me or written about me. The UBS handbook records both; neither BSB’s about nor a disputed interpretation of the scroll independently identifies Jesus.",
+      "significance": "material",
+      "source_ids": [
+        "src-ubs-40-7-8",
+        "src-bsb-v59"
+      ]
+    }
+  ],
+  "verdict": {
+    "category": "retrospective_rereading",
+    "summary": "Hebrews explicitly reads Psalm 40 as Christ’s willing self-offering, and John depicts compatible obedience. The Christian connection is strong; the later identification and text forms do not by themselves establish a distinct advance forecast.",
+    "confidence": "high"
+  },
+  "sources": [
+    {
+      "id": "src-gill",
+      "tier": 3,
+      "stance": "christian_case",
+      "type": "commentary",
+      "title": "Exposition of the Old Testament (1746–1763)",
+      "author": "John Gill",
+      "publisher": "Bible Hub",
+      "url": "https://biblehub.com/commentaries/gill/psalms/40.htm",
+      "locator": "Exposition of vv. 6–8 and 12",
+      "accessed": "2026-12-08",
+      "checked": true,
+      "notes": "Opened the relevant exposition. Gill reads Christ as the psalm’s speaker and v. 12 as sins borne for others; those are theological interpretations, not independently established original meanings."
+    },
+    {
+      "id": "src-ribbens",
+      "tier": 1,
+      "stance": "christian_case",
+      "type": "journal_article",
+      "title": "The Sacrifice God Desired: Psalm 40.6–8 in Hebrews 10",
+      "author": "Benjamin J. Ribbens",
+      "publisher": "New Testament Studies 67 (2021), 284–304; Cambridge University Press",
+      "url": "https://www.academia.edu/169855483/The_Sacrifice_God_Desired_Psalm_40_6_8_in_Hebrews_10",
+      "locator": "pp. 284–289, especially text comparison at pp. 286–288; DOI 10.1017/S0028688520000302",
+      "accessed": "2026-12-08",
+      "checked": true,
+      "notes": "Reads Hebrews as identifying Christ’s effective sacrificial offering, rather than merely replacing sacrifice with moral obedience. Argues Hebrews inherited body from its Greek source. The article distinguishes this reception from what Psalm 40’s OT setting explicitly says."
+    },
+    {
+      "id": "src-ubs-40-6",
+      "tier": 2,
+      "stance": "critical_case",
+      "type": "commentary",
+      "title": "A Handbook on the Book of Psalms (1991)",
+      "author": "Robert G. Bratcher and William D. Reyburn",
+      "publisher": "United Bible Societies; excerpt hosted by TIPs",
+      "url": "https://tips.translation.bible/story/translation-commentary-on-psalm-406/",
+      "locator": "Commentary on Psalm 40:6",
+      "accessed": "2026-12-08",
+      "checked": true,
+      "notes": ""
+    },
+    {
+      "id": "src-ubs-40-7-8",
+      "tier": 2,
+      "stance": "critical_case",
+      "type": "commentary",
+      "title": "A Handbook on the Book of Psalms (1991)",
+      "author": "Robert G. Bratcher and William D. Reyburn",
+      "publisher": "United Bible Societies; excerpt hosted by TIPs",
+      "url": "https://tips.translation.bible/story/translation-commentary-on-psalm-407-408/",
+      "locator": "Commentary on Psalm 40:7–8",
+      "accessed": "2026-12-08",
+      "checked": true,
+      "notes": ""
+    },
+    {
+      "id": "src-nets",
+      "tier": 2,
+      "stance": "background",
+      "type": "critical_edition",
+      "title": "A New English Translation of the Septuagint: Psalms",
+      "author": "Albert Pietersma",
+      "publisher": "Oxford University Press; NETS electronic edition",
+      "url": "https://ccat.sas.upenn.edu/nets/edition/24-ps-nets.pdf",
+      "locator": "p. 567, Psalm 39(40):7(6)–10(9), and introduction on the Greek base text",
+      "accessed": "2026-12-08",
+      "checked": true,
+      "notes": "NETS translates the Rahlfs-based Greek text with ears rather than body. This is an academically oriented alternative, not a claim that all Greek witnesses agree."
+    },
+    {
+      "id": "src-bsb-v59",
+      "tier": 1,
+      "stance": "primary_text",
+      "type": "biblical_text",
+      "title": "Berean Standard Bible v5.9",
+      "author": "BSB Publishing",
+      "publisher": "BSB Publishing",
+      "url": "https://github.com/BSB-publishing/bsb2usfm/releases/tag/v5.9",
+      "locator": "Psalms 40–41; Psalm 30:3; 35:4; 70:2; John 4:34; 6:64,70; 13:18–30; 18:1–12; 20:19–20; Hebrews 10:1–10; Matthew 4:14–23; 5:6,20; 6:33",
+      "accessed": "2026-12-08",
+      "checked": true,
+      "notes": "Checked against the pinned local BSB corpus. Displayed biblical quotations are BSB."
+    }
+  ],
+  "reviews": [
+    {
+      "reviewer": "adversarial_llm",
+      "model": "gpt-6.1-terra (selected and reported by Codex runner)",
+      "date": "2026-12-08",
+      "prompt_version": "2",
+      "prompt_path": "editorial/review-prompts/prophecy-107-adversarial-2026-12-08.md",
+      "raw_output_path": "editorial/reviews/prophecy-107-adversarial-2026-12-08-raw.md",
+      "objections": [
+        {
+          "objection": "Hebrews’ bodily-offering argument must not be reduced to shared obedience.",
+          "disposition": "accepted",
+          "reason": "Revised the website’s assessment and final social slide to foreground Hebrews’ argument about the effective offering of Christ’s body. The shared obedience theme remains relevant to the seed, but is not presented as exhausting Hebrews’ argument."
+        },
+        {
+          "objection": "Retrospective rereading describes reception without deciding all possible prophecy or typology.",
+          "disposition": "accepted",
+          "reason": "Added explicit scope: Hebrews’ later application is certain; divine intention and a theological fuller sense are not disproved. High confidence applies to that textual relationship and the limits of the cited evidence."
+        },
+        {
+          "objection": "Present the strongest theological case, including authority and the response to sin language.",
+          "disposition": "accepted",
+          "reason": "The website now says that Christians accepting Hebrews’ authority can take the identification as revealing the psalm’s fullest significance. The record preserves Gill’s explanation of v. 12 as others’ sins borne by Christ rather than omitting or dismissing it."
+        },
+        {
+          "objection": "John 4:34 and literary independence were overstated.",
+          "disposition": "accepted",
+          "reason": "The precise claim now says Gill connects the psalm with John’s portrayal. Replaced independently with separately and made no inference about literary independence or a demonstrated Johannine allusion."
+        },
+        {
+          "objection": "The packet does not settle the history of ears/body.",
+          "disposition": "accepted",
+          "reason": "Verified Ribbens pp. 286–288 and the Rahlfs-based NETS p. 567. The record attributes the inherited-body argument to Ribbens and reports variation without claiming unanimity or resolving the entire textual history. BSB’s note is not treated as a full apparatus."
+        },
+        {
+          "objection": "The scroll alternatives are uncertain and do not exclude a messianic reading by themselves.",
+          "disposition": "accepted",
+          "reason": "The UBS discussion explicitly allows for me and about me. The record uses this uncertainty to limit an inference from BSB alone, not to choose one rendering conclusively or disprove a theological reading."
+        },
+        {
+          "objection": "More context is needed for confident claims about the original speaker.",
+          "disposition": "accepted",
+          "reason": "Checked the complete Psalm 40 locally and the UBS commentary on v. 12. The verdict is limited to what the cited evidence establishes; it neither assigns a dated historical event nor asserts that Gill’s theological identification is impossible."
+        }
+      ]
+    }
+  ],
+  "human_review": {
+    "required": false,
+    "questions": []
+  },
+  "publication_copy": {
+    "title": "Delighting to do God’s will",
+    "scripture_excerpt": "I delight to do Your will, O my God; Your law is within my heart.",
+    "website": {
+      "description": "Did Psalm 40 predict Jesus doing the Father’s will?",
+      "summary": "Hebrews explicitly gives the psalm’s words to Christ; its body wording differs from the Hebrew psalm’s ears.",
+      "christian_case": "Hebrews gives Christ the psalm’s words and reads his bodily offering as accomplishing God’s will. Christians accepting Hebrews’ authority can take this as revealing the psalm’s fullest significance. Gill also connects its obedience with John 4:34 and interprets v. 12’s sins as others’ sins borne by Christ.",
+      "critical_case": "The psalm presents a speaker willing to obey; Hebrews identifies Christ and develops his effective bodily offering. Hebrew has ears where Hebrews has body, a form Ribbens argues it inherited from Greek. The textual difference matters to the offering argument. This explicit application alone does not establish the psalm’s original referent.",
+      "verdict_label": "An explicit Christian application",
+      "verdict": "Hebrews explicitly reads Psalm 40 as Christ’s willing self-offering, and John depicts compatible obedience. The Christian connection is strong; the later identification and text forms do not by themselves establish a distinct advance forecast."
+    },
+    "carousel": [
+      {
+        "heading": "Did Psalm 40 predict Jesus’s obedience?",
+        "body": "The psalmist delights in doing God’s will. Hebrews gives these words to Christ, and John says Jesus is devoted to the work of the one who sent him.",
+        "alt_text": "Did Psalm 40 predict Jesus’s obedience? The psalmist delights in doing God’s will. Hebrews gives these words to Christ, and John says Jesus is devoted to the work of the one who sent him."
+      },
+      {
+        "heading": "Hebrews makes the connection explicit",
+        "body": "It reads the psalm as Christ coming to do God’s will and offering his body. This is more than a shared theme.",
+        "alt_text": "Hebrews makes the connection explicit It reads the psalm as Christ coming to do God’s will and offering his body. This is more than a shared theme."
+      },
+      {
+        "heading": "The body wording matters",
+        "body": "Hebrews’ body wording supports its account of Jesus’s offering. Hebrew has ears opened for obedience. The Christian reading is explicit; the earlier psalm does not by itself identify Christ as its speaker.",
+        "alt_text": "The body wording matters Hebrews’ body wording supports its account of Jesus’s offering. Hebrew has ears opened for obedience. The Christian reading is explicit; the earlier psalm does not by itself identify Christ as its speaker."
+      }
+    ]
+  }
+}

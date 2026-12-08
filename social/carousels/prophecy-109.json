@@ -1,0 +1,48 @@
+{
+   "caption" : "Gill connects Psalm 40’s enemies driven back with the arrest party falling before Jesus. The movement fits, but John then reports Jesus’s arrest and never cites the psalm.",
+   "claim_id" : "prophecy-109",
+   "editorial_status" : "ready_to_publish",
+   "hashtags" : [
+      "#Bible",
+      "#Jesus",
+      "#Prophecy",
+      "#Christianity",
+      "#NonProphet"
+   ],
+   "schema_version" : 1,
+   "slides" : [
+      {
+         "alt_text" : "Editorial slide: Did Psalm 40 predict the garden confrontation? The psalm asks for enemies to be driven back. John says the arrest party drew back and fell when Jesus identified himself.",
+         "body" : "The psalm asks for enemies to be driven back. John says the arrest party drew back and fell when Jesus identified himself.",
+         "heading" : "Did Psalm 40 predict the garden confrontation?",
+         "type" : "editorial"
+      },
+      {
+         "alt_text" : "The BSB text of Ps 40:14: May those who seek my life be ashamed and confounded; may those who wish me harm be repelled and humiliated.",
+         "body" : "May those who seek my life be ashamed and confounded; may those who wish me harm be repelled and humiliated.",
+         "heading" : "Ps 40:14",
+         "type" : "scripture"
+      },
+      {
+         "alt_text" : "The claimed New Testament fulfilment in Jn 18:4–6, BSB: When Jesus said, “I am He,” they drew back and fell to the ground.",
+         "body" : "When Jesus said, “I am He,” they drew back and fell to the ground.",
+         "heading" : "Claimed fulfilment · Jn 18:4–6",
+         "type" : "scripture"
+      },
+      {
+         "alt_text" : "Editorial slide: The backward movement fits Gill explicitly connects these scenes. Christians can see Jesus showing authority even while facing arrest.",
+         "body" : "Gill explicitly connects these scenes. Christians can see Jesus showing authority even while facing arrest.",
+         "heading" : "The backward movement fits",
+         "type" : "editorial"
+      },
+      {
+         "alt_text" : "Editorial slide: The arrest still goes ahead The psalm asks for defeated and humiliated enemies. John describes a temporary retreat, then Jesus’s arrest. He does not cite Psalm 40 or report their shame.",
+         "body" : "The psalm asks for defeated and humiliated enemies. John describes a temporary retreat, then Jesus’s arrest. He does not cite Psalm 40 or report their shame.",
+         "heading" : "The arrest still goes ahead",
+         "type" : "editorial"
+      }
+   ],
+   "source_url" : "https://nonprophet.app/claims/prophecy-109/",
+   "title" : "Enemies drawing back in the garden",
+   "verdict_category" : "plausible_typology_not_prediction"
+}

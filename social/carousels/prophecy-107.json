@@ -1,0 +1,48 @@
+{
+   "caption" : "Hebrews explicitly gives Psalm 40’s words to Christ. Its body wording differs from the Hebrew psalm’s ears; both retain obedience, while Hebrews develops the meaning of Christ’s offering.",
+   "claim_id" : "prophecy-107",
+   "editorial_status" : "ready_to_publish",
+   "hashtags" : [
+      "#Bible",
+      "#Jesus",
+      "#Prophecy",
+      "#Christianity",
+      "#NonProphet"
+   ],
+   "schema_version" : 1,
+   "slides" : [
+      {
+         "alt_text" : "Editorial slide: Did Psalm 40 predict Jesus’s obedience? The psalmist delights in doing God’s will. Hebrews gives these words to Christ, and John says Jesus is devoted to the work of the one who sent him.",
+         "body" : "The psalmist delights in doing God’s will. Hebrews gives these words to Christ, and John says Jesus is devoted to the work of the one who sent him.",
+         "heading" : "Did Psalm 40 predict Jesus’s obedience?",
+         "type" : "editorial"
+      },
+      {
+         "alt_text" : "The BSB text of Ps 40:6-8: I delight to do Your will, O my God; Your law is within my heart.",
+         "body" : "I delight to do Your will, O my God; Your law is within my heart.",
+         "heading" : "Ps 40:6-8",
+         "type" : "scripture"
+      },
+      {
+         "alt_text" : "The claimed New Testament fulfilment in Heb 10:5–10, BSB: Then He adds, “Here I am, I have come to do Your will.” He takes away the first to establish the second.",
+         "body" : "Then He adds, “Here I am, I have come to do Your will.” He takes away the first to establish the second.",
+         "heading" : "Claimed fulfilment · Heb 10:5–10",
+         "type" : "scripture"
+      },
+      {
+         "alt_text" : "Editorial slide: Hebrews makes the connection explicit It reads the psalm as Christ coming to do God’s will and offering his body. This is more than a shared theme.",
+         "body" : "It reads the psalm as Christ coming to do God’s will and offering his body. This is more than a shared theme.",
+         "heading" : "Hebrews makes the connection explicit",
+         "type" : "editorial"
+      },
+      {
+         "alt_text" : "Editorial slide: The body wording matters Hebrews’ body wording supports its account of Jesus’s offering. Hebrew has ears opened for obedience. The Christian reading is explicit; the earlier psalm does not by itself identify Christ as its speaker.",
+         "body" : "Hebrews’ body wording supports its account of Jesus’s offering. Hebrew has ears opened for obedience. The Christian reading is explicit; the earlier psalm does not by itself identify Christ as its speaker.",
+         "heading" : "The body wording matters",
+         "type" : "editorial"
+      }
+   ],
+   "source_url" : "https://nonprophet.app/claims/prophecy-107/",
+   "title" : "Delighting to do God’s will",
+   "verdict_category" : "retrospective_rereading"
+}

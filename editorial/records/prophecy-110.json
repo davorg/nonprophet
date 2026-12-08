@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "claim_id": "prophecy-110",
+  "status": "ready_to_publish",
+  "claim": {
+    "precise": "John 13:18 explicitly applies Psalm 41:9’s bread-sharing betrayer to Judas as scriptural fulfilment.",
+    "type": "nt_rereading",
+    "scope_notes": "The scriptural application is explicit. Assess whether that establishes a specific advance forecast, while retaining the meal-sharing betrayal and noting that John omits the psalm’s trusted-friend clause. The verdict tests what the cited texts establish as a specific advance forecast; it does not disprove a Christian account of divinely intended fulfilment. The reception categories describe the visible textual relationship."
+  },
+  "context": {
+    "summary": "Psalm 41 describes an ill speaker, hostile visitors and betrayal by a trusted table companion; v. 4 confesses sin. John 13 places a partial quotation in Jesus’s words before he identifies Judas through the dipped morsel.",
+    "shared_context_id": "psalms-40-41"
+  },
+  "strongest_case": {
+    "summary": "John explicitly calls the betrayal scriptural fulfilment, and John 13:19 presents Jesus as announcing it beforehand. Spurgeon reads Judas as corresponding to David’s betrayer while recognizing that John quotes only part of the verse. The shared meal makes this narrower than a generic prediction that someone would have enemies.",
+    "reasoning": [
+      "John’s fulfilment formula and recognizable quotation establish deliberate scriptural use.",
+      "Bread-sharing followed by betrayal gives the correspondence concrete relational force.",
+      "John portrays Jesus foreknowing the betrayal; the narrative does not depict him discovering an unsuspected disloyalty."
+    ],
+    "source_ids": [
+      "src-spurgeon",
+      "src-bsb-v59"
+    ]
+  },
+  "critical_case": {
+    "summary": "Psalm 41 voices an ill speaker’s distress at betrayal, rather than explicitly introducing a future betrayer. John selects its bread-sharing and hostile-heel language as fulfilled in Judas, omitting the trusted-friend clause. The omission is observable; John’s reason is uncertain, and foreknowledge need not exclude entrusted responsibility. This selective Christian reading is clear, while an advance forecast is not established independently of the application.",
+    "reasoning": [
+      "Foreknowledge within John’s story is distinct from evidence that the psalm originally referred to Judas.",
+      "John omits the trusted-friend clause and portrays prior knowledge; the texts do not establish that prior knowledge excludes all friendship or trust, or explain conclusively why the clause was omitted.",
+      "The Gospel’s own use of the psalm is not an independent witness to the fulfilment relationship it asserts."
+    ],
+    "source_ids": [
+      "src-spurgeon",
+      "src-ubs-41-9",
+      "src-bsb-v59"
+    ]
+  },
+  "textual_issues": [
+    {
+      "issue": "Lifted his heel is an image of treachery or hostility in the UBS handbook, not a prediction that Judas would literally kick Jesus. John quotes only part of the verse, omitting the psalm’s description of trusted friendship. The omission does not prove that Jesus lacked friendship with Judas or entrusted him with nothing; Spurgeon’s explanation is a proposal.",
+      "significance": "material",
+      "source_ids": [
+        "src-ubs-41-9",
+        "src-spurgeon",
+        "src-bsb-v59"
+      ]
+    }
+  ],
+  "verdict": {
+    "category": "retrospective_rereading",
+    "summary": "John explicitly applies the table-companion betrayal to Judas as fulfilment. The concrete Christian correspondence survives. The psalm’s lament and John’s later selection establish this application more directly than a separately demonstrable advance forecast.",
+    "confidence": "high"
+  },
+  "sources": [
+    {
+      "id": "src-spurgeon",
+      "tier": 3,
+      "stance": "christian_case",
+      "type": "commentary",
+      "title": "The Treasury of David",
+      "author": "Charles H. Spurgeon",
+      "publisher": "Spurgeon Archive",
+      "url": "https://archive.spurgeon.org/treasury/ps041.php",
+      "locator": "Introduction; exposition of vv. 9–10, particularly the partial quotation and trust distinction",
+      "accessed": "2026-12-08",
+      "checked": true,
+      "notes": "Historical confessional interpretation; not evidence of an independently predicted event."
+    },
+    {
+      "id": "src-ubs-41-9",
+      "tier": 2,
+      "stance": "critical_case",
+      "type": "commentary",
+      "title": "A Handbook on the Book of Psalms (1991)",
+      "author": "Robert G. Bratcher and William D. Reyburn",
+      "publisher": "United Bible Societies; excerpt hosted by TIPs",
+      "url": "https://tips.translation.bible/story/translation-commentary-on-psalm-419/",
+      "locator": "Commentary on Psalm 41:9",
+      "accessed": "2026-12-08",
+      "checked": true,
+      "notes": ""
+    },
+    {
+      "id": "src-bsb-v59",
+      "tier": 1,
+      "stance": "primary_text",
+      "type": "biblical_text",
+      "title": "Berean Standard Bible v5.9",
+      "author": "BSB Publishing",
+      "publisher": "BSB Publishing",
+      "url": "https://github.com/BSB-publishing/bsb2usfm/releases/tag/v5.9",
+      "locator": "Psalms 40–41; Psalm 30:3; 35:4; 70:2; John 4:34; 6:64,70; 13:18–30; 18:1–12; 20:19–20; Hebrews 10:1–10; Matthew 4:14–23; 5:6,20; 6:33",
+      "accessed": "2026-12-08",
+      "checked": true,
+      "notes": "Checked against the pinned local BSB corpus. Displayed biblical quotations are BSB."
+    }
+  ],
+  "reviews": [
+    {
+      "reviewer": "adversarial_llm",
+      "model": "gpt-6.1-terra (selected and reported by Codex runner)",
+      "date": "2026-12-08",
+      "prompt_version": "2",
+      "prompt_path": "editorial/review-prompts/prophecy-110-adversarial-2026-12-08.md",
+      "raw_output_path": "editorial/reviews/prophecy-110-adversarial-2026-12-08-raw.md",
+      "objections": [
+        {
+          "objection": "The seed’s fulfilment need not mean a specific advance forecast.",
+          "disposition": "accepted",
+          "reason": "Scope and verdict now explicitly distinguish John’s affirmed scriptural fulfilment from the question of a separately demonstrable advance prediction. No rejection of theological typology is implied."
+        },
+        {
+          "objection": "Original lament does not exclude later application; already described gives excess chronological weight.",
+          "disposition": "accepted",
+          "reason": "Removed already described. The record speaks of how the psalm depicts betrayal without claiming when the betrayal occurred relative to composition; selective later application remains available."
+        },
+        {
+          "objection": "Prior knowledge does not prove a lack of friendship or entrusted responsibility.",
+          "disposition": "accepted",
+          "reason": "The record now expressly says that foreknowledge and entrusted responsibility can coexist. John omits the trusted-friend clause, but the reason is uncertain. Spurgeon’s explanation remains attributed as a suggestion rather than John’s demonstrated motive."
+        },
+        {
+          "objection": "A concrete correspondence and its historical independence are different issues.",
+          "disposition": "accepted",
+          "reason": "The table-companion betrayal is affirmed as more specific than generic opposition. The record makes no claim that the event was invented, and limits independence concerns to using John’s fulfilment assertion to prove its own interpretation."
+        },
+        {
+          "objection": "Narrative foreknowledge is not independent verification or disproof of historical foreknowledge.",
+          "disposition": "accepted",
+          "reason": "John 13:19 and 6:64,70 were checked directly. The copy consistently attributes advance knowledge to John’s portrayal and makes no broader historical ruling."
+        },
+        {
+          "objection": "A prediction need not name Judas; specify why the cited evidence is insufficient.",
+          "disposition": "accepted",
+          "reason": "The verdict now grounds the limitation in the psalm’s lament setting and John’s later selection/application rather than Judas being unnamed alone. Absence of the name is descriptive, not a universal requirement for prediction."
+        },
+        {
+          "objection": "The packet cannot settle all source-language or manuscript questions.",
+          "disposition": "accepted",
+          "reason": "The editor verified the UBS explanation of the heel image, Spurgeon’s comments and both BSB passages. No exact Hebrew–Greek identity or manuscript-history claim is made. The meaningful partial quotation is visible in the displayed texts."
+        },
+        {
+          "objection": "Category and confidence should describe textual reception rather than decide divine intention.",
+          "disposition": "accepted",
+          "reason": "Added an explicit scope statement limiting high confidence to John’s explicit application and the limits of the cited proof. The category records a later reuse without claiming to disprove a Christian account of fulfilment."
+        }
+      ]
+    }
+  ],
+  "human_review": {
+    "required": false,
+    "questions": []
+  },
+  "publication_copy": {
+    "title": "Betrayed by a table companion",
+    "scripture_excerpt": "Even my close friend whom I trusted, the one who shared my bread, has lifted up his heel against me.",
+    "website": {
+      "description": "Did Psalm 41 predict Judas betraying Jesus?",
+      "summary": "John explicitly applies the shared-bread betrayal to Judas, while selecting only part of the psalm’s description.",
+      "christian_case": "John says Scripture is fulfilled in the betrayal by a bread-sharing companion, and Jesus announces it beforehand. Spurgeon reads Judas as the later counterpart to the psalmist’s betrayer.",
+      "critical_case": "The psalm laments an ill speaker’s betrayal by a trusted companion. John selects the shared-bread betrayal and omits the trust clause; the reason is uncertain, and knowing beforehand need not exclude trust. The lament and later application do not by themselves establish a distinct advance forecast.",
+      "verdict_label": "An explicit scriptural application",
+      "verdict": "John explicitly applies the table-companion betrayal to Judas as fulfilment. The concrete Christian correspondence survives. The psalm’s lament and John’s later selection establish this application more directly than a separately demonstrable advance forecast."
+    },
+    "carousel": [
+      {
+        "heading": "Did Psalm 41 predict Judas’s betrayal?",
+        "body": "The psalmist laments a trusted companion who shared his bread and turned against him. John explicitly applies part of this verse to Judas.",
+        "alt_text": "Did Psalm 41 predict Judas’s betrayal? The psalmist laments a trusted companion who shared his bread and turned against him. John explicitly applies part of this verse to Judas."
+      },
+      {
+        "heading": "John calls it fulfilment",
+        "body": "The shared meal makes the link concrete. John also presents Jesus announcing the betrayal before it happens.",
+        "alt_text": "John calls it fulfilment The shared meal makes the link concrete. John also presents Jesus announcing the betrayal before it happens."
+      },
+      {
+        "heading": "John selects part of the verse",
+        "body": "He quotes the bread-sharing betrayal but omits the trusted-friend clause. The psalm voices its speaker’s distress; John gives that language a new application to Judas.",
+        "alt_text": "John selects part of the verse He quotes the bread-sharing betrayal but omits the trusted-friend clause. The psalm voices its speaker’s distress; John gives that language a new application to Judas."
+      }
+    ]
+  }
+}

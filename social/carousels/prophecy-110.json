@@ -1,0 +1,48 @@
+{
+   "caption" : "John explicitly applies Psalm 41’s bread-sharing betrayal to Judas. He selects part of the verse and portrays Jesus knowing beforehand: a clear Christian application, not an independently proved forecast.",
+   "claim_id" : "prophecy-110",
+   "editorial_status" : "ready_to_publish",
+   "hashtags" : [
+      "#Bible",
+      "#Jesus",
+      "#Prophecy",
+      "#Christianity",
+      "#NonProphet"
+   ],
+   "schema_version" : 1,
+   "slides" : [
+      {
+         "alt_text" : "Editorial slide: Did Psalm 41 predict Judas’s betrayal? The psalmist laments a trusted companion who shared his bread and turned against him. John explicitly applies part of this verse to Judas.",
+         "body" : "The psalmist laments a trusted companion who shared his bread and turned against him. John explicitly applies part of this verse to Judas.",
+         "heading" : "Did Psalm 41 predict Judas’s betrayal?",
+         "type" : "editorial"
+      },
+      {
+         "alt_text" : "The BSB text of Ps 41:9: Even my close friend whom I trusted, the one who shared my bread, has lifted up his heel against me.",
+         "body" : "Even my close friend whom I trusted, the one who shared my bread, has lifted up his heel against me.",
+         "heading" : "Ps 41:9",
+         "type" : "scripture"
+      },
+      {
+         "alt_text" : "The claimed New Testament fulfilment in Jn 13:18, BSB: I am not speaking about all of you; I know whom I have chosen. But this is to fulfill the Scripture: ‘The one who shares My bread has lifted up his heel against Me.’",
+         "body" : "I am not speaking about all of you; I know whom I have chosen. But this is to fulfill the Scripture: ‘The one who shares My bread has lifted up his heel against Me.’",
+         "heading" : "Claimed fulfilment · Jn 13:18",
+         "type" : "scripture"
+      },
+      {
+         "alt_text" : "Editorial slide: John calls it fulfilment The shared meal makes the link concrete. John also presents Jesus announcing the betrayal before it happens.",
+         "body" : "The shared meal makes the link concrete. John also presents Jesus announcing the betrayal before it happens.",
+         "heading" : "John calls it fulfilment",
+         "type" : "editorial"
+      },
+      {
+         "alt_text" : "Editorial slide: John selects part of the verse He quotes the bread-sharing betrayal but omits the trusted-friend clause. The psalm voices its speaker’s distress; John gives that language a new application to Judas.",
+         "body" : "He quotes the bread-sharing betrayal but omits the trusted-friend clause. The psalm voices its speaker’s distress; John gives that language a new application to Judas.",
+         "heading" : "John selects part of the verse",
+         "type" : "editorial"
+      }
+   ],
+   "source_url" : "https://nonprophet.app/claims/prophecy-110/",
+   "title" : "Betrayed by a table companion",
+   "verdict_category" : "retrospective_rereading"
+}

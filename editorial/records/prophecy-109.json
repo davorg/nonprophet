@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "claim_id": "prophecy-109",
+  "status": "ready_to_publish",
+  "claim": {
+    "precise": "Psalm 40:14 is connected with the arrest party drawing back and falling when Jesus identifies himself in John 18:4–6.",
+    "type": "later_christian_typology",
+    "scope_notes": "The seed’s confrontation wording is broad, but the strongest documented comparison is backward movement. Assess this particular incident rather than implying that John reports defeat or shame. The verdict tests what the cited texts establish as a specific advance forecast; it does not disprove a Christian account of divinely intended fulfilment. The reception categories describe the visible textual relationship."
+  },
+  "context": {
+    "summary": "Psalm 40:13–15 asks God for rescue and the defeat and humiliation of life-threatening enemies. John 18:1–12 describes an arrest in a garden, including the party’s retreat and fall, followed by further exchange and Jesus’s arrest.",
+    "shared_context_id": "psalms-40-41"
+  },
+  "strongest_case": {
+    "summary": "Gill explicitly links being driven backward in Psalm 40:14 with the party coming with Judas in John 18:6. The correspondence involves hostile intent and backward movement, while John presents Jesus as knowing what is coming and stepping forward. Christians can see the event as revealing authority even when Jesus permits the arrest.",
+    "reasoning": [
+      "Gill makes this precise connection rather than supplying an unrelated general claim.",
+      "The psalm’s threat-to-life setting fits the lethal opposition surrounding Jesus’s arrest.",
+      "The retreat and fall supply a concrete narrative counterpart to being driven back, without requiring the entire arrest to fail."
+    ],
+    "source_ids": [
+      "src-gill",
+      "src-bsb-v59"
+    ]
+  },
+  "critical_case": {
+    "summary": "Psalm 40:14 prays for the defeat and humiliation of life-threatening enemies; the UBS handbook understands being turned back as defeat and dismissal. John’s arrest party physically retreats and falls, then arrests Jesus. This does not disprove Gill’s selected correspondence or a Christian display of authority. It does limit the equation with the prayer’s fuller outcome; the arrest passage neither reports shame nor cites Psalm 40.",
+    "reasoning": [
+      "Prayer, later Christian application and a specific advance announcement are different claims.",
+      "The psalm does not specify falling to the ground or a speaker’s self-identification.",
+      "John’s narrative allows a theological display of authority while also showing that the arrest succeeds.",
+      "The lack of a report of shame does not establish that nobody felt ashamed; the correspondence is limited by what the narrative actually states."
+    ],
+    "source_ids": [
+      "src-gill",
+      "src-ubs-40-14-15",
+      "src-bsb-v59"
+    ]
+  },
+  "textual_issues": [
+    {
+      "issue": "BSB renders the enemies being repelled; the UBS handbook explains turned back as defeat and being sent away. A literal backward movement in John is a narrower counterpart, not an exact reproduction of the prayer’s full meaning.",
+      "significance": "material",
+      "source_ids": [
+        "src-ubs-40-14-15",
+        "src-bsb-v59"
+      ]
+    }
+  ],
+  "verdict": {
+    "category": "plausible_typology_not_prediction",
+    "summary": "The arrest party’s retreat supports Gill’s documented Christian comparison with enemies driven back. This selected correspondence remains meaningful even though the arrest proceeds. The passage does not establish a specific advance forecast or identify Psalm 40 as its source.",
+    "confidence": "medium"
+  },
+  "sources": [
+    {
+      "id": "src-gill",
+      "tier": 3,
+      "stance": "christian_case",
+      "type": "commentary",
+      "title": "Exposition of the Old Testament (1746–1763)",
+      "author": "John Gill",
+      "publisher": "Bible Hub",
+      "url": "https://biblehub.com/commentaries/gill/psalms/40.htm",
+      "locator": "Exposition of vv. 12–14, especially the explicit John 18:6 cross-reference",
+      "accessed": "2026-12-08",
+      "checked": true,
+      "notes": "Opened the relevant exposition. Gill reads Christ as the psalm’s speaker and v. 12 as sins borne for others; those are theological interpretations, not independently established original meanings."
+    },
+    {
+      "id": "src-ubs-40-14-15",
+      "tier": 2,
+      "stance": "critical_case",
+      "type": "commentary",
+      "title": "A Handbook on the Book of Psalms (1991)",
+      "author": "Robert G. Bratcher and William D. Reyburn",
+      "publisher": "United Bible Societies; excerpt hosted by TIPs",
+      "url": "https://tips.translation.bible/story/translation-commentary-on-psalm-4014-4015/",
+      "locator": "Commentary on Psalm 40:14–15",
+      "accessed": "2026-12-08",
+      "checked": true,
+      "notes": ""
+    },
+    {
+      "id": "src-bsb-v59",
+      "tier": 1,
+      "stance": "primary_text",
+      "type": "biblical_text",
+      "title": "Berean Standard Bible v5.9",
+      "author": "BSB Publishing",
+      "publisher": "BSB Publishing",
+      "url": "https://github.com/BSB-publishing/bsb2usfm/releases/tag/v5.9",
+      "locator": "Psalms 40–41; Psalm 30:3; 35:4; 70:2; John 4:34; 6:64,70; 13:18–30; 18:1–12; 20:19–20; Hebrews 10:1–10; Matthew 4:14–23; 5:6,20; 6:33",
+      "accessed": "2026-12-08",
+      "checked": true,
+      "notes": "Checked against the pinned local BSB corpus. Displayed biblical quotations are BSB."
+    }
+  ],
+  "reviews": [
+    {
+      "reviewer": "adversarial_llm",
+      "model": "gpt-6.1-terra (selected and reported by Codex runner)",
+      "date": "2026-12-08",
+      "prompt_version": "2",
+      "prompt_path": "editorial/review-prompts/prophecy-109-adversarial-2026-12-08.md",
+      "raw_output_path": "editorial/reviews/prophecy-109-adversarial-2026-12-08-raw.md",
+      "objections": [
+        {
+          "objection": "Gill’s narrow comparison should not be tested as a prediction that the whole arrest must fail.",
+          "disposition": "accepted",
+          "reason": "Removed permanent defeat from the verdict and clarified the scope. Gill’s documented point is the backward movement; the final record affirms that limited comparison."
+        },
+        {
+          "objection": "The later arrest limits the scene’s correspondence but does not refute a display of authority.",
+          "disposition": "accepted",
+          "reason": "The text now presents arrest as context for the temporary retreat, not a disproof of typological meaning. The unreported shame and the idiom’s broader defeat sense limit the specific predictive claim."
+        },
+        {
+          "objection": "The strongest Christian rebuttal allows selected correspondence rather than every requested outcome.",
+          "disposition": "accepted",
+          "reason": "The strongest case and publication copy explicitly allow Jesus to display authority while permitting arrest. The verdict retains a partial Christian correspondence."
+        },
+        {
+          "objection": "Gill’s comparison does not show that Gill himself classifies it as typology rather than prediction.",
+          "disposition": "accepted",
+          "reason": "The record identifies later Christian interpretation as the claim type. Plausible typology is the project’s evaluation of the correspondence, not a label attributed to Gill."
+        },
+        {
+          "objection": "Repelled and driven backward need translation care.",
+          "disposition": "accepted",
+          "reason": "The checked UBS handbook interprets turning back as defeat and being sent away. BSB’s repelled is displayed; John’s physical retreat is described as a narrower correspondence, not an exact equivalent."
+        },
+        {
+          "objection": "Unreported shame, recurring language, non-citation and timing should not be overinterpreted.",
+          "disposition": "accepted",
+          "reason": "Final wording says that the arrest passage does not report shame, not that no one felt it. It avoids an exact timing claim, confines non-citation to this passage, and uses Psalms 70:2 and 35:4 only to demonstrate recurring wording, not to disprove prophetic application."
+        },
+        {
+          "objection": "A real link might imply literary dependence.",
+          "disposition": "accepted",
+          "reason": "Changed the social heading to The backward movement fits. The record establishes an observable correspondence and Gill’s interpretation without claiming that John deliberately quotes Psalm 40."
+        }
+      ]
+    }
+  ],
+  "human_review": {
+    "required": false,
+    "questions": []
+  },
+  "publication_copy": {
+    "title": "Enemies drawing back in the garden",
+    "scripture_excerpt": "May those who seek my life be ashamed and confounded; may those who wish me harm be repelled and humiliated.",
+    "website": {
+      "description": "Did Psalm 40 predict Jesus’s enemies drawing back?",
+      "summary": "The backward movement fits Gill’s Christian comparison; the party’s subsequent arrest of Jesus limits the scene’s wider correspondence.",
+      "christian_case": "Gill explicitly connects enemies being driven backward with the party falling back before Jesus in the garden. Christians can read the moment as a display of Jesus’s authority amid deadly opposition.",
+      "critical_case": "The psalm prays for defeated and humiliated enemies. John’s arrest party briefly retreats, then arrests Jesus. This can still display authority, but the arrest passage neither reports their shame nor cites Psalm 40. The selected resemblance does not establish a specific advance forecast.",
+      "verdict_label": "A partial Christian correspondence",
+      "verdict": "The arrest party’s retreat supports Gill’s documented Christian comparison with enemies driven back. This selected correspondence remains meaningful even though the arrest proceeds. The passage does not establish a specific advance forecast or identify Psalm 40 as its source."
+    },
+    "carousel": [
+      {
+        "heading": "Did Psalm 40 predict the garden confrontation?",
+        "body": "The psalm asks for enemies to be driven back. John says the arrest party drew back and fell when Jesus identified himself.",
+        "alt_text": "Did Psalm 40 predict the garden confrontation? The psalm asks for enemies to be driven back. John says the arrest party drew back and fell when Jesus identified himself."
+      },
+      {
+        "heading": "The backward movement fits",
+        "body": "Gill explicitly connects these scenes. Christians can see Jesus showing authority even while facing arrest.",
+        "alt_text": "The backward movement fits Gill explicitly connects these scenes. Christians can see Jesus showing authority even while facing arrest."
+      },
+      {
+        "heading": "The arrest still goes ahead",
+        "body": "The psalm asks for defeated and humiliated enemies. John describes a temporary retreat, then Jesus’s arrest. He does not cite Psalm 40 or report their shame.",
+        "alt_text": "The arrest still goes ahead The psalm asks for defeated and humiliated enemies. John describes a temporary retreat, then Jesus’s arrest. He does not cite Psalm 40 or report their shame."
+      }
+    ]
+  }
+}

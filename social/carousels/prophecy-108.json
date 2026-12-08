@@ -1,0 +1,48 @@
+{
+   "caption" : "Psalm 40’s public proclamation fits a broad Christian reading of Jesus’s preaching. Matthew 4:17 announces repentance and the kingdom, but does not identify the psalm as a prediction.",
+   "claim_id" : "prophecy-108",
+   "editorial_status" : "ready_to_publish",
+   "hashtags" : [
+      "#Bible",
+      "#Jesus",
+      "#Prophecy",
+      "#Christianity",
+      "#NonProphet"
+   ],
+   "schema_version" : 1,
+   "slides" : [
+      {
+         "alt_text" : "Editorial slide: Did Psalm 40 predict Jesus’s preaching? The psalmist proclaims righteousness before an assembly. Matthew says Jesus began preaching repentance because the kingdom of heaven was near.",
+         "body" : "The psalmist proclaims righteousness before an assembly. Matthew says Jesus began preaching repentance because the kingdom of heaven was near.",
+         "heading" : "Did Psalm 40 predict Jesus’s preaching?",
+         "type" : "editorial"
+      },
+      {
+         "alt_text" : "The BSB text of Ps 40:9: I proclaim righteousness in the great assembly; behold, I do not seal my lips, as You, O LORD, do know.",
+         "body" : "I proclaim righteousness in the great assembly; behold, I do not seal my lips, as You, O LORD, do know.",
+         "heading" : "Ps 40:9",
+         "type" : "scripture"
+      },
+      {
+         "alt_text" : "The claimed New Testament fulfilment in Matt 4:17, BSB: From that time on Jesus began to preach, “Repent, for the kingdom of heaven is near.”",
+         "body" : "From that time on Jesus began to preach, “Repent, for the kingdom of heaven is near.”",
+         "heading" : "Claimed fulfilment · Matt 4:17",
+         "type" : "scripture"
+      },
+      {
+         "alt_text" : "Editorial slide: The wider Christian theme fits Gill reads the speaker as Christ preaching publicly. Elsewhere in Matthew, Jesus explicitly teaches about righteousness.",
+         "body" : "Gill reads the speaker as Christ preaching publicly. Elsewhere in Matthew, Jesus explicitly teaches about righteousness.",
+         "heading" : "The wider Christian theme fits",
+         "type" : "editorial"
+      },
+      {
+         "alt_text" : "Editorial slide: The cited verse makes a broad match Proclamation and righteousness form a Christian theme across the wider texts. But Matthew’s cited verse announces repentance and the kingdom without quoting Psalm 40. The pairing does not establish a specific forecast.",
+         "body" : "Proclamation and righteousness form a Christian theme across the wider texts. But Matthew’s cited verse announces repentance and the kingdom without quoting Psalm 40. The pairing does not establish a specific forecast.",
+         "heading" : "The cited verse makes a broad match",
+         "type" : "editorial"
+      }
+   ],
+   "source_url" : "https://nonprophet.app/claims/prophecy-108/",
+   "title" : "Proclaiming righteousness publicly",
+   "verdict_category" : "thematic_parallel_only"
+}

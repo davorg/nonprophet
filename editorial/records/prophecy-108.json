@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "claim_id": "prophecy-108",
+  "status": "ready_to_publish",
+  "claim": {
+    "precise": "Psalm 40:9 is paired with Jesus beginning to preach repentance and the kingdom in Matthew 4:17, as a prediction of preaching righteousness in Israel.",
+    "type": "thematic_parallel",
+    "scope_notes": "Assess the inherited verse pairing. Do not infer that Matthew never portrays Jesus teaching righteousness; the wider Gospel does so. The issue is whether this verse establishes Psalm 40 as an advance forecast. The verdict tests what the cited texts establish as a specific advance forecast; it does not disprove a Christian account of divinely intended fulfilment. The reception categories describe the visible textual relationship."
+  },
+  "context": {
+    "summary": "Psalm 40:9–10 describes public testimony about God’s saving righteousness before an assembly. Matthew 4:17 introduces Jesus’s proclamation that people should repent because the kingdom of heaven is near.",
+    "shared_context_id": "psalms-40-41"
+  },
+  "strongest_case": {
+    "summary": "Gill reads the speaker as Christ preaching the righteousness he brings to believers, publicly among Israel. The nearby psalmic words are applied to Christ in Hebrews 10, giving Christians a reason to extend the reading to his proclamation. Matthew’s wider account joins public preaching and righteousness, so the theological comparison is intelligible.",
+    "reasoning": [
+      "Both passages portray public proclamation in Israel.",
+      "Matthew 5:6,20 and 6:33 explicitly connect Jesus’s teaching with righteousness.",
+      "Gill documents a stronger Christian reading than merely identifying any preacher with the psalm."
+    ],
+    "source_ids": [
+      "src-gill",
+      "src-bsb-v59"
+    ]
+  },
+  "critical_case": {
+    "summary": "The UBS handbook reads the psalm as testimony about God’s saving help in a worshiping assembly. Matthew 4:17 reports a call to repent and the nearness of the kingdom, not a quotation of Psalm 40. Public preaching and divine righteousness fit many religious speakers. The cited pairing does not establish a distinctive prediction, even though the wider Christian comparison remains coherent.",
+    "reasoning": [
+      "The message in the cited Matthew verse and the psalm’s thanksgiving are related but not identical.",
+      "Matthew’s explicit fulfilment quotation just before this passage concerns Isaiah, not Psalm 40.",
+      "Hebrews quotes vv. 6–8; extending that identification to v. 9 is a further interpretive step."
+    ],
+    "source_ids": [
+      "src-gill",
+      "src-ubs-40-9-10",
+      "src-bsb-v59"
+    ]
+  },
+  "textual_issues": [
+    {
+      "issue": "The psalm’s righteousness concerns God’s saving action in the UBS reading, not simply instructions for moral behaviour. Gill reads it through Christ’s saving righteousness. This affects the message being compared with Matthew’s kingdom proclamation.",
+      "significance": "material",
+      "source_ids": [
+        "src-ubs-40-9-10",
+        "src-gill",
+        "src-bsb-v59"
+      ]
+    }
+  ],
+  "verdict": {
+    "category": "thematic_parallel_only",
+    "summary": "The combined themes of public proclamation and righteousness support an intelligible Christian reading. The inherited Matthew verse does not establish that Psalm 40 specifically forecast Jesus’s preaching.",
+    "confidence": "high"
+  },
+  "sources": [
+    {
+      "id": "src-gill",
+      "tier": 3,
+      "stance": "christian_case",
+      "type": "commentary",
+      "title": "Exposition of the Old Testament (1746–1763)",
+      "author": "John Gill",
+      "publisher": "Bible Hub",
+      "url": "https://biblehub.com/commentaries/gill/psalms/40.htm",
+      "locator": "Exposition of vv. 8–10",
+      "accessed": "2026-12-08",
+      "checked": true,
+      "notes": "Opened the relevant exposition. Gill reads Christ as the psalm’s speaker and v. 12 as sins borne for others; those are theological interpretations, not independently established original meanings."
+    },
+    {
+      "id": "src-ubs-40-9-10",
+      "tier": 2,
+      "stance": "critical_case",
+      "type": "commentary",
+      "title": "A Handbook on the Book of Psalms (1991)",
+      "author": "Robert G. Bratcher and William D. Reyburn",
+      "publisher": "United Bible Societies; excerpt hosted by TIPs",
+      "url": "https://tips.translation.bible/story/translation-commentary-on-psalm-409-4010/",
+      "locator": "Commentary on Psalm 40:9–10",
+      "accessed": "2026-12-08",
+      "checked": true,
+      "notes": ""
+    },
+    {
+      "id": "src-bsb-v59",
+      "tier": 1,
+      "stance": "primary_text",
+      "type": "biblical_text",
+      "title": "Berean Standard Bible v5.9",
+      "author": "BSB Publishing",
+      "publisher": "BSB Publishing",
+      "url": "https://github.com/BSB-publishing/bsb2usfm/releases/tag/v5.9",
+      "locator": "Psalms 40–41; Psalm 30:3; 35:4; 70:2; John 4:34; 6:64,70; 13:18–30; 18:1–12; 20:19–20; Hebrews 10:1–10; Matthew 4:14–23; 5:6,20; 6:33",
+      "accessed": "2026-12-08",
+      "checked": true,
+      "notes": "Checked against the pinned local BSB corpus. Displayed biblical quotations are BSB."
+    }
+  ],
+  "reviews": [
+    {
+      "reviewer": "adversarial_llm",
+      "model": "gpt-6.1-terra (selected and reported by Codex runner)",
+      "date": "2026-12-08",
+      "prompt_version": "2",
+      "prompt_path": "editorial/review-prompts/prophecy-108-adversarial-2026-12-08.md",
+      "raw_output_path": "editorial/reviews/prophecy-108-adversarial-2026-12-08-raw.md",
+      "objections": [
+        {
+          "objection": "The Christian argument is stronger than public preaching alone.",
+          "disposition": "accepted",
+          "reason": "Revised the final social assessment to acknowledge the combined proclamation and righteousness theme. Gill’s saving-righteousness reading and the Christian extension from Hebrews remain in the record and website."
+        },
+        {
+          "objection": "Rather than evidence overstates the weakness of a broad parallel.",
+          "disposition": "accepted",
+          "reason": "The verdict now says the theme does not establish a distinctive advance forecast. It does not claim that thematic correspondence is never evidence for a Christian interpretation."
+        },
+        {
+          "objection": "Righteousness, repentance and kingdom are related in Matthew.",
+          "disposition": "accepted",
+          "reason": "Matthew 5:6,20 and 6:33 were read directly. The record acknowledges their relationship while retaining the distinction between the precise wording of 4:17 and Psalm 40’s saving-help proclamation."
+        },
+        {
+          "objection": "Keep original-context interpretation, Gill’s reception and Hebrews’ use distinct.",
+          "disposition": "accepted",
+          "reason": "The record attributes the worshiping-assembly and saving-help reading to the UBS handbook and Gill’s interpretation to Gill. Hebrews 10:5–10 was checked directly; it does not quote v. 9."
+        },
+        {
+          "objection": "In Israel and worshipers require context beyond the isolated verse.",
+          "disposition": "accepted",
+          "reason": "Matthew 4:15–16,23 locates the ministry in Galilee and the UBS handbook identifies the assembly as Israel gathered for worship. These are contextual readings, not words claimed to occur in Matthew 4:17 itself."
+        },
+        {
+          "objection": "Avoid broader non-citation and variant assertions than the evidence warrants.",
+          "disposition": "accepted",
+          "reason": "Wording now says the cited Matthew verse does not quote Psalm 40. The argument does not depend on the precise wording of the Matthew 6:33 variant or on the Psalm 40:6 ears/body variant, which receives separate treatment in claim 107."
+        },
+        {
+          "objection": "Fits should mean an intelligible interpretation rather than proven fulfilment.",
+          "disposition": "accepted",
+          "reason": "The scope and verdict expressly preserve a coherent wider Christian reading while assessing the inherited verse pairing as evidence for a forecast."
+        }
+      ]
+    }
+  ],
+  "human_review": {
+    "required": false,
+    "questions": []
+  },
+  "publication_copy": {
+    "title": "Proclaiming righteousness publicly",
+    "scripture_excerpt": "I proclaim righteousness in the great assembly; behold, I do not seal my lips, as You, O LORD, do know.",
+    "website": {
+      "description": "Did Psalm 40 predict Jesus preaching righteousness?",
+      "summary": "The broader Gospel fits the theme, but the cited verse announces repentance and the kingdom without citing Psalm 40.",
+      "christian_case": "Gill reads the psalm as Christ publicly announcing the righteousness he brings. Matthew portrays Jesus preaching in Israel and elsewhere explicitly teaching righteousness.",
+      "critical_case": "The UBS handbook reads Psalm 40 as proclaiming God’s saving help before worshipers. Matthew 4:17 announces repentance and the kingdom without quoting Psalm 40. The wider Gospel links kingdom and righteousness, but the cited pairing does not establish a specific forecast.",
+      "verdict_label": "A broad preaching parallel",
+      "verdict": "The combined themes of public proclamation and righteousness support an intelligible Christian reading. The inherited Matthew verse does not establish that Psalm 40 specifically forecast Jesus’s preaching."
+    },
+    "carousel": [
+      {
+        "heading": "Did Psalm 40 predict Jesus’s preaching?",
+        "body": "The psalmist proclaims righteousness before an assembly. Matthew says Jesus began preaching repentance because the kingdom of heaven was near.",
+        "alt_text": "Did Psalm 40 predict Jesus’s preaching? The psalmist proclaims righteousness before an assembly. Matthew says Jesus began preaching repentance because the kingdom of heaven was near."
+      },
+      {
+        "heading": "The wider Christian theme fits",
+        "body": "Gill reads the speaker as Christ preaching publicly. Elsewhere in Matthew, Jesus explicitly teaches about righteousness.",
+        "alt_text": "The wider Christian theme fits Gill reads the speaker as Christ preaching publicly. Elsewhere in Matthew, Jesus explicitly teaches about righteousness."
+      },
+      {
+        "heading": "The cited verse makes a broad match",
+        "body": "Proclamation and righteousness form a Christian theme across the wider texts. But Matthew’s cited verse announces repentance and the kingdom without quoting Psalm 40. The pairing does not establish a specific forecast.",
+        "alt_text": "The cited verse makes a broad match Proclamation and righteousness form a Christian theme across the wider texts. But Matthew’s cited verse announces repentance and the kingdom without quoting Psalm 40. The pairing does not establish a specific forecast."
+      }
+    ]
+  }
+}

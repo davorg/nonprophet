@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "claim_id": "prophecy-106",
+  "status": "ready_to_publish",
+  "claim": {
+    "precise": "Psalm 40:2–5 is claimed to predict resurrection joy, paired with the disciples rejoicing at the risen Jesus in John 20:20.",
+    "type": "later_christian_typology",
+    "scope_notes": "The seed expressly calls the joy predicted. Assess that forecast separately from a Christian rescue-and-praise pattern. The psalm’s speaker praises God; John’s disciples rejoice at seeing Jesus. The verdict tests what the cited texts establish as a specific advance forecast; it does not disprove a Christian account of divinely intended fulfilment. The reception categories describe the visible textual relationship."
+  },
+  "context": {
+    "summary": "Psalm 40 begins with thanksgiving for rescue, firm footing and a new song; it later returns to distress and confession in v. 12. John 20:19–20 depicts Jesus appearing to frightened disciples, showing his hands and side, and their rejoicing.",
+    "shared_context_id": "psalms-40-41"
+  },
+  "strongest_case": {
+    "summary": "Gill explicitly reads the pit as Christ’s suffering and grave, the rescue as resurrection and the new song as the praise shared by Christ and his people. Hebrews’ use of vv. 6–8 gives Christians an additional reason to read the surrounding psalm through Jesus. On that approach, the disciples’ joy belongs to a wider pattern of deliverance celebrated by others.",
+    "reasoning": [
+      "Rescue from a death-associated pit followed by praise is a meaningful Christian resurrection pattern.",
+      "Gill documents this interpretation rather than merely noticing a shared word about happiness.",
+      "The psalm’s witnesses see the deliverance and trust God; John’s disciples see Jesus and rejoice, though the responses are not identical."
+    ],
+    "source_ids": [
+      "src-gill",
+      "src-bsb-v59"
+    ]
+  },
+  "critical_case": {
+    "summary": "The UBS handbook reads the pit and mud as imagery for danger near death, from which the speaker regains safety. This death-related imagery makes the Christian reading intelligible but does not itself narrate a death and return to life. The new song belongs to the rescued speaker, while John reports the disciples’ joy. John 20:20 does not quote Psalm 40 or identify it as a forecast.",
+    "reasoning": [
+      "The pit can evoke Sheol without demonstrating that the speaker had literally died.",
+      "Rescue, praise, fear, trust and the disciples’ joy should not be treated as interchangeable details.",
+      "Hebrews quotes vv. 6–8, not the cited rescue-and-joy verses; that later use supplies an interpretive bridge rather than independent proof of every proposed prediction.",
+      "Psalm 40:12’s reference to the speaker’s sins complicates a complete identification with Jesus. Gill answers by reading these as others’ sins borne by Christ; the rescue comparison need not require every detail to transfer."
+    ],
+    "source_ids": [
+      "src-gill",
+      "src-ubs-40-1-2",
+      "src-ubs-40-3",
+      "src-bsb-v59"
+    ]
+  },
+  "textual_issues": [
+    {
+      "issue": "The pit and miry clay can evoke Sheol and mortal danger. The UBS handbook understands rescue from near death, not an explicit report of return after death. BSB’s pit of despair does not settle whether the imagery is literal.",
+      "significance": "material",
+      "source_ids": [
+        "src-ubs-40-1-2",
+        "src-bsb-v59"
+      ]
+    }
+  ],
+  "verdict": {
+    "category": "plausible_typology_not_prediction",
+    "summary": "Gill’s Christian reading joins rescue, the speaker’s praise and others seeing and responding. This coherent resurrection pattern survives, but the psalm’s rescue imagery and John’s rejoicing disciples do not establish a specific advance forecast of this appearance.",
+    "confidence": "medium"
+  },
+  "sources": [
+    {
+      "id": "src-gill",
+      "tier": 3,
+      "stance": "christian_case",
+      "type": "commentary",
+      "title": "Exposition of the Old Testament (1746–1763)",
+      "author": "John Gill",
+      "publisher": "Bible Hub",
+      "url": "https://biblehub.com/commentaries/gill/psalms/40.htm",
+      "locator": "Introduction; exposition of vv. 1–3 and 12",
+      "accessed": "2026-12-08",
+      "checked": true,
+      "notes": "Opened the relevant exposition. Gill reads Christ as the psalm’s speaker and v. 12 as sins borne for others; those are theological interpretations, not independently established original meanings."
+    },
+    {
+      "id": "src-ubs-40-1-2",
+      "tier": 2,
+      "stance": "critical_case",
+      "type": "commentary",
+      "title": "A Handbook on the Book of Psalms (1991)",
+      "author": "Robert G. Bratcher and William D. Reyburn",
+      "publisher": "United Bible Societies; excerpt hosted by TIPs",
+      "url": "https://tips.translation.bible/story/translation-commentary-on-psalm-401-402/",
+      "locator": "Commentary on Psalm 40:1–2",
+      "accessed": "2026-12-08",
+      "checked": true,
+      "notes": ""
+    },
+    {
+      "id": "src-ubs-40-3",
+      "tier": 2,
+      "stance": "critical_case",
+      "type": "commentary",
+      "title": "A Handbook on the Book of Psalms (1991)",
+      "author": "Robert G. Bratcher and William D. Reyburn",
+      "publisher": "United Bible Societies; excerpt hosted by TIPs",
+      "url": "https://tips.translation.bible/story/translation-commentary-on-psalm-403/",
+      "locator": "Commentary on Psalm 40:3",
+      "accessed": "2026-12-08",
+      "checked": true,
+      "notes": ""
+    },
+    {
+      "id": "src-bsb-v59",
+      "tier": 1,
+      "stance": "primary_text",
+      "type": "biblical_text",
+      "title": "Berean Standard Bible v5.9",
+      "author": "BSB Publishing",
+      "publisher": "BSB Publishing",
+      "url": "https://github.com/BSB-publishing/bsb2usfm/releases/tag/v5.9",
+      "locator": "Psalms 40–41; Psalm 30:3; 35:4; 70:2; John 4:34; 6:64,70; 13:18–30; 18:1–12; 20:19–20; Hebrews 10:1–10; Matthew 4:14–23; 5:6,20; 6:33",
+      "accessed": "2026-12-08",
+      "checked": true,
+      "notes": "Checked against the pinned local BSB corpus. Displayed biblical quotations are BSB."
+    }
+  ],
+  "reviews": [
+    {
+      "reviewer": "adversarial_llm",
+      "model": "gpt-6.1-terra (selected and reported by Codex runner)",
+      "date": "2026-12-08",
+      "prompt_version": "2",
+      "prompt_path": "editorial/review-prompts/prophecy-106-adversarial-2026-12-08.md",
+      "raw_output_path": "editorial/reviews/prophecy-106-adversarial-2026-12-08-raw.md",
+      "objections": [
+        {
+          "objection": "The singer/disciple difference should not dismiss the shared praise and seeing in the Christian case.",
+          "disposition": "accepted",
+          "reason": "Gill on vv. 2–3 explicitly includes Christ and his people; Psalm 40:3 includes others who see and respond. Revised website and social copy state this collective pattern before distinguishing the particular responses."
+        },
+        {
+          "objection": "Define the forecast standard without excluding typological fulfilment.",
+          "disposition": "accepted",
+          "reason": "The scope tests the seed’s explicit word predicted as a specific advance forecast. It also affirms the documented theological pattern without requiring each narrative detail to match."
+        },
+        {
+          "objection": "Near-death imagery should be attributed as an interpretation.",
+          "disposition": "accepted",
+          "reason": "The verdict now refers to rescue imagery. The textual note and website attribute the near-death explanation to the UBS handbook rather than treating it as an explicit claim that the speaker died or nearly died."
+        },
+        {
+          "objection": "Hebrews supplies an interpretive bridge, not a direct quotation of the joy verses; non-citation cannot rule out an echo.",
+          "disposition": "accepted",
+          "reason": "Checked Hebrews 10:5–10 in the local BSB. It quotes Psalm 40:6–8 and interprets self-offering, not John 20’s disciples’ joy. No assertion that John cannot echo Psalm 40 is made."
+        },
+        {
+          "objection": "Whose joy is claimed needs clarification.",
+          "disposition": "accepted",
+          "reason": "The precise claim explicitly identifies the seed’s John 20:20 pairing with the disciples’ joy, while distinguishing the psalm’s singer and seeing witnesses. Gill’s broader shared-praise reading is preserved."
+        },
+        {
+          "objection": "The sin confession and Gill’s response should not be ignored in a whole-psalm identification.",
+          "disposition": "accepted",
+          "reason": "Added a critical reasoning note recording both v. 12 and Gill’s interpretation of others’ sins borne by Christ. The verdict does not depend on ruling out selective typology."
+        },
+        {
+          "objection": "The packet does not independently establish all source, variant or dating claims.",
+          "disposition": "accepted",
+          "reason": "The editor verified the opened Gill and UBS passages, Psalm 40 and Hebrews in the pinned BSB. No manuscript chronology, exclusive Greek reading or exact date of composition is asserted. Review provenance is supplied by the runner rather than the reviewer’s self-description."
+        }
+      ]
+    }
+  ],
+  "human_review": {
+    "required": false,
+    "questions": []
+  },
+  "publication_copy": {
+    "title": "Joy after rescue from the pit",
+    "scripture_excerpt": "He put a new song in my mouth, a hymn of praise to our God. Many will see and fear and put their trust in the LORD.",
+    "website": {
+      "description": "Did Psalm 40 predict joy at Jesus’s resurrection?",
+      "summary": "A Christian rescue-and-praise pattern fits, but the psalm’s singer and John’s rejoicing disciples are different participants.",
+      "christian_case": "Gill reads the pit as Christ’s suffering and grave, the rescue as resurrection, and the new song as praise shared with his people. The psalm also has others seeing and responding. Hebrews’ use of later lines gives Christians a further interpretive bridge.",
+      "critical_case": "The UBS handbook interprets the pit as rescue from near death, not an explicit death and resurrection. The speaker sings and witnesses respond with fear and trust; John’s disciples see Jesus and rejoice. These differences limit a specific forecast without defeating the broader shared-praise reading.",
+      "verdict_label": "A Christian rescue-and-praise pattern",
+      "verdict": "Gill’s Christian reading joins rescue, the speaker’s praise and others seeing and responding. This coherent resurrection pattern survives, but the psalm’s rescue imagery and John’s rejoicing disciples do not establish a specific advance forecast of this appearance."
+    },
+    "carousel": [
+      {
+        "heading": "Did Psalm 40 predict resurrection joy?",
+        "body": "Psalm 40 celebrates rescue from a pit and a new song of praise. John describes the disciples rejoicing when they see the risen Jesus.",
+        "alt_text": "Did Psalm 40 predict resurrection joy? Psalm 40 celebrates rescue from a pit and a new song of praise. John describes the disciples rejoicing when they see the risen Jesus."
+      },
+      {
+        "heading": "Christians see rescue followed by praise",
+        "body": "Gill reads the pit as Christ’s suffering and grave. He connects the rescue and new song with resurrection and shared praise.",
+        "alt_text": "Christians see rescue followed by praise Gill reads the pit as Christ’s suffering and grave. He connects the rescue and new song with resurrection and shared praise."
+      },
+      {
+        "heading": "The scenes still differ",
+        "body": "The psalm’s singer praises God, and others see and trust. John’s disciples see Jesus and rejoice. Christians can connect these responses, but the psalm does not explicitly describe death followed by resurrection.",
+        "alt_text": "The scenes still differ The psalm’s singer praises God, and others see and trust. John’s disciples see Jesus and rejoice. Christians can connect these responses, but the psalm does not explicitly describe death followed by resurrection."
+      }
+    ]
+  }
+}

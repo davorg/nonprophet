@@ -1,0 +1,48 @@
+{
+   "caption" : "Gill reads Psalm 40’s rescue and new song through Jesus’s resurrection. That Christian pattern fits, but the psalm does not expressly forecast the disciples’ joy in John 20.",
+   "claim_id" : "prophecy-106",
+   "editorial_status" : "ready_to_publish",
+   "hashtags" : [
+      "#Bible",
+      "#Jesus",
+      "#Prophecy",
+      "#Christianity",
+      "#NonProphet"
+   ],
+   "schema_version" : 1,
+   "slides" : [
+      {
+         "alt_text" : "Editorial slide: Did Psalm 40 predict resurrection joy? Psalm 40 celebrates rescue from a pit and a new song of praise. John describes the disciples rejoicing when they see the risen Jesus.",
+         "body" : "Psalm 40 celebrates rescue from a pit and a new song of praise. John describes the disciples rejoicing when they see the risen Jesus.",
+         "heading" : "Did Psalm 40 predict resurrection joy?",
+         "type" : "editorial"
+      },
+      {
+         "alt_text" : "The BSB text of Ps 40:2-5: He put a new song in my mouth, a hymn of praise to our God. Many will see and fear and put their trust in the LORD.",
+         "body" : "He put a new song in my mouth, a hymn of praise to our God. Many will see and fear and put their trust in the LORD.",
+         "heading" : "Ps 40:2-5",
+         "type" : "scripture"
+      },
+      {
+         "alt_text" : "The claimed New Testament fulfilment in Jn 20:20, BSB: After He had said this, He showed them His hands and His side. The disciples rejoiced when they saw the Lord.",
+         "body" : "After He had said this, He showed them His hands and His side. The disciples rejoiced when they saw the Lord.",
+         "heading" : "Claimed fulfilment · Jn 20:20",
+         "type" : "scripture"
+      },
+      {
+         "alt_text" : "Editorial slide: Christians see rescue followed by praise Gill reads the pit as Christ’s suffering and grave. He connects the rescue and new song with resurrection and shared praise.",
+         "body" : "Gill reads the pit as Christ’s suffering and grave. He connects the rescue and new song with resurrection and shared praise.",
+         "heading" : "Christians see rescue followed by praise",
+         "type" : "editorial"
+      },
+      {
+         "alt_text" : "Editorial slide: The scenes still differ The psalm’s singer praises God, and others see and trust. John’s disciples see Jesus and rejoice. Christians can connect these responses, but the psalm does not explicitly describe death followed by resurrection.",
+         "body" : "The psalm’s singer praises God, and others see and trust. John’s disciples see Jesus and rejoice. Christians can connect these responses, but the psalm does not explicitly describe death followed by resurrection.",
+         "heading" : "The scenes still differ",
+         "type" : "editorial"
+      }
+   ],
+   "source_url" : "https://nonprophet.app/claims/prophecy-106/",
+   "title" : "Joy after rescue from the pit",
+   "verdict_category" : "plausible_typology_not_prediction"
+}
