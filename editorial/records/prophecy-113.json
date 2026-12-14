@@ -1,0 +1,186 @@
+{
+  "schema_version": 1,
+  "claim_id": "prophecy-113",
+  "status": "ready_to_publish",
+  "claim": {
+    "precise": "Psalm 45:7 is explicitly applied to the Son in Hebrews 1:9 and connected with the Spirit descending on Jesus at his baptism in Matthew 3:16.",
+    "type": "nt_rereading",
+    "scope_notes": "The quotation is explicit; identification of the oil specifically with the Holy Spirit and baptism is a further Christian synthesis. Do not claim the psalm names the Spirit, a dove or baptism, or that Hebrews dates the anointing to that event. The forecast assessment does not disprove a Christian account of divinely intended fulfilment. Confidence concerns the documented textual relationship and the limits of the cited evidence, not a rejection of possible divine intention or theological fulfilment."
+  },
+  "context": {
+    "summary": "The wedding king is honored for righteous rule and anointed with joyful oil. Hebrews applies the wording to the Son; Matthew describes the Spirit descending and resting on Jesus after baptism. Acts 10:38 explicitly describes Jesus anointed with the Holy Spirit.",
+    "shared_context_id": "psalm-45"
+  },
+  "strongest_case": {
+    "summary": "Gill explicitly interprets the oil as the Holy Spirit rather than material oil and connects the anointing with Jesus’s baptism as well as his conception and birth. Hebrews supplies direct Christian reuse of the psalm, while Matthew’s descent scene and Acts 10:38 give the Spirit interpretation genuine NT footing.",
+    "reasoning": [
+      "Hebrews applies the actual anointing verse to Christ.",
+      "Matthew supplies the baptism scene; Acts supplies an explicit Spirit-anointing description.",
+      "Gill’s documented interpretation links the passages rather than relying only on the shared word oil.",
+      "In 1 Samuel 16:13 David’s oil anointing is accompanied by the Spirit’s arrival. That precedent strengthens a royal oil–Spirit association without proving a specific Psalm 45 allusion.",
+      "Gill explains the joy through Christ’s eagerness for his work and identifies the companions as his people. These are his readings, not a settled identification of the companions in Hebrews."
+    ],
+    "source_ids": [
+      "src-gill",
+      "src-bsb-v59"
+    ]
+  },
+  "critical_case": {
+    "summary": "The UBS Psalms handbook reads joyful oil in royal installation or festive happiness; neither the Hebrew psalm nor Hebrews 1:9 names the Holy Spirit. Hebrews’ quotation establishes Christian application but does not identify a baptismal fulfilment. A royal pattern can be read through Jesus without proving a forecast of that particular event.",
+    "reasoning": [
+      "Oil, Spirit and a dove are connected by Christian interpretation but are not interchangeable words in these texts.",
+      "The wedding setting and the king’s companions belong to the psalm’s context; the companions’ identity in Hebrews should not be assumed from the Hebrew setting.",
+      "Matthew’s variants about to him and he saw do not supply a Psalm 45 citation or determine the anointing claim."
+    ],
+    "source_ids": [
+      "src-gill",
+      "src-ubs-456-457",
+      "src-bsb-v59"
+    ]
+  },
+  "textual_issues": [
+    {
+      "issue": "The Hebrew oil-of-joy image can refer to a joyful royal appointment or to happiness bestowed on the king, according to the UBS handbook. Reading the oil as the Holy Spirit is Gill’s Christian interpretation, supported by Acts rather than required by the Hebrew phrase.",
+      "significance": "material",
+      "source_ids": [
+        "src-ubs-456-457",
+        "src-gill",
+        "src-bsb-v59"
+      ]
+    }
+  ],
+  "verdict": {
+    "category": "retrospective_rereading",
+    "summary": "Hebrews explicitly applies the joyful anointing to the Son. With Acts, Matthew and David’s oil-and-Spirit precedent, a Spirit interpretation is coherent. The psalm does not itself specify the Spirit or identify a particular anointing event; the baptismal scene is a further connection.",
+    "confidence": "high"
+  },
+  "sources": [
+    {
+      "id": "src-gill",
+      "tier": 3,
+      "stance": "christian_case",
+      "type": "commentary",
+      "title": "Exposition of the Old Testament (1746–1763)",
+      "author": "John Gill",
+      "publisher": "Bible Hub",
+      "url": "https://biblehub.com/commentaries/gill/psalms/45.htm",
+      "locator": "Introduction and exposition of Psalm 45:7",
+      "accessed": "2026-12-14",
+      "checked": true,
+      "notes": "Gill reads the marriage song directly as Christ and the church, not merely as a comparison he accepts after identifying a particular historical wedding. His claims about earlier Jewish interpreters are not independently adopted here."
+    },
+    {
+      "id": "src-ubs-456-457",
+      "tier": 2,
+      "stance": "critical_case",
+      "type": "commentary",
+      "title": "A Handbook on the Book of Psalms (1991)",
+      "author": "Robert G. Bratcher and William D. Reyburn",
+      "publisher": "United Bible Societies; excerpt hosted by TIPs",
+      "url": "https://tips.translation.bible/story/translation-commentary-on-psalm-456-457/",
+      "locator": "Psalm 45:6–7",
+      "accessed": "2026-12-14",
+      "checked": true,
+      "notes": ""
+    },
+    {
+      "id": "src-bsb-v59",
+      "tier": 1,
+      "stance": "primary_text",
+      "type": "biblical_text",
+      "title": "Berean Standard Bible v5.9",
+      "author": "BSB Publishing",
+      "publisher": "BSB Publishing",
+      "url": "https://github.com/BSB-publishing/bsb2usfm/releases/tag/v5.9",
+      "locator": "Psalm 45; Psalm 89:20; 1 Samuel 16:13; Hebrews 1; John 1:14–18; Luke 2:10–12; 4:16–30; Matthew 3:16–17; Acts 10:37–38; Ephesians 1:19–23",
+      "accessed": "2026-12-14",
+      "checked": true,
+      "notes": "Read directly in the pinned local corpus; all displayed Scripture is BSB."
+    }
+  ],
+  "reviews": [
+    {
+      "reviewer": "adversarial_llm",
+      "model": "gpt-6.1-terra (selected and reported by Codex runner)",
+      "date": "2026-12-14",
+      "prompt_version": "2",
+      "prompt_path": "editorial/review-prompts/prophecy-113-adversarial-2026-12-14.md",
+      "raw_output_path": "editorial/reviews/prophecy-113-adversarial-2026-12-14-raw.md",
+      "objections": [
+        {
+          "objection": "A general Spirit-anointing claim is broader than a forecast of the baptismal scene.",
+          "disposition": "accepted",
+          "reason": "Revised the verdict to assess both: a wider Spirit interpretation is coherent but not specified by the psalm; the particular baptismal scene is not specified either. The conclusion does not depend only on missing dove or baptism details."
+        },
+        {
+          "objection": "Later application and divine fulfilment are not mutually exclusive.",
+          "disposition": "accepted",
+          "reason": "The scope expressly limits the category to observable later Christian use and what the supplied texts specify. It leaves a theological account of intended fulfilment available."
+        },
+        {
+          "objection": "The cumulative Hebrews–Acts–Matthew argument needs its full weight.",
+          "disposition": "accepted",
+          "reason": "The strongest case and final verdict affirm this combined interpretation rather than requiring the word Spirit in every text as a condition for any legitimate Christian reading."
+        },
+        {
+          "objection": "Davidic oil-and-Spirit precedent strengthens the synthesis.",
+          "disposition": "accepted",
+          "reason": "Checked 1 Samuel 16:13 directly and added it to the strongest reasoning and website. It supplies a real biblical pattern without establishing that Hebrews intentionally refers to that episode."
+        },
+        {
+          "objection": "Acts 10:38 does not itself date the anointing to baptism.",
+          "disposition": "accepted",
+          "reason": "Read Acts 10:37–38. The context begins from John’s baptism, but the record does not claim that v. 38 alone fixes the moment of anointing. Gill’s inclusion of conception and birth remains explicit."
+        },
+        {
+          "objection": "Explain joy and companions without assuming identical meanings across texts.",
+          "disposition": "accepted",
+          "reason": "Gill on v. 7 explains joy through eagerness in Christ’s work and takes companions as his people. UBS gives royal or festive readings. These are attributed alternatives; the record assigns no certain identity to Hebrews’ companions."
+        },
+        {
+          "objection": "Verse 6 translation and Matthew variants do not settle the v. 7 synthesis.",
+          "disposition": "accepted",
+          "reason": "The relevant Hebrew/Greek issue receives separate specialist treatment in claim 112. This claim does not infer Spirit or baptism from the O God rendering or from Matthew’s to him / he saw variants."
+        },
+        {
+          "objection": "High confidence should not extend to a comprehensive theological rejection.",
+          "disposition": "accepted",
+          "reason": "The scope now attaches high confidence to Hebrews’ explicit reuse and the lack of an explicitly specified Spirit/baptism event in the quoted words, not to rejecting divine fulfilment."
+        }
+      ]
+    }
+  ],
+  "human_review": {
+    "required": false,
+    "questions": []
+  },
+  "publication_copy": {
+    "title": "Anointed with the oil of joy",
+    "scripture_excerpt": "You have loved righteousness and hated wickedness; therefore God, your God, has anointed you above your companions with the oil of joy.",
+    "website": {
+      "description": "Did Psalm 45 predict Jesus’s anointing by the Spirit?",
+      "summary": "Hebrews quotes the anointing verse; the link to the Holy Spirit at baptism draws on additional New Testament texts.",
+      "christian_case": "Hebrews gives the anointing to the Son; Acts explicitly names the Holy Spirit; Matthew describes the Spirit’s descent. David’s anointing also joins oil and Spirit. Gill reads the oil as the Spirit and includes baptism, conception and birth.",
+      "critical_case": "The psalm’s joyful oil belongs to royal praise; neither it nor Hebrews 1:9 names the Spirit or baptism. Those connections come from reading the texts together. The Christian pattern is coherent without proving a forecast of the baptismal event.",
+      "verdict_label": "Explicit reuse, with a further Spirit connection",
+      "verdict": "Hebrews explicitly applies the joyful anointing to the Son. With Acts, Matthew and David’s oil-and-Spirit precedent, a Spirit interpretation is coherent. The psalm does not itself specify the Spirit or identify a particular anointing event; the baptismal scene is a further connection."
+    },
+    "carousel": [
+      {
+        "heading": "Did Psalm 45 predict a Spirit anointing?",
+        "body": "Hebrews gives the king’s joyful anointing to the Son. Matthew describes the Spirit descending on Jesus after his baptism.",
+        "alt_text": "Did Psalm 45 predict a Spirit anointing? Hebrews gives the king’s joyful anointing to the Son. Matthew describes the Spirit descending on Jesus after his baptism."
+      },
+      {
+        "heading": "The Spirit connection fits",
+        "body": "Gill identifies the oil with the Spirit. Acts also explicitly says God anointed Jesus with the Holy Spirit.",
+        "alt_text": "The Spirit connection fits Gill identifies the oil with the Spirit. Acts also explicitly says God anointed Jesus with the Holy Spirit."
+      },
+      {
+        "heading": "The psalm does not specify the baptism",
+        "body": "Neither its oil of joy nor Hebrews’ quotation names the Spirit or a dove. The baptism connection comes from reading several passages together.",
+        "alt_text": "The psalm does not specify the baptism Neither its oil of joy nor Hebrews’ quotation names the Spirit or a dove. The baptism connection comes from reading several passages together."
+      }
+    ]
+  }
+}

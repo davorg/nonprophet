@@ -1,0 +1,48 @@
+{
+   "caption" : "Psalm 45 promises lasting royal fame. Ephesians gives Christ enduring supremacy, and Hebrews quotes the psalm’s throne verse. The themes fit, but the cited texts do not establish this specific forecast.",
+   "claim_id" : "prophecy-115",
+   "editorial_status" : "ready_to_publish",
+   "hashtags" : [
+      "#Bible",
+      "#Jesus",
+      "#Prophecy",
+      "#Christianity",
+      "#NonProphet"
+   ],
+   "schema_version" : 1,
+   "slides" : [
+      {
+         "alt_text" : "Editorial slide: Did Psalm 45 predict Jesus’s lasting fame? The poet promises to keep the king’s name alive for generations. Ephesians places Christ above every name, now and in the age to come.",
+         "body" : "The poet promises to keep the king’s name alive for generations. Ephesians places Christ above every name, now and in the age to come.",
+         "heading" : "Did Psalm 45 predict Jesus’s lasting fame?",
+         "type" : "editorial"
+      },
+      {
+         "alt_text" : "The BSB text of Ps 45:17: I will commemorate your name through all generations; therefore the nations will praise you forever and ever.",
+         "body" : "I will commemorate your name through all generations; therefore the nations will praise you forever and ever.",
+         "heading" : "Ps 45:17",
+         "type" : "scripture"
+      },
+      {
+         "alt_text" : "The claimed New Testament fulfilment in Eph 1:20–21, BSB: far above all rule and authority, power and dominion, and every name that is named, not only in the present age but also in the one to come.",
+         "body" : "far above all rule and authority, power and dominion, and every name that is named, not only in the present age but also in the one to come.",
+         "heading" : "Claimed fulfilment · Eph 1:20–21",
+         "type" : "scripture"
+      },
+      {
+         "alt_text" : "Editorial slide: Christians connect the lasting honor Gill reads the promise as Christ remembered and praised. Hebrews also gives this psalm’s earlier throne verse to the Son.",
+         "body" : "Gill reads the promise as Christ remembered and praised. Hebrews also gives this psalm’s earlier throne verse to the Son.",
+         "heading" : "Christians connect the lasting honor",
+         "type" : "editorial"
+      },
+      {
+         "alt_text" : "Editorial slide: The cited verses make different claims The psalm promises remembrance and nations’ praise. Ephesians describes enduring supremacy, and Hebrews gives the king’s earlier words to the Son. This supports a Christian pattern without establishing this particular forecast.",
+         "body" : "The psalm promises remembrance and nations’ praise. Ephesians describes enduring supremacy, and Hebrews gives the king’s earlier words to the Son. This supports a Christian pattern without establishing this particular forecast.",
+         "heading" : "The cited verses make different claims",
+         "type" : "editorial"
+      }
+   ],
+   "source_url" : "https://nonprophet.app/claims/prophecy-115/",
+   "title" : "A name remembered for generations",
+   "verdict_category" : "plausible_typology_not_prediction"
+}

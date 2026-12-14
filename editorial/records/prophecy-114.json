@@ -1,0 +1,209 @@
+{
+  "schema_version": 1,
+  "claim_id": "prophecy-114",
+  "status": "ready_to_publish",
+  "claim": {
+    "precise": "Psalm 45:7–8’s royal anointing is connected with Luke 2:11 identifying Jesus as Christ, the Anointed One.",
+    "type": "nt_typology",
+    "scope_notes": "Assess the proposed messianic title and royal identity, not a requirement that the psalm reproduce a later birth announcement. Gill directly identifies the king as Christ; the project’s typological classification is not attributed to him or asserted as Hebrews’ own methodological label. The evidential forecast judgment leaves theological divine intention open."
+  },
+  "context": {
+    "summary": "Psalm 45 describes a king’s joyful anointing, perfumed robes and royal court. Luke’s angel announces a savior born in David’s city as Christ the Lord. Hebrews supplies a direct Christian application of the psalm’s anointing elsewhere.",
+    "shared_context_id": "psalm-45"
+  },
+  "strongest_case": {
+    "summary": "Gill reads the king’s anointing as Christ’s appointment and extends the royal imagery to his Spirit-endowed mission. Christ and Messiah both mean anointed, as the NET notes explain. Hebrews’ direct use of Psalm 45:7 provides a stronger Christian bridge than the word relationship alone.",
+    "reasoning": [
+      "Luke calls Jesus the Anointed One, an explicitly royal and messianic title in its context.",
+      "Hebrews directly applies this psalm’s anointing to the Son.",
+      "A Christian royal reading can bring the psalm and Luke’s Davidic birth announcement together without requiring perfume or palace details in the manger scene.",
+      "The cumulative Christian case includes enduring rule, righteousness and exalted anointing, not just a shared word. Hebrews’ explicit use of the portrait and Luke’s Davidic title strengthen that reading."
+    ],
+    "source_ids": [
+      "src-gill",
+      "src-bsb-v59"
+    ]
+  },
+  "critical_case": {
+    "summary": "Psalm 45 describes a royal anointing rather than explicitly announcing that Jesus will be identified by the title Christ. The complete royal portrait supports a serious Christian messianic reading, especially through Hebrews. David’s anointing shows that the shared meaning alone is insufficient, and Luke does not explicitly identify Psalm 45 as its source. Neither point refutes the full theological reading; the citations do not by themselves establish its original predictive referent.",
+    "reasoning": [
+      "A verb meaning anointed is related to a title meaning Anointed One, but that relationship alone does not select Jesus uniquely.",
+      "David’s anointing in 1 Samuel 16:13 and Psalm 89:20 shows the broader royal background.",
+      "Verse 8 describes courtly fragrance and music, not a prediction of the wording of Luke’s announcement."
+    ],
+    "source_ids": [
+      "src-gill",
+      "src-net-luke211",
+      "src-ubs-456-457",
+      "src-ubs-458-459",
+      "src-bsb-v59"
+    ]
+  },
+  "textual_issues": [
+    {
+      "issue": "The psalm’s verb for anointing is related in meaning to the titles Messiah and Christ, but a description of someone as anointed is not automatically a reference to the later specifically expected Messiah. The NET notes distinguish that semantic development; the title’s royal setting in Luke gives the Christian connection substance.",
+      "significance": "material",
+      "source_ids": [
+        "src-net-luke211",
+        "src-bsb-v59"
+      ]
+    }
+  ],
+  "verdict": {
+    "category": "plausible_typology_not_prediction",
+    "summary": "The royal portrait, Hebrews’ quotation and Luke’s title support a coherent Christian identification of Jesus as the Anointed One. The linguistic connection alone does not establish a distinctive advance forecast of his messianic identity.",
+    "confidence": "medium"
+  },
+  "sources": [
+    {
+      "id": "src-gill",
+      "tier": 3,
+      "stance": "christian_case",
+      "type": "commentary",
+      "title": "Exposition of the Old Testament (1746–1763)",
+      "author": "John Gill",
+      "publisher": "Bible Hub",
+      "url": "https://biblehub.com/commentaries/gill/psalms/45.htm",
+      "locator": "Introduction and exposition of Psalm 45:7–8",
+      "accessed": "2026-12-14",
+      "checked": true,
+      "notes": "Gill reads the marriage song directly as Christ and the church, not merely as a comparison he accepts after identifying a particular historical wedding. His claims about earlier Jewish interpreters are not independently adopted here."
+    },
+    {
+      "id": "src-net-luke211",
+      "tier": 2,
+      "stance": "background",
+      "type": "reference_work",
+      "title": "NET Bible translator and study notes on Luke 2:11",
+      "author": "NET Bible translation team",
+      "publisher": "Biblical Studies Press; hosted by Bible Gateway",
+      "url": "https://www.biblegateway.com/passage/?search=Luke%202%3A11&version=NET",
+      "locator": "Luke 2:11, note d on Christ",
+      "accessed": "2026-12-14",
+      "checked": true,
+      "notes": "Explains the shared anointed meaning of Christ and Messiah and distinguishes the adjective from its developed messianic use."
+    },
+    {
+      "id": "src-ubs-456-457",
+      "tier": 2,
+      "stance": "critical_case",
+      "type": "commentary",
+      "title": "A Handbook on the Book of Psalms (1991)",
+      "author": "Robert G. Bratcher and William D. Reyburn",
+      "publisher": "United Bible Societies; excerpt hosted by TIPs",
+      "url": "https://tips.translation.bible/story/translation-commentary-on-psalm-456-457/",
+      "locator": "Psalm 45:6–7",
+      "accessed": "2026-12-14",
+      "checked": true,
+      "notes": ""
+    },
+    {
+      "id": "src-ubs-458-459",
+      "tier": 2,
+      "stance": "critical_case",
+      "type": "commentary",
+      "title": "A Handbook on the Book of Psalms (1991)",
+      "author": "Robert G. Bratcher and William D. Reyburn",
+      "publisher": "United Bible Societies; excerpt hosted by TIPs",
+      "url": "https://tips.translation.bible/story/translation-commentary-on-psalm-458-459/",
+      "locator": "Psalm 45:8–9",
+      "accessed": "2026-12-14",
+      "checked": true,
+      "notes": ""
+    },
+    {
+      "id": "src-bsb-v59",
+      "tier": 1,
+      "stance": "primary_text",
+      "type": "biblical_text",
+      "title": "Berean Standard Bible v5.9",
+      "author": "BSB Publishing",
+      "publisher": "BSB Publishing",
+      "url": "https://github.com/BSB-publishing/bsb2usfm/releases/tag/v5.9",
+      "locator": "Psalm 45; Psalm 89:20; 1 Samuel 16:13; Hebrews 1; John 1:14–18; Luke 2:10–12; 4:16–30; Matthew 3:16–17; Acts 10:37–38; Ephesians 1:19–23",
+      "accessed": "2026-12-14",
+      "checked": true,
+      "notes": "Read directly in the pinned local corpus; all displayed Scripture is BSB."
+    }
+  ],
+  "reviews": [
+    {
+      "reviewer": "adversarial_llm",
+      "model": "gpt-6.1-terra (selected and reported by Codex runner)",
+      "date": "2026-12-14",
+      "prompt_version": "2",
+      "prompt_path": "editorial/review-prompts/prophecy-114-adversarial-2026-12-14.md",
+      "raw_output_path": "editorial/reviews/prophecy-114-adversarial-2026-12-14-raw.md",
+      "objections": [
+        {
+          "objection": "The seed concerns the title or identity, not prediction of the birth announcement’s details.",
+          "disposition": "accepted",
+          "reason": "Removed birth-scene wording as the central test. The precise claim and verdict now focus on Jesus’s identification as the Anointed One; the Luke setting remains context, not an extra prediction requirement."
+        },
+        {
+          "objection": "Gill’s direct reading must not be labeled as though he first accepted a historical type.",
+          "disposition": "accepted",
+          "reason": "Changed claim type to nt_typology for the combined Christian comparison and explicitly described Gill’s own view as direct messianic interpretation. The project’s typological verdict is not assigned to Gill or asserted as Hebrews’ stated method."
+        },
+        {
+          "objection": "The literary setting does not prove an exclusively historical referent.",
+          "disposition": "accepted",
+          "reason": "The complete royal poem supplies the setting; neither a named king nor exclusion of all further theological reference is claimed."
+        },
+        {
+          "objection": "The cumulative royal portrait is stronger than common vocabulary.",
+          "disposition": "accepted",
+          "reason": "Strengthened the case with enduring rule, righteousness, anointing, Hebrews’ quotation and Luke’s Davidic title. The verdict now affirms that cumulative royal identification while limiting the independent predictive claim."
+        },
+        {
+          "objection": "Non-uniqueness and non-citation do not refute the whole portrait.",
+          "disposition": "accepted",
+          "reason": "David’s anointing limits a word-only inference, not every Christian reading of the full poem. Absence of a quotation is not treated as proof against allusion or fulfilment."
+        },
+        {
+          "objection": "The linguistic statement and throne alternatives need careful limits.",
+          "disposition": "accepted",
+          "reason": "The NET note supports shared meaning and the title’s development. The record claims a relation in meaning, not an identity of grammatical forms or an etymological proof. The throne issue is treated separately in claim 112 and not resolved merely from BSB."
+        },
+        {
+          "objection": "Not prediction must not deny all divinely intended fulfilment.",
+          "disposition": "accepted",
+          "reason": "The scope now distinguishes the project’s evidential judgment from Gill’s direct reading and from possible divine intention. Medium confidence reflects the interpretive classification."
+        }
+      ]
+    }
+  ],
+  "human_review": {
+    "required": false,
+    "questions": []
+  },
+  "publication_copy": {
+    "title": "Called Christ, the Anointed One",
+    "scripture_excerpt": "God, your God, has anointed you above your companions with the oil of joy.",
+    "website": {
+      "description": "Did Psalm 45 predict Jesus being called Christ?",
+      "summary": "Christ means Anointed One. The broader royal portrait strengthens the Christian identification, beyond the word relationship alone.",
+      "christian_case": "Christ and Messiah mean Anointed One. Gill reads Psalm 45’s anointed king as Christ, and Hebrews applies the same anointing verse to the Son. Luke’s title therefore fits a coherent Christian royal reading.",
+      "critical_case": "The psalm describes royal anointing, and David was anointed too. Luke identifies Jesus as Christ without explicitly citing Psalm 45. The full portrait supports a serious Christian reading, but shared anointing language alone does not establish Jesus as the poem’s originally predicted subject.",
+      "verdict_label": "A meaningful royal pattern",
+      "verdict": "The royal portrait, Hebrews’ quotation and Luke’s title support a coherent Christian identification of Jesus as the Anointed One. The linguistic connection alone does not establish a distinctive advance forecast of his messianic identity."
+    },
+    "carousel": [
+      {
+        "heading": "Did Psalm 45 predict the title Christ?",
+        "body": "The psalm describes an anointed king. Luke announces Jesus as Christ the Lord. Christ means Anointed One.",
+        "alt_text": "Did Psalm 45 predict the title Christ? The psalm describes an anointed king. Luke announces Jesus as Christ the Lord. Christ means Anointed One."
+      },
+      {
+        "heading": "The royal Christian pattern makes sense",
+        "body": "Gill reads the king as Christ, and Hebrews applies the psalm’s anointing to the Son. Luke’s title fits that wider reading.",
+        "alt_text": "The royal Christian pattern makes sense Gill reads the king as Christ, and Hebrews applies the psalm’s anointing to the Son. Luke’s title fits that wider reading."
+      },
+      {
+        "heading": "Anointing does not identify Jesus by itself",
+        "body": "Other biblical kings were anointed too. The wider royal portrait strengthens the Christian reading, but the word connection alone does not identify Jesus as the poem’s originally predicted subject.",
+        "alt_text": "Anointing does not identify Jesus by itself Other biblical kings were anointed too. The wider royal portrait strengthens the Christian reading, but the word connection alone does not identify Jesus as the poem’s originally predicted subject."
+      }
+    ]
+  }
+}

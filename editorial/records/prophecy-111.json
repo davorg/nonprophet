@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "claim_id": "prophecy-111",
+  "status": "ready_to_publish",
+  "claim": {
+    "precise": "Psalm 45:2’s gracious royal speech is connected with Jesus in John 1:17 and Luke 4:22.",
+    "type": "later_christian_typology",
+    "scope_notes": "Assess the strongest Christian royal correspondence and the evidence for a specific forecast. Luke explicitly quotes Isaiah in the surrounding scene; it does not explicitly name Psalm 45. John’s grace and truth concern Jesus’s mission more broadly than speech alone. The forecast assessment does not disprove a Christian account of divinely intended fulfilment. Confidence concerns the documented textual relationship and the limits of the cited evidence, not a rejection of possible divine intention or theological fulfilment."
+  },
+  "context": {
+    "summary": "Psalm 45 praises a king’s beauty and speech amid weapons, anointing, a bride, attendants and descendants. Luke describes the Nazareth audience marveling at Jesus’s gracious words; John says grace and truth came through Jesus.",
+    "shared_context_id": "psalm-45"
+  },
+  "strongest_case": {
+    "summary": "Gill reads the wedding king as the Messiah and explicitly connects grace on his lips with Luke 4:22. Hebrews’ use of Psalm 45:6–7 for the Son strengthens the Christian basis for reading the royal portrait through Jesus. Within that reading, eloquence and gracious proclamation can find their fullest expression in him.",
+    "reasoning": [
+      "Gill directly documents this particular Christian comparison.",
+      "Luke’s gracious words are closer to the lips motif than John’s broader statement about grace and truth.",
+      "Hebrews supplies an explicit Christian identification of the king elsewhere in the psalm; extension to v. 2 remains an interpretive step."
+    ],
+    "source_ids": [
+      "src-gill",
+      "src-bsb-v59"
+    ]
+  },
+  "critical_case": {
+    "summary": "The UBS handbook reads the verse as royal praise for beauty, eloquence or kindly speech. These are intelligible qualities of an ideal king, not features that identify Jesus uniquely. Luke’s fulfilment scene cites Isaiah 61; possible further echoes are not excluded, but no distinctive use of Psalm 45:2 is established by the cited pair. John does not describe lips in this verse.",
+    "reasoning": [
+      "Gracious speech has a genuine conceptual match without becoming a uniquely identifying forecast.",
+      "The original literary scene is a royal wedding, although the exact historical king is uncertain.",
+      "Hebrews’ application of vv. 6–7 supports a Christian reading without proving every line an independent prediction."
+    ],
+    "source_ids": [
+      "src-gill",
+      "src-ubs-452",
+      "src-bsb-v59"
+    ]
+  },
+  "textual_issues": [
+    {
+      "issue": "The Hebrew expression describes grace poured on the lips. The UBS handbook permits eloquence or kindly speech; it does not require the later theological sense of saving grace. BSB’s anointed lips should not be confused with the separate royal anointing in v. 7.",
+      "significance": "material",
+      "source_ids": [
+        "src-ubs-452",
+        "src-bsb-v59"
+      ]
+    }
+  ],
+  "verdict": {
+    "category": "plausible_typology_not_prediction",
+    "summary": "Jesus’s gracious speech fits Gill’s documented Christian portrait of the ideal king. The correspondence survives, but the wedding praise and cited Gospel verses do not establish a specific advance forecast.",
+    "confidence": "medium"
+  },
+  "sources": [
+    {
+      "id": "src-gill",
+      "tier": 3,
+      "stance": "christian_case",
+      "type": "commentary",
+      "title": "Exposition of the Old Testament (1746–1763)",
+      "author": "John Gill",
+      "publisher": "Bible Hub",
+      "url": "https://biblehub.com/commentaries/gill/psalms/45.htm",
+      "locator": "Introduction and exposition of Psalm 45:2",
+      "accessed": "2026-12-14",
+      "checked": true,
+      "notes": "Gill reads the marriage song directly as Christ and the church, not merely as a comparison he accepts after identifying a particular historical wedding. His claims about earlier Jewish interpreters are not independently adopted here."
+    },
+    {
+      "id": "src-ubs-452",
+      "tier": 2,
+      "stance": "critical_case",
+      "type": "commentary",
+      "title": "A Handbook on the Book of Psalms (1991)",
+      "author": "Robert G. Bratcher and William D. Reyburn",
+      "publisher": "United Bible Societies; excerpt hosted by TIPs",
+      "url": "https://tips.translation.bible/story/translation-commentary-on-psalm-452/",
+      "locator": "Psalm 45:2",
+      "accessed": "2026-12-14",
+      "checked": true,
+      "notes": ""
+    },
+    {
+      "id": "src-bsb-v59",
+      "tier": 1,
+      "stance": "primary_text",
+      "type": "biblical_text",
+      "title": "Berean Standard Bible v5.9",
+      "author": "BSB Publishing",
+      "publisher": "BSB Publishing",
+      "url": "https://github.com/BSB-publishing/bsb2usfm/releases/tag/v5.9",
+      "locator": "Psalm 45; Psalm 89:20; 1 Samuel 16:13; Hebrews 1; John 1:14–18; Luke 2:10–12; 4:16–30; Matthew 3:16–17; Acts 10:37–38; Ephesians 1:19–23",
+      "accessed": "2026-12-14",
+      "checked": true,
+      "notes": "Read directly in the pinned local corpus; all displayed Scripture is BSB."
+    }
+  ],
+  "reviews": [
+    {
+      "reviewer": "adversarial_llm",
+      "model": "gpt-6.1-terra (selected and reported by Codex runner)",
+      "date": "2026-12-14",
+      "prompt_version": "2",
+      "prompt_path": "editorial/review-prompts/prophecy-111-adversarial-2026-12-14.md",
+      "raw_output_path": "editorial/reviews/prophecy-111-adversarial-2026-12-14-raw.md",
+      "objections": [
+        {
+          "objection": "Non-unique gracious speech alone does not disprove a prediction.",
+          "disposition": "accepted",
+          "reason": "The assessment rests on the cumulative literary context, lack of demonstrated Gospel use of this verse and differing meanings of grace, not non-uniqueness alone. Scope limits the conclusion to a forecast established by the cited evidence."
+        },
+        {
+          "objection": "The Christian case includes a whole royal portrait, not merely a loose resemblance.",
+          "disposition": "accepted",
+          "reason": "Gill’s direct messianic reading and Hebrews’ actual application of vv. 6–7 are retained. The verdict affirms a substantial Christian portrait while identifying extension to v. 2 as a further step."
+        },
+        {
+          "objection": "Luke’s royal pattern comes from reading multiple texts rather than from the isolated scene.",
+          "disposition": "accepted",
+          "reason": "Revised the summary to attribute the royal reading to Christians comparing the texts. The Luke excerpt itself is not said to identify Jesus as Psalm 45’s king."
+        },
+        {
+          "objection": "Isaiah’s explicit use does not exclude an additional Psalm 45 echo.",
+          "disposition": "accepted",
+          "reason": "The final website explicitly says an additional echo is possible. The critical conclusion is lack of a demonstrated distinctive use of Psalm 45:2, not proof that Luke cannot evoke it."
+        },
+        {
+          "objection": "BSB’s anointed lips and the meanings of grace could mislead.",
+          "disposition": "accepted",
+          "reason": "Added a plain-language website distinction between grace poured onto lips and the separate royal anointing in v. 7. Checked the UBS alternatives of eloquence and kindly speech; neither requires John’s whole theological sense of grace."
+        },
+        {
+          "objection": "Royal wedding is a literary judgment, not identification of a known event.",
+          "disposition": "accepted",
+          "reason": "Read all 17 verses and the UBS royal and courtly discussion. The text has a bride, palace, attendants and sons, but no specific historical king or wedding is assigned."
+        },
+        {
+          "objection": "John provides broader theological resonance rather than demonstrated literary dependence.",
+          "disposition": "accepted",
+          "reason": "John 1:14–18 was checked directly. The record and final copy distinguish grace and truth through Jesus from the particular lips-and-speech motif, without treating the source as independent forecast confirmation."
+        }
+      ]
+    }
+  ],
+  "human_review": {
+    "required": false,
+    "questions": []
+  },
+  "publication_copy": {
+    "title": "Grace on the king’s lips",
+    "scripture_excerpt": "You are the most handsome of men; grace has anointed your lips; therefore God has blessed you forever.",
+    "website": {
+      "description": "Did Psalm 45 predict Jesus’s gracious words?",
+      "summary": "Christians connect Luke’s gracious words with Psalm 45’s royal portrait; Luke does not explicitly identify this psalm as their source.",
+      "christian_case": "Gill explicitly connects the king’s gracious lips with Luke’s description of Jesus. Hebrews also applies later lines of Psalm 45 to the Son, giving Christians a reason to read the wider royal portrait through him.",
+      "critical_case": "The psalm praises royal beauty and eloquence. Its Hebrew image is grace poured onto lips, distinct from the king’s anointing in v. 7. Luke quotes Isaiah, though another echo remains possible; John describes grace more broadly. This supports a Christian portrait without establishing a specific forecast.",
+      "verdict_label": "A Christian picture of the gracious king",
+      "verdict": "Jesus’s gracious speech fits Gill’s documented Christian portrait of the ideal king. The correspondence survives, but the wedding praise and cited Gospel verses do not establish a specific advance forecast."
+    },
+    "carousel": [
+      {
+        "heading": "Did Psalm 45 predict Jesus’s gracious words?",
+        "body": "The psalm praises a king whose lips are full of grace. Luke describes people marveling at Jesus’s gracious words.",
+        "alt_text": "Did Psalm 45 predict Jesus’s gracious words? The psalm praises a king whose lips are full of grace. Luke describes people marveling at Jesus’s gracious words."
+      },
+      {
+        "heading": "Christians recognize the gracious king",
+        "body": "Gill explicitly connects these lines with Jesus. Hebrews also applies later words from this psalm to the Son.",
+        "alt_text": "Christians recognize the gracious king Gill explicitly connects these lines with Jesus. Hebrews also applies later words from this psalm to the Son."
+      },
+      {
+        "heading": "The praise fits more than one speaker",
+        "body": "The psalm celebrates a wedding king’s beauty and speech. Jesus fits the Christian portrait, but the cited verses do not establish a specific advance forecast.",
+        "alt_text": "The praise fits more than one speaker The psalm celebrates a wedding king’s beauty and speech. Jesus fits the Christian portrait, but the cited verses do not establish a specific advance forecast."
+      }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+   "caption" : "Hebrews applies Psalm 45’s joyful anointing to the Son. Matthew and Acts support a wider Spirit connection, but the psalm does not itself specify Jesus’s baptism.",
+   "claim_id" : "prophecy-113",
+   "editorial_status" : "ready_to_publish",
+   "hashtags" : [
+      "#Bible",
+      "#Jesus",
+      "#Prophecy",
+      "#Christianity",
+      "#NonProphet"
+   ],
+   "schema_version" : 1,
+   "slides" : [
+      {
+         "alt_text" : "Editorial slide: Did Psalm 45 predict a Spirit anointing? Hebrews gives the king’s joyful anointing to the Son. Matthew describes the Spirit descending on Jesus after his baptism.",
+         "body" : "Hebrews gives the king’s joyful anointing to the Son. Matthew describes the Spirit descending on Jesus after his baptism.",
+         "heading" : "Did Psalm 45 predict a Spirit anointing?",
+         "type" : "editorial"
+      },
+      {
+         "alt_text" : "The BSB text of Ps 45:7: You have loved righteousness and hated wickedness; therefore God, your God, has anointed you above your companions with the oil of joy.",
+         "body" : "You have loved righteousness and hated wickedness; therefore God, your God, has anointed you above your companions with the oil of joy.",
+         "heading" : "Ps 45:7",
+         "type" : "scripture"
+      },
+      {
+         "alt_text" : "The claimed New Testament fulfilment in Heb 1:9, BSB: You have loved righteousness and hated wickedness; therefore God, Your God, has anointed You above Your companions with the oil of joy.”",
+         "body" : "You have loved righteousness and hated wickedness; therefore God, Your God, has anointed You above Your companions with the oil of joy.”",
+         "heading" : "Claimed fulfilment · Heb 1:9",
+         "type" : "scripture"
+      },
+      {
+         "alt_text" : "Editorial slide: The Spirit connection fits Gill identifies the oil with the Spirit. Acts also explicitly says God anointed Jesus with the Holy Spirit.",
+         "body" : "Gill identifies the oil with the Spirit. Acts also explicitly says God anointed Jesus with the Holy Spirit.",
+         "heading" : "The Spirit connection fits",
+         "type" : "editorial"
+      },
+      {
+         "alt_text" : "Editorial slide: The psalm does not specify the baptism Neither its oil of joy nor Hebrews’ quotation names the Spirit or a dove. The baptism connection comes from reading several passages together.",
+         "body" : "Neither its oil of joy nor Hebrews’ quotation names the Spirit or a dove. The baptism connection comes from reading several passages together.",
+         "heading" : "The psalm does not specify the baptism",
+         "type" : "editorial"
+      }
+   ],
+   "source_url" : "https://nonprophet.app/claims/prophecy-113/",
+   "title" : "Anointed with the oil of joy",
+   "verdict_category" : "retrospective_rereading"
+}

@@ -769,7 +769,12 @@
          "scheduled_date" : null,
          "social_ids" : {},
          "state" : "withheld"
-      }
+      },
+      {"claim_id":"prophecy-111","state":"withheld","scheduled_date":null,"published_url":null,"social_ids":{}},
+      {"claim_id":"prophecy-112","state":"withheld","scheduled_date":null,"published_url":null,"social_ids":{}},
+      {"claim_id":"prophecy-113","state":"withheld","scheduled_date":null,"published_url":null,"social_ids":{}},
+      {"claim_id":"prophecy-114","state":"withheld","scheduled_date":null,"published_url":null,"social_ids":{}},
+      {"claim_id":"prophecy-115","state":"withheld","scheduled_date":null,"published_url":null,"social_ids":{}}
    ],
    "schema_version" : 1
 }

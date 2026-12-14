@@ -1,0 +1,48 @@
+{
+   "caption" : "Psalm 45’s gracious king fits a Christian reading of Jesus’s speech. Gill connects it with Luke, but wedding praise for eloquence does not by itself establish a specific forecast.",
+   "claim_id" : "prophecy-111",
+   "editorial_status" : "ready_to_publish",
+   "hashtags" : [
+      "#Bible",
+      "#Jesus",
+      "#Prophecy",
+      "#Christianity",
+      "#NonProphet"
+   ],
+   "schema_version" : 1,
+   "slides" : [
+      {
+         "alt_text" : "Editorial slide: Did Psalm 45 predict Jesus’s gracious words? The psalm praises a king whose lips are full of grace. Luke describes people marveling at Jesus’s gracious words.",
+         "body" : "The psalm praises a king whose lips are full of grace. Luke describes people marveling at Jesus’s gracious words.",
+         "heading" : "Did Psalm 45 predict Jesus’s gracious words?",
+         "type" : "editorial"
+      },
+      {
+         "alt_text" : "The BSB text of Ps 45:2: You are the most handsome of men; grace has anointed your lips; therefore God has blessed you forever.",
+         "body" : "You are the most handsome of men; grace has anointed your lips; therefore God has blessed you forever.",
+         "heading" : "Ps 45:2",
+         "type" : "scripture"
+      },
+      {
+         "alt_text" : "The claimed New Testament fulfilment in Lk 4:22, BSB: All spoke well of Him and marveled at the gracious words that came from His lips. “Isn’t this the son of Joseph?” they asked.",
+         "body" : "All spoke well of Him and marveled at the gracious words that came from His lips. “Isn’t this the son of Joseph?” they asked.",
+         "heading" : "Claimed fulfilment · Lk 4:22",
+         "type" : "scripture"
+      },
+      {
+         "alt_text" : "Editorial slide: Christians recognize the gracious king Gill explicitly connects these lines with Jesus. Hebrews also applies later words from this psalm to the Son.",
+         "body" : "Gill explicitly connects these lines with Jesus. Hebrews also applies later words from this psalm to the Son.",
+         "heading" : "Christians recognize the gracious king",
+         "type" : "editorial"
+      },
+      {
+         "alt_text" : "Editorial slide: The praise fits more than one speaker The psalm celebrates a wedding king’s beauty and speech. Jesus fits the Christian portrait, but the cited verses do not establish a specific advance forecast.",
+         "body" : "The psalm celebrates a wedding king’s beauty and speech. Jesus fits the Christian portrait, but the cited verses do not establish a specific advance forecast.",
+         "heading" : "The praise fits more than one speaker",
+         "type" : "editorial"
+      }
+   ],
+   "source_url" : "https://nonprophet.app/claims/prophecy-111/",
+   "title" : "Grace on the king’s lips",
+   "verdict_category" : "plausible_typology_not_prediction"
+}

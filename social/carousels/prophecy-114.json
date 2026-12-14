@@ -1,0 +1,48 @@
+{
+   "caption" : "Christ means Anointed One, so Psalm 45’s royal anointing fits a Christian reading of Jesus. Other kings were anointed too; the word relationship alone does not establish a forecast.",
+   "claim_id" : "prophecy-114",
+   "editorial_status" : "ready_to_publish",
+   "hashtags" : [
+      "#Bible",
+      "#Jesus",
+      "#Prophecy",
+      "#Christianity",
+      "#NonProphet"
+   ],
+   "schema_version" : 1,
+   "slides" : [
+      {
+         "alt_text" : "Editorial slide: Did Psalm 45 predict the title Christ? The psalm describes an anointed king. Luke announces Jesus as Christ the Lord. Christ means Anointed One.",
+         "body" : "The psalm describes an anointed king. Luke announces Jesus as Christ the Lord. Christ means Anointed One.",
+         "heading" : "Did Psalm 45 predict the title Christ?",
+         "type" : "editorial"
+      },
+      {
+         "alt_text" : "The BSB text of Ps 45:7-8: God, your God, has anointed you above your companions with the oil of joy.",
+         "body" : "God, your God, has anointed you above your companions with the oil of joy.",
+         "heading" : "Ps 45:7-8",
+         "type" : "scripture"
+      },
+      {
+         "alt_text" : "The claimed New Testament fulfilment in Lk 2:11, BSB: Today in the city of David a Savior has been born to you. He is Christ the Lord!",
+         "body" : "Today in the city of David a Savior has been born to you. He is Christ the Lord!",
+         "heading" : "Claimed fulfilment · Lk 2:11",
+         "type" : "scripture"
+      },
+      {
+         "alt_text" : "Editorial slide: The royal Christian pattern makes sense Gill reads the king as Christ, and Hebrews applies the psalm’s anointing to the Son. Luke’s title fits that wider reading.",
+         "body" : "Gill reads the king as Christ, and Hebrews applies the psalm’s anointing to the Son. Luke’s title fits that wider reading.",
+         "heading" : "The royal Christian pattern makes sense",
+         "type" : "editorial"
+      },
+      {
+         "alt_text" : "Editorial slide: Anointing does not identify Jesus by itself Other biblical kings were anointed too. The wider royal portrait strengthens the Christian reading, but the word connection alone does not identify Jesus as the poem’s originally predicted subject.",
+         "body" : "Other biblical kings were anointed too. The wider royal portrait strengthens the Christian reading, but the word connection alone does not identify Jesus as the poem’s originally predicted subject.",
+         "heading" : "Anointing does not identify Jesus by itself",
+         "type" : "editorial"
+      }
+   ],
+   "source_url" : "https://nonprophet.app/claims/prophecy-114/",
+   "title" : "Called Christ, the Anointed One",
+   "verdict_category" : "plausible_typology_not_prediction"
+}

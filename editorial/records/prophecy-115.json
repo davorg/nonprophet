@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "claim_id": "prophecy-115",
+  "status": "ready_to_publish",
+  "claim": {
+    "precise": "Psalm 45:17’s promise of lasting royal fame is paired with Christ’s exalted name in Ephesians 1:20–21 and the eternal throne quotation in Hebrews 1:8.",
+    "type": "later_christian_typology",
+    "scope_notes": "Preserve the psalm’s prospective promise and the distinction between enduring remembrance, nations praising and supremacy over other names. Hebrews quotes v. 6 rather than v. 17. A prediction need not name Jesus to count, but these citations must establish the proposed connection. The forecast assessment does not disprove a Christian account of divinely intended fulfilment. Confidence concerns the documented textual relationship and the limits of the cited evidence, not a rejection of possible divine intention or theological fulfilment."
+  },
+  "context": {
+    "summary": "The poet closes the wedding song by promising to commemorate the king and anticipating nations’ praise after speaking of royal descendants. Ephesians describes Christ exalted above all powers and names in this age and the next; Hebrews applies the earlier eternal-throne verse to the Son.",
+    "shared_context_id": "psalm-45"
+  },
+  "strongest_case": {
+    "summary": "Gill reads the final promise as Christ remembered and praised across generations through the psalm and the proclamation of his gospel. Ephesians gives Christ surpassing and enduring status, while Hebrews explicitly applies the same psalm’s royal rule to him. These give Christians a substantial wider framework for recognizing his lasting fame.",
+    "reasoning": [
+      "The psalm genuinely looks toward future remembrance and praise; it is not merely a report of current fame.",
+      "Ephesians describes supremacy extending beyond the present age.",
+      "Hebrews gives a direct Christian reading of the king’s throne, although it does not quote this concluding promise."
+    ],
+    "source_ids": [
+      "src-gill",
+      "src-bsb-v59"
+    ]
+  },
+  "critical_case": {
+    "summary": "The UBS handbook identifies the poet as the one promising to keep the king’s fame alive through the song. This wedding encomium does not uniquely identify Jesus. Ephesians speaks of supremacy over names rather than remembrance through generations or nations praising; Hebrews quotes a different verse. A broad royal correspondence survives, but the cited pair does not establish this particular promise as a fulfilled forecast of Jesus.",
+    "reasoning": [
+      "The wording I will commemorate belongs to the poet’s literary pledge, not an explicitly introduced speech by God.",
+      "The psalm’s royal posterity and wedding context supply an ordinary dynastic setting for enduring fame.",
+      "No argument depends on proving the exact historical king’s identity or denying that later Christians can recognize Jesus in the ideal.",
+      "No independent survey of later generations’ remembrance or nations’ praise is supplied here, and no denial of those phenomena is inferred. The assessment concerns the cited textual pairing."
+    ],
+    "source_ids": [
+      "src-gill",
+      "src-ubs-4516-4517",
+      "src-bsb-v59"
+    ]
+  },
+  "textual_issues": [],
+  "verdict": {
+    "category": "plausible_typology_not_prediction",
+    "summary": "Hebrews’ use of the king and Gill’s reading of the final promise support a coherent Christian pattern of Christ’s lasting honor. The psalm genuinely promises future remembrance, but the cited NT passages do not establish this particular promise as a specific forecast fulfilled in Jesus.",
+    "confidence": "medium"
+  },
+  "sources": [
+    {
+      "id": "src-gill",
+      "tier": 3,
+      "stance": "christian_case",
+      "type": "commentary",
+      "title": "Exposition of the Old Testament (1746–1763)",
+      "author": "John Gill",
+      "publisher": "Bible Hub",
+      "url": "https://biblehub.com/commentaries/gill/psalms/45.htm",
+      "locator": "Introduction and exposition of Psalm 45:16–17",
+      "accessed": "2026-12-14",
+      "checked": true,
+      "notes": "Gill reads the marriage song directly as Christ and the church, not merely as a comparison he accepts after identifying a particular historical wedding. His claims about earlier Jewish interpreters are not independently adopted here."
+    },
+    {
+      "id": "src-ubs-4516-4517",
+      "tier": 2,
+      "stance": "critical_case",
+      "type": "commentary",
+      "title": "A Handbook on the Book of Psalms (1991)",
+      "author": "Robert G. Bratcher and William D. Reyburn",
+      "publisher": "United Bible Societies; excerpt hosted by TIPs",
+      "url": "https://tips.translation.bible/story/translation-commentary-on-psalm-4516-4517/",
+      "locator": "Psalm 45:16–17",
+      "accessed": "2026-12-14",
+      "checked": true,
+      "notes": ""
+    },
+    {
+      "id": "src-bsb-v59",
+      "tier": 1,
+      "stance": "primary_text",
+      "type": "biblical_text",
+      "title": "Berean Standard Bible v5.9",
+      "author": "BSB Publishing",
+      "publisher": "BSB Publishing",
+      "url": "https://github.com/BSB-publishing/bsb2usfm/releases/tag/v5.9",
+      "locator": "Psalm 45; Psalm 89:20; 1 Samuel 16:13; Hebrews 1; John 1:14–18; Luke 2:10–12; 4:16–30; Matthew 3:16–17; Acts 10:37–38; Ephesians 1:19–23",
+      "accessed": "2026-12-14",
+      "checked": true,
+      "notes": "Read directly in the pinned local corpus; all displayed Scripture is BSB."
+    }
+  ],
+  "reviews": [
+    {
+      "reviewer": "adversarial_llm",
+      "model": "gpt-6.1-terra (selected and reported by Codex runner)",
+      "date": "2026-12-14",
+      "prompt_version": "2",
+      "prompt_path": "editorial/review-prompts/prophecy-115-adversarial-2026-12-14.md",
+      "raw_output_path": "editorial/reviews/prophecy-115-adversarial-2026-12-14-raw.md",
+      "objections": [
+        {
+          "objection": "Thematic parallel only can understate a documented interpretive method.",
+          "disposition": "accepted",
+          "reason": "Changed the verdict to plausible_typology_not_prediction, claim type to later_christian_typology and confidence to medium. Hebrews’ identification plus Gill’s extension supplies more than an unsupported resemblance."
+        },
+        {
+          "objection": "Hebrews gives a genuine textual basis for a reading of the whole king.",
+          "disposition": "accepted",
+          "reason": "The final verdict explicitly affirms this basis while distinguishing the directly quoted vv. 6–7 from the unquoted concluding promise."
+        },
+        {
+          "objection": "Poet’s voice and wedding setting do not exclude prophecy.",
+          "disposition": "accepted",
+          "reason": "These remain context for the initial promise, not disproof of divine intention or a theological fuller sense. The psalm’s actual prospective language is retained."
+        },
+        {
+          "objection": "Ephesians’ enduring supremacy is relevant even though not identical to remembrance.",
+          "disposition": "accepted",
+          "reason": "The final copy calls it a meaningful framework of lasting honor. It still distinguishes supremacy from remembered fame and nations’ praise."
+        },
+        {
+          "objection": "Historical realization of remembrance and national praise is not independently tested here.",
+          "disposition": "accepted",
+          "reason": "No claim is made that Jesus is not remembered or praised. The record explicitly limits the finding to the cited passages and does not pretend to have surveyed historical reception or proved eternity."
+        },
+        {
+          "objection": "Gill’s direct reading needs faithful verification and characterization.",
+          "disposition": "accepted",
+          "reason": "Checked the opened v. 17 exposition: Gill takes the poet as addressing Christ and the song/gospel as preserving his remembrance. The record now notes that Gill is not merely offering a generic honor comparison. No unverified account of earlier reception is attributed to him."
+        }
+      ]
+    }
+  ],
+  "human_review": {
+    "required": false,
+    "questions": []
+  },
+  "publication_copy": {
+    "title": "A name remembered for generations",
+    "scripture_excerpt": "I will commemorate your name through all generations; therefore the nations will praise you forever and ever.",
+    "website": {
+      "description": "Did Psalm 45 predict Jesus’s lasting fame?",
+      "summary": "The poem promises lasting royal fame; Ephesians describes supremacy over names, while Hebrews quotes a different verse.",
+      "christian_case": "Gill reads the final promise as Christ remembered and praised through every generation. Ephesians gives him enduring supremacy, and Hebrews applies the psalm’s earlier throne verse to the Son.",
+      "critical_case": "The poet promises to preserve a wedding king’s fame through his song. Ephesians describes supremacy rather than remembered fame, and Hebrews quotes Psalm 45:6 rather than 45:17. The themes fit a Christian reading but do not establish this specific forecast.",
+      "verdict_label": "A Christian pattern of lasting honor",
+      "verdict": "Hebrews’ use of the king and Gill’s reading of the final promise support a coherent Christian pattern of Christ’s lasting honor. The psalm genuinely promises future remembrance, but the cited NT passages do not establish this particular promise as a specific forecast fulfilled in Jesus."
+    },
+    "carousel": [
+      {
+        "heading": "Did Psalm 45 predict Jesus’s lasting fame?",
+        "body": "The poet promises to keep the king’s name alive for generations. Ephesians places Christ above every name, now and in the age to come.",
+        "alt_text": "Did Psalm 45 predict Jesus’s lasting fame? The poet promises to keep the king’s name alive for generations. Ephesians places Christ above every name, now and in the age to come."
+      },
+      {
+        "heading": "Christians connect the lasting honor",
+        "body": "Gill reads the promise as Christ remembered and praised. Hebrews also gives this psalm’s earlier throne verse to the Son.",
+        "alt_text": "Christians connect the lasting honor Gill reads the promise as Christ remembered and praised. Hebrews also gives this psalm’s earlier throne verse to the Son."
+      },
+      {
+        "heading": "The cited verses make different claims",
+        "body": "The psalm promises remembrance and nations’ praise. Ephesians describes enduring supremacy, and Hebrews gives the king’s earlier words to the Son. This supports a Christian pattern without establishing this particular forecast.",
+        "alt_text": "The cited verses make different claims The psalm promises remembrance and nations’ praise. Ephesians describes enduring supremacy, and Hebrews gives the king’s earlier words to the Son. This supports a Christian pattern without establishing this particular forecast."
+      }
+    ]
+  }
+}
