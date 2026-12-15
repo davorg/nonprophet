@@ -723,10 +723,10 @@
       },
       {
          "claim_id" : "prophecy-104",
-         "published_url" : null,
-         "scheduled_date" : null,
+         "published_url" : "https://nonprophet.app/claims/prophecy-104/",
+         "scheduled_date" : "2026-12-15",
          "social_ids" : {},
-         "state" : "withheld"
+         "state" : "published"
       },
       {
          "claim_id" : "prophecy-105",
@@ -770,11 +770,41 @@
          "social_ids" : {},
          "state" : "withheld"
       },
-      {"claim_id":"prophecy-111","state":"withheld","scheduled_date":null,"published_url":null,"social_ids":{}},
-      {"claim_id":"prophecy-112","state":"withheld","scheduled_date":null,"published_url":null,"social_ids":{}},
-      {"claim_id":"prophecy-113","state":"withheld","scheduled_date":null,"published_url":null,"social_ids":{}},
-      {"claim_id":"prophecy-114","state":"withheld","scheduled_date":null,"published_url":null,"social_ids":{}},
-      {"claim_id":"prophecy-115","state":"withheld","scheduled_date":null,"published_url":null,"social_ids":{}}
+      {
+         "claim_id" : "prophecy-111",
+         "published_url" : null,
+         "scheduled_date" : null,
+         "social_ids" : {},
+         "state" : "withheld"
+      },
+      {
+         "claim_id" : "prophecy-112",
+         "published_url" : null,
+         "scheduled_date" : null,
+         "social_ids" : {},
+         "state" : "withheld"
+      },
+      {
+         "claim_id" : "prophecy-113",
+         "published_url" : null,
+         "scheduled_date" : null,
+         "social_ids" : {},
+         "state" : "withheld"
+      },
+      {
+         "claim_id" : "prophecy-114",
+         "published_url" : null,
+         "scheduled_date" : null,
+         "social_ids" : {},
+         "state" : "withheld"
+      },
+      {
+         "claim_id" : "prophecy-115",
+         "published_url" : null,
+         "scheduled_date" : null,
+         "social_ids" : {},
+         "state" : "withheld"
+      }
    ],
    "schema_version" : 1
 }
