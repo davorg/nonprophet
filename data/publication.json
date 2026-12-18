@@ -744,10 +744,10 @@
       },
       {
          "claim_id" : "prophecy-107",
-         "published_url" : null,
-         "scheduled_date" : null,
+         "published_url" : "https://nonprophet.app/claims/prophecy-107/",
+         "scheduled_date" : "2026-12-18",
          "social_ids" : {},
-         "state" : "withheld"
+         "state" : "published"
       },
       {
          "claim_id" : "prophecy-108",
