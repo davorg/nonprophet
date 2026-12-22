@@ -1,0 +1,48 @@
+{
+   "caption" : "John calls hatred of Jesus scriptural fulfilment. Psalm 69 offers a fitting suffering pattern, alongside similar words in Psalm 35. That later application does not establish a uniquely specific forecast.",
+   "claim_id" : "prophecy-120",
+   "editorial_status" : "ready_to_publish",
+   "hashtags" : [
+      "#Bible",
+      "#Jesus",
+      "#Prophecy",
+      "#Christianity",
+      "#NonProphet"
+   ],
+   "schema_version" : 1,
+   "slides" : [
+      {
+         "alt_text" : "Editorial slide: Did Psalm 69 predict hatred of Jesus? The psalm describes a sufferer hated without cause. John says hatred of Jesus fulfils Scripture about hatred without reason.",
+         "body" : "The psalm describes a sufferer hated without cause. John says hatred of Jesus fulfils Scripture about hatred without reason.",
+         "heading" : "Did Psalm 69 predict hatred of Jesus?",
+         "type" : "editorial"
+      },
+      {
+         "alt_text" : "The BSB text of Ps 69:4: Those who hate me without cause outnumber the hairs of my head;",
+         "body" : "Those who hate me without cause outnumber the hairs of my head;",
+         "heading" : "Ps 69:4",
+         "type" : "scripture"
+      },
+      {
+         "alt_text" : "The claimed New Testament fulfilment in Jn 15:25, BSB: But this is to fulfill what is written in their Law: ‘They hated Me without reason.’",
+         "body" : "But this is to fulfill what is written in their Law: ‘They hated Me without reason.’",
+         "heading" : "Claimed fulfilment · Jn 15:25",
+         "type" : "scripture"
+      },
+      {
+         "alt_text" : "Editorial slide: John explicitly claims fulfilment Gill reads this psalm as speaking of Christ. John directly applies the hatred language to Jesus and elsewhere quotes Psalm 69 about him.",
+         "body" : "Gill reads this psalm as speaking of Christ. John directly applies the hatred language to Jesus and elsewhere quotes Psalm 69 about him.",
+         "heading" : "John explicitly claims fulfilment",
+         "type" : "editorial"
+      },
+      {
+         "alt_text" : "Editorial slide: John applies a wider suffering pattern The lament describes unjust hatred, and Psalm 35 has similar words. Christians see the pattern completed in Jesus. John’s account makes that connection; it does not independently establish a specific advance forecast.",
+         "body" : "The lament describes unjust hatred, and Psalm 35 has similar words. Christians see the pattern completed in Jesus. John’s account makes that connection; it does not independently establish a specific advance forecast.",
+         "heading" : "John applies a wider suffering pattern",
+         "type" : "editorial"
+      }
+   ],
+   "source_url" : "https://nonprophet.app/claims/prophecy-120/",
+   "title" : "Hated without a cause",
+   "verdict_category" : "retrospective_rereading"
+}

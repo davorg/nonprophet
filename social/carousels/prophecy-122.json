@@ -1,0 +1,48 @@
+{
+   "caption" : "John directly applies Psalm 69’s zeal to Jesus in the temple. Has consumed becomes will consume. The Christian connection is explicit, while the earlier lament does not independently specify that scene.",
+   "claim_id" : "prophecy-122",
+   "editorial_status" : "ready_to_publish",
+   "hashtags" : [
+      "#Bible",
+      "#Jesus",
+      "#Prophecy",
+      "#Christianity",
+      "#NonProphet"
+   ],
+   "schema_version" : 1,
+   "slides" : [
+      {
+         "alt_text" : "Editorial slide: Did Psalm 69 predict Jesus’s temple action? The psalm describes costly devotion to God’s house. John directly quotes it when Jesus challenges trade in the temple.",
+         "body" : "The psalm describes costly devotion to God’s house. John directly quotes it when Jesus challenges trade in the temple.",
+         "heading" : "Did Psalm 69 predict Jesus’s temple action?",
+         "type" : "editorial"
+      },
+      {
+         "alt_text" : "The BSB text of Ps 69:9: because zeal for Your house has consumed me,",
+         "body" : "because zeal for Your house has consumed me,",
+         "heading" : "Ps 69:9",
+         "type" : "scripture"
+      },
+      {
+         "alt_text" : "The claimed New Testament fulfilment in Jn 2:17, BSB: His disciples remembered that it is written: “Zeal for Your house will consume Me.”",
+         "body" : "His disciples remembered that it is written: “Zeal for Your house will consume Me.”",
+         "heading" : "Claimed fulfilment · Jn 2:17",
+         "type" : "scripture"
+      },
+      {
+         "alt_text" : "Editorial slide: John makes the connection explicit Gill reads the psalm as speaking of Christ and the temple action as its accomplishment. The surrounding story also points toward Jesus’s death and resurrection.",
+         "body" : "Gill reads the psalm as speaking of Christ and the temple action as its accomplishment. The surrounding story also points toward Jesus’s death and resurrection.",
+         "heading" : "John makes the connection explicit",
+         "type" : "editorial"
+      },
+      {
+         "alt_text" : "Editorial slide: The disciples apply the psalm to Jesus Has consumed becomes will consume. John reports the disciples making the connection. This is a clear Christian reading, while the earlier lament does not show that this particular temple action was predicted in advance.",
+         "body" : "Has consumed becomes will consume. John reports the disciples making the connection. This is a clear Christian reading, while the earlier lament does not show that this particular temple action was predicted in advance.",
+         "heading" : "The disciples apply the psalm to Jesus",
+         "type" : "editorial"
+      }
+   ],
+   "source_url" : "https://nonprophet.app/claims/prophecy-122/",
+   "title" : "Zeal for God’s house",
+   "verdict_category" : "retrospective_rereading"
+}

@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "claim_id": "prophecy-122",
+  "status": "ready_to_publish",
+  "claim": {
+    "precise": "Psalm 69:9’s consuming zeal for God’s house is claimed to anticipate Jesus’s temple action, paired with John 2:17’s explicit scriptural quotation.",
+    "type": "nt_rereading",
+    "scope_notes": "The Christian connection is explicit and must not be reduced to accidental resemblance. Distinguish zeal’s present cost in the lament from John’s future wording and possible reference to Jesus’s death. A tense change does not by itself refute prophecy or establish deception; the verdict concerns original predictive specificity, not all theological fulfilment. Here advance forecast asks whether the earlier passage gives a prospective expectation specific enough to support this event, beyond the later application itself. Explicit names and verbatim repetition are not required; theological fulfilment is a separate question. This is not a claim to have independently verified or disproved the narrated history."
+  },
+  "context": {
+    "summary": "The psalm links estrangement and reproach with devotion to God’s house. John’s temple scene presents Jesus driving out trade and defending his Father’s house; the disciples recall the zeal verse. The following exchange interprets the temple as his body and looks toward death and resurrection.",
+    "shared_context_id": "psalm-69"
+  },
+  "strongest_case": {
+    "summary": "Gill identifies the psalm’s speaker as Christ and treats the temple action as this verse’s accomplishment. Koester reads the quotation as linking Jesus’s devotion with his approaching death. Both are stronger theological readings than a coincidental similarity.",
+    "reasoning": [
+      "John 2:17 expressly cites Scripture, and BSB identifies Psalm 69:9.",
+      "The house, devotion and cost of that devotion provide connected details, not merely a shared emotional state.",
+      "Romans 15:3 separately applies the verse’s second half to Christ. This establishes another early Christian use, without asserting literary or historical independence from other Christian readings."
+    ],
+    "source_ids": [
+      "src-gill",
+      "src-koester",
+      "src-bsb-v59"
+    ]
+  },
+  "critical_case": {
+    "summary": "The UBS handbook reads the psalm as the speaker’s costly devotion to the temple. John applies those words to Jesus and uses will consume rather than has consumed. Koester treats this as interpretation through Jesus’s death, not simply an unchanged forecast read off the earlier line.",
+    "reasoning": [
+      "The NT quotation establishes Christian reception; it does not by itself decide whether the earlier wording independently predicted this temple scene.",
+      "The past/future difference exists beyond English translation, as Koester’s note 18 discusses for Hebrew and Greek forms.",
+      "John 2:22 explicitly dates remembrance of the body-temple saying after the resurrection; the precise timing of the recollection in v. 17 is less explicit and should not be asserted as certain.",
+      "The future tense comparison does not by itself determine why the wording differs or exclude prophetic fulfilment. The assessment also considers the original lament’s voice and the event-identification supplied by the later narrative."
+    ],
+    "source_ids": [
+      "src-ubs-699",
+      "src-koester",
+      "src-bsb-v59"
+    ]
+  },
+  "textual_issues": [
+    {
+      "issue": "BSB’s Psalm 69:9 says has consumed and John 2:17 says will consume. Koester p. 147, note 18, confirms the contrast with the psalm’s Hebrew and Greek past forms. BSB’s cross-reference identifies the citation but does not explain its tense.",
+      "significance": "material",
+      "source_ids": [
+        "src-koester",
+        "src-bsb-v59"
+      ]
+    }
+  ],
+  "verdict": {
+    "category": "retrospective_rereading",
+    "summary": "John explicitly reports the disciples applying Psalm 69’s consuming zeal to Jesus. Its house, devotion and suffering support a substantial Christian fulfilment reading, within a story pointing toward death and resurrection. The earlier lament does not establish this particular temple action as an advance forecast; the tense change alone does not decide that question.",
+    "confidence": "medium"
+  },
+  "sources": [
+    {
+      "id": "src-gill",
+      "tier": 3,
+      "stance": "christian_case",
+      "type": "commentary",
+      "title": "Exposition of the Old Testament (1746–1763)",
+      "author": "John Gill",
+      "publisher": "Bible Hub",
+      "url": "https://biblehub.com/commentaries/gill/psalms/69.htm",
+      "locator": "Psalm 69:9",
+      "accessed": "2026-12-22",
+      "checked": true,
+      "notes": "Gill directly reads the speaker as Christ. His polemics about Jewish people and unverified historical or medical assertions are not adopted."
+    },
+    {
+      "id": "src-koester",
+      "tier": 1,
+      "stance": "background",
+      "type": "monograph",
+      "title": "Interpretation of the Psalms in the New Testament: Witness to Christ and the Human Condition",
+      "author": "Craig R. Koester",
+      "publisher": "In Singing the Songs of the Lord in Foreign Lands, ed. Kenneth Mtata, Karl-Wilhelm Niebuhr and Miriam Rose; Evangelische Verlagsanstalt / Lutheran World Federation (2014)",
+      "url": "https://2017.lutheranworld.org/sites/default/files/documents/LWF-DTPW-DOC_59_Psalms.pdf",
+      "locator": "Printed pp. 146–147, especially p. 147 and notes 17–18 (PDF pp. 148–149)",
+      "accessed": "2026-12-22",
+      "checked": true,
+      "notes": "Read the temple/zeal discussion and notes directly. Koester interprets the quotation through the cross and post-resurrection reflection; the precise time of the remembrance in John 2:17 is interpretive, not expressly dated there."
+    },
+    {
+      "id": "src-ubs-699",
+      "tier": 2,
+      "stance": "critical_case",
+      "type": "commentary",
+      "title": "A Handbook on the Book of Psalms (1991)",
+      "author": "Robert G. Bratcher and William D. Reyburn",
+      "publisher": "United Bible Societies; excerpt hosted by TIPs",
+      "url": "https://tips.translation.bible/story/translation-commentary-on-psalm-699/",
+      "locator": "Psalm 69:9",
+      "accessed": "2026-12-22",
+      "checked": true,
+      "notes": ""
+    },
+    {
+      "id": "src-bsb-v59",
+      "tier": 1,
+      "stance": "primary_text",
+      "type": "biblical_text",
+      "title": "Berean Standard Bible v5.9",
+      "author": "BSB Publishing",
+      "publisher": "BSB Publishing",
+      "url": "https://github.com/BSB-publishing/bsb2usfm/releases/tag/v5.9",
+      "locator": "Psalm 69:7–12; John 2:13–22 and notes; Romans 15:1–4",
+      "accessed": "2026-12-22",
+      "checked": true,
+      "notes": "Read in the pinned local corpus with its notes. All displayed Scripture is BSB."
+    }
+  ],
+  "reviews": [
+    {
+      "reviewer": "adversarial_llm",
+      "model": "gpt-6.1-terra (selected and reported by Codex runner)",
+      "date": "2026-12-22",
+      "prompt_version": "2",
+      "prompt_path": "editorial/review-prompts/prophecy-122-adversarial-2026-12-22.md",
+      "raw_output_path": "editorial/reviews/prophecy-122-adversarial-2026-12-22-raw.md",
+      "objections": [
+        {
+          "objection": "Gill’s direct identification of Christ may be stronger than the presented analogy.",
+          "disposition": "accepted",
+          "reason": "Rechecked Gill’s introduction and v. 9 exposition. The strongest case, website and Christian slide now explicitly identify his direct reading of the speaker as Christ."
+        },
+        {
+          "objection": "John 2:17 reports remembrance but does not explicitly define consume as death or date remembrance after resurrection.",
+          "disposition": "accepted",
+          "reason": "The verdict and slides now identify the disciples’ remembered application. The website attributes the death reading to Koester, while the record retains uncertainty about the time of v. 17’s remembrance."
+        },
+        {
+          "objection": "The tense contrast does not by itself establish the mechanism or disprove prophecy.",
+          "disposition": "accepted",
+          "reason": "Added an express limitation in reasoning and website copy. The source supports the contrast between the psalm’s forms and John’s wording; no manuscript genealogy or necessary reason for the change is claimed."
+        },
+        {
+          "objection": "The house, consuming zeal and suffering are substantive correspondences; prediction criteria should be explicit.",
+          "disposition": "accepted",
+          "reason": "The final verdict affirms these specific correspondences. The scope defines advance forecast without requiring Jesus’s name, merchants or exact verbal repetition, and distinguishes that test from theological fulfilment."
+        },
+        {
+          "objection": "Romans is further reception evidence without demonstrated independence or validation of John’s scene.",
+          "disposition": "accepted",
+          "reason": "Changed the NT explanation from independently applies to also applies. The record now expressly says that another Christian use does not establish literary or historical independence."
+        },
+        {
+          "objection": "Gill, UBS and Koester verification is limited by the packet excerpts.",
+          "disposition": "accepted",
+          "reason": "Checked Gill v. 9, UBS v. 9 and Koester’s printed pp. 146–147 with notes 17–18. The source descriptions preserve attribution and do not turn Koester’s interpretation of remembrance into an explicit date supplied by John."
+        },
+        {
+          "objection": "New setting must not imply invention or a lack of continuity with the psalm.",
+          "disposition": "accepted",
+          "reason": "Replaced that social framing with the disciples’ application and an affirmative statement of a clear Christian reading. No claim of invented history or textual deception is made."
+        }
+      ]
+    }
+  ],
+  "human_review": {
+    "required": false,
+    "questions": []
+  },
+  "publication_copy": {
+    "title": "Zeal for God’s house",
+    "scripture_excerpt": "because zeal for Your house has consumed me,",
+    "website": {
+      "description": "Did Psalm 69 predict Jesus’s zeal for the temple?",
+      "summary": "John directly quotes the zeal verse when Jesus challenges temple trade, using future wording within a story that points toward his death.",
+      "christian_case": "Gill reads the psalm’s speaker as Christ and the temple action as the verse’s accomplishment. The same house, devotion and suffering connect the passages; the surrounding body-temple saying points toward death and resurrection.",
+      "critical_case": "John reports the disciples recalling the psalm and uses will consume where the psalm says has consumed. Koester reads this in relation to Jesus’s death, though v. 17 does not explicitly explain the verb that way. The tense contrast alone cannot refute prophecy. The scene documents a deliberate Christian application; the earlier lament does not itself establish this particular action as a forecast.",
+      "verdict_label": "John deliberately applies the zeal verse",
+      "verdict": "John explicitly reports the disciples applying Psalm 69’s consuming zeal to Jesus. Its house, devotion and suffering support a substantial Christian fulfilment reading, within a story pointing toward death and resurrection. The earlier lament does not establish this particular temple action as an advance forecast; the tense change alone does not decide that question."
+    },
+    "carousel": [
+      {
+        "heading": "Did Psalm 69 predict Jesus’s temple action?",
+        "body": "The psalm describes costly devotion to God’s house. John directly quotes it when Jesus challenges trade in the temple.",
+        "alt_text": "Did Psalm 69 predict Jesus’s temple action? The psalm describes costly devotion to God’s house. John directly quotes it when Jesus challenges trade in the temple."
+      },
+      {
+        "heading": "John makes the connection explicit",
+        "body": "Gill reads the psalm as speaking of Christ and the temple action as its accomplishment. The surrounding story also points toward Jesus’s death and resurrection.",
+        "alt_text": "John makes the connection explicit Gill reads the psalm as speaking of Christ and the temple action as its accomplishment. The surrounding story also points toward Jesus’s death and resurrection."
+      },
+      {
+        "heading": "The disciples apply the psalm to Jesus",
+        "body": "Has consumed becomes will consume. John reports the disciples making the connection. This is a clear Christian reading, while the earlier lament does not show that this particular temple action was predicted in advance.",
+        "alt_text": "The disciples apply the psalm to Jesus Has consumed becomes will consume. John reports the disciples making the connection. This is a clear Christian reading, while the earlier lament does not show that this particular temple action was predicted in advance."
+      }
+    ]
+  }
+}

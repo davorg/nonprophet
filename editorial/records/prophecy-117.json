@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "claim_id": "prophecy-117",
+  "status": "ready_to_publish",
+  "claim": {
+    "precise": "Psalm 55:15 is claimed to predict the unrepentant death of Judas, paired with Matthew 27:3–5 and Acts 1:16–19.",
+    "type": "later_christian_typology",
+    "scope_notes": "Assess both sudden judgment and the added claim of an unrepentant death. Remorse does not automatically establish saving repentance, but Matthew’s remorse, confession and returned money must not be suppressed. No conclusion about Judas’s eternal fate or an attempted harmonization of the two death accounts is required. Unsupported does not mean disproved: the verdict leaves both saving repentance and its absence unresolved. The advance-prediction question is distinct from a legitimate theological comparison."
+  },
+  "context": {
+    "summary": "After lamenting a companion’s betrayal, the psalmist asks for sudden death upon enemies in the plural. Verse 19 describes enemies who do not change or fear God. Matthew records Judas’s remorse, confession, return of the money and death; Acts describes his end and replacement, quoting other psalms in v. 20.",
+    "shared_context_id": "psalm-55"
+  },
+  "strongest_case": {
+    "summary": "Gill treats the curse as prophetic judgment, expressly including Judas and his associates, and compares their violent end with Ahithophel’s. Verse 19’s unchanged enemies strengthen a theological reading of persistent wickedness, although applying that description to Judas’s final repentance requires an additional inference.",
+    "reasoning": [
+      "The friend-betrayal context makes the judgment comparison more coherent than an isolated reference to any death.",
+      "Acts 1:16 explicitly frames Judas’s role within Scripture foretold through David, although the subsequent quotations are different psalms.",
+      "Gill’s recognizable case is judgment upon the betrayer; the extra unrepentant label requires its own support.",
+      "Second Samuel 15:12, 31 identifies Ahithophel in the conspiracy; 17:23 records his death after rejected counsel. That makes Gill’s comparison concrete without proving this was the psalm’s occasion."
+    ],
+    "source_ids": [
+      "src-gill",
+      "src-bsb-v59"
+    ]
+  },
+  "critical_case": {
+    "summary": "The UBS handbook identifies a prayer for enemies to die unexpectedly, with imagery resembling Korah’s descent into the earth. The plural curse gives neither Judas’s identity nor his state of repentance. Matthew positively records remorse and confession; Acts 1:20 quotes Psalms 69:25 and 109:8 rather than 55:15.",
+    "reasoning": [
+      "An imprecation can be given prospective theological force, but its grammatical form is a request rather than a narrated prediction of one betrayer.",
+      "Verse 19’s unchanged enemies do not independently identify Judas or settle how to interpret Matthew’s remorse.",
+      "Sheol here is the realm of the dead; the English word does not itself establish eternal punishment.",
+      "The distinct descriptions of Judas’s death do not need to be harmonized or adjudicated to identify these limits.",
+      "The manner of death is not identical: Numbers depicts descent into the earth, while Matthew and Acts give different descriptions of Judas’s end. The sudden-death parallel is broad poetic comparison, not a verified detailed match or a measured chronology."
+    ],
+    "source_ids": [
+      "src-ubs-5515",
+      "src-bsb-v59"
+    ]
+  },
+  "textual_issues": [
+    {
+      "issue": "BSB reads Sheol and has no note at Psalm 55:15. The UBS discussion treats going down alive as poetic sudden-death imagery, not a technical declaration about final salvation.",
+      "significance": "material",
+      "source_ids": [
+        "src-ubs-5515",
+        "src-bsb-v59"
+      ]
+    }
+  ],
+  "verdict": {
+    "category": "mixed_or_indeterminate",
+    "summary": "Gill documents a Christian judgment comparison with Judas and his associates. The cited texts do not settle the added claim of an unrepentant death: Psalm 55’s unchanged enemies do not independently identify Judas’s final state, and Matthew records remorse and confession without resolving saving repentance.",
+    "confidence": "medium"
+  },
+  "sources": [
+    {
+      "id": "src-gill",
+      "tier": 3,
+      "stance": "christian_case",
+      "type": "commentary",
+      "title": "Exposition of the Old Testament (1746–1763)",
+      "author": "John Gill",
+      "publisher": "Bible Hub",
+      "url": "https://biblehub.com/commentaries/gill/psalms/55.htm",
+      "locator": "Introduction; Psalm 55:15 and 19",
+      "accessed": "2026-12-22",
+      "checked": true,
+      "notes": "The recorded argument is Gill’s own Christian reading. His proposed historical setting and reports of earlier interpreters are not independently established here; his polemics about Jews are not adopted."
+    },
+    {
+      "id": "src-ubs-5515",
+      "tier": 2,
+      "stance": "critical_case",
+      "type": "commentary",
+      "title": "A Handbook on the Book of Psalms (1991)",
+      "author": "Robert G. Bratcher and William D. Reyburn",
+      "publisher": "United Bible Societies; excerpt hosted by TIPs",
+      "url": "https://tips.translation.bible/story/translation-commentary-on-psalm-5515/",
+      "locator": "Psalm 55:15",
+      "accessed": "2026-12-22",
+      "checked": true,
+      "notes": ""
+    },
+    {
+      "id": "src-bsb-v59",
+      "tier": 1,
+      "stance": "primary_text",
+      "type": "biblical_text",
+      "title": "Berean Standard Bible v5.9",
+      "author": "BSB Publishing",
+      "publisher": "BSB Publishing",
+      "url": "https://github.com/BSB-publishing/bsb2usfm/releases/tag/v5.9",
+      "locator": "Psalm 55; Numbers 16:30–33; Matthew 27:3–10; Acts 1:16–20; Psalms 69:25 and 109:8; 2 Samuel 15:12, 31 and 17:23",
+      "accessed": "2026-12-22",
+      "checked": true,
+      "notes": "Read directly in the pinned local corpus, including notes. All displayed Scripture is BSB."
+    }
+  ],
+  "reviews": [
+    {
+      "reviewer": "adversarial_llm",
+      "model": "gpt-6.1-terra (selected and reported by Codex runner)",
+      "date": "2026-12-22",
+      "prompt_version": "2",
+      "prompt_path": "editorial/review-prompts/prophecy-117-adversarial-2026-12-22.md",
+      "raw_output_path": "editorial/reviews/prophecy-117-adversarial-2026-12-22-raw.md",
+      "objections": [
+        {
+          "objection": "A question about prediction must not reject typology simply because the psalm does not name Judas.",
+          "disposition": "accepted",
+          "reason": "The scope explicitly distinguishes the predictive question from a legitimate judgment comparison; the final verdict affirms that comparison rather than requiring an explicit name."
+        },
+        {
+          "objection": "Unsupported is not the same as incorrect.",
+          "disposition": "accepted",
+          "reason": "Changed source_claim_incorrect to mixed_or_indeterminate. The final verdict and label leave repentance unresolved rather than declaring either repentance or unrepentance proved."
+        },
+        {
+          "objection": "The cumulative Christian case includes the unchanged enemies of v. 19, which short copy underplays.",
+          "disposition": "accepted",
+          "reason": "Rechecked Gill on vv. 15 and 19. His prophetic judgment reading and the unchanged enemies are now in the strongest case, website and Christian-case slide; the inference to Judas’s final state remains qualified."
+        },
+        {
+          "objection": "A plural curse can include a particular betrayer and his associates.",
+          "disposition": "accepted",
+          "reason": "The final assessment expressly includes Judas and associates. Plural language limits a uniquely specific identification; it is not used to disprove the application."
+        },
+        {
+          "objection": "Acts supports scriptural framing but does not quote Psalm 55, and other citations do not exclude a later application.",
+          "disposition": "accepted",
+          "reason": "The final social copy attributes the judgment connection to Gill and identifies Acts’ quotations as other psalms. No inference that Psalm 55 is therefore unusable is retained."
+        },
+        {
+          "objection": "The manner and suddenness of the deaths are not an established detailed match.",
+          "disposition": "accepted",
+          "reason": "The critical reasoning now distinguishes the different descriptions and treats sudden death as broad poetic imagery. No independent chronology or harmonization is claimed."
+        },
+        {
+          "objection": "Ahithophel’s betrayal and death are not supplied as primary context in the packet.",
+          "disposition": "accepted",
+          "reason": "Read 2 Samuel 15:12, 31 and 17:23 in the pinned BSB corpus. They support the conspiracy and violent-death comparison; the primary locator is expanded, while the psalm’s occasion remains unproved."
+        },
+        {
+          "objection": "Textual, Sheol and source descriptions cannot be independently verified from summaries alone.",
+          "disposition": "accepted",
+          "reason": "Verified the opened UBS Psalm 55:15 discussion: its Hebrew options, poetic sudden-death account and Korah parallel. Gill v. 15 also interprets the image as sudden violent death. No conclusion about eternal salvation is derived from Sheol."
+        }
+      ]
+    }
+  ],
+  "human_review": {
+    "required": false,
+    "questions": []
+  },
+  "publication_copy": {
+    "title": "Did Psalm 55 predict Judas’s end?",
+    "scripture_excerpt": "Let death seize them by surprise; let them go down to Sheol alive, for evil is with them in their homes.",
+    "website": {
+      "description": "Did Psalm 55 predict Judas’s unrepentant death?",
+      "summary": "The psalm curses treacherous enemies. The cited accounts describe Judas’s end but do not establish the inherited claim about repentance.",
+      "christian_case": "Gill treats the curse as prophetic judgment on Judas and his associates, comparing their violent end with Ahithophel’s. The psalm also describes unchanged enemies in v. 19, giving Christians a wider pattern of betrayal and persistent wickedness.",
+      "critical_case": "Psalm 55:15 is a curse upon a group, without naming Judas or defining repentance. Matthew records remorse, confession and returned money; this does not alone settle saving repentance. Acts 1:20 quotes Psalms 69:25 and 109:8. A judgment comparison remains possible, but the fuller seed claim overstates the cited evidence.",
+      "verdict_label": "Judgment compared; repentance unresolved",
+      "verdict": "Gill documents a Christian judgment comparison with Judas and his associates. The cited texts do not settle the added claim of an unrepentant death: Psalm 55’s unchanged enemies do not independently identify Judas’s final state, and Matthew records remorse and confession without resolving saving repentance."
+    },
+    "carousel": [
+      {
+        "heading": "Did Psalm 55 predict Judas’s end?",
+        "body": "The psalm asks for sudden death upon treacherous enemies. The claim links that curse with Judas and calls his death unrepentant.",
+        "alt_text": "Did Psalm 55 predict Judas’s end? The psalm asks for sudden death upon treacherous enemies. The claim links that curse with Judas and calls his death unrepentant."
+      },
+      {
+        "heading": "Christians connect betrayal and judgment",
+        "body": "Gill treats the curse as prophetic judgment on Judas and his associates. The psalm’s unchanged enemies also suggest persistent wrongdoing.",
+        "alt_text": "Christians connect betrayal and judgment Gill treats the curse as prophetic judgment on Judas and his associates. The psalm’s unchanged enemies also suggest persistent wrongdoing."
+      },
+      {
+        "heading": "The comparison leaves repentance unresolved",
+        "body": "Matthew records Judas’s remorse and confession. Psalm 55 does not independently identify his final state, and Acts quotes other psalms. A judgment comparison is possible; the cited texts leave the repentance claim unsettled.",
+        "alt_text": "The comparison leaves repentance unresolved Matthew records Judas’s remorse and confession. Psalm 55 does not independently identify his final state, and Acts quotes other psalms. A judgment comparison is possible; the cited texts leave the repentance claim unsettled."
+      }
+    ]
+  }
+}

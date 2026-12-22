@@ -1,0 +1,224 @@
+{
+  "schema_version": 1,
+  "claim_id": "prophecy-125",
+  "status": "ready_to_publish",
+  "claim": {
+    "precise": "Psalm 69:21’s vinegar for thirst is claimed to predict Jesus’s drink at the crucifixion, with Matthew 27:34 cited in the seed list.",
+    "type": "nt_rereading",
+    "scope_notes": "Preserve the seed citation and its BSB wording, while distinguishing gall in Matthew 27:34 from sour wine in 27:48 and John 19:28–30. The Textus Receptus/Byzantine vinegar reading at 27:34 is genuine; do not label the inherited reference an invention. No claim about the original reading, medical purpose of the drinks or fabricated history is required. Here advance forecast asks whether the earlier passage gives a prospective expectation specific enough to support this event, beyond the later application itself. Explicit names and verbatim repetition are not required; theological fulfilment is a separate question. This is not a claim to have independently verified or disproved the narrated history."
+  },
+  "context": {
+    "summary": "Psalm 69 follows unmet sympathy with bitter food and vinegar for thirst. Matthew first describes wine mixed with gall, tasted and refused, then later a sponge of sour wine. John explicitly frames Jesus’s thirst and received sour wine as completing Scripture.",
+    "shared_context_id": "psalm-69"
+  },
+  "strongest_case": {
+    "summary": "Gill distinguishes gall in Matthew 27:34 from vinegar in 27:48 and argues that these details literally fulfil the psalm. John’s explicit scriptural framing strengthens that Christian reading, and the Textus Receptus wording also explains why an older list could cite vinegar at 27:34.",
+    "reasoning": [
+      "The gall and drink details make this more concrete than a broad resemblance involving suffering.",
+      "Matthew 27:34 remains relevant to the psalm’s first half even where the critical text reads wine.",
+      "The wider NT passages provide a direct sour-wine connection; disclosing the seed’s limitation must not erase that evidence."
+    ],
+    "source_ids": [
+      "src-gill",
+      "src-greek-matthew-2734",
+      "src-bsb-v59"
+    ]
+  },
+  "critical_case": {
+    "summary": "The UBS handbook allows poetic imagery of cruel treatment, and the NABRE note reads Matthew 27:34 as a probable allusion to the psalm. BSB and Nestle’s text say wine there, while other Greek editions read vinegar. The later sour-wine passages clarify the correspondence but also place it within deliberate scriptural interpretation rather than independent confirmation of an identified future forecast.",
+    "reasoning": [
+      "The psalm does not identify a future Messiah or crucifixion; interpreting its suffering voice through Jesus supplies that identification.",
+      "A literary allusion does not prove that the narrated event did not happen. No conclusion about fabrication follows from scriptural shaping.",
+      "The existence of the vinegar variant limits any categorical claim that Matthew 27:34 is simply an erroneous reference; the broader sour-wine case does not depend on that variant.",
+      "The whole psalm was read, not only vv. 19–21; its lament, petitions and ending hope do not by themselves identify this crucifixion. This does not exclude a messianic or representative reading of the suffering voice.",
+      "John 19:28 invokes Scripture without naming a psalm. BSB points to Psalm 22:15 there and Psalm 69:21 at 19:29. The sequence supports the Psalm 69 connection without claiming an unambiguous exclusive referent.",
+      "Matthew 27:48 describes sour wine offered to Jesus, not expressly drunk by him or introduced by a thirst statement. John 19:28–30 supplies explicit thirst and reception; Matthew 27:34 describes the earlier drink tasted and refused."
+    ],
+    "source_ids": [
+      "src-ubs-6919-6921",
+      "src-nabre-matthew-27",
+      "src-greek-matthew-2734",
+      "src-bsb-v59"
+    ]
+  },
+  "textual_issues": [
+    {
+      "issue": "BSB has wine mixed with gall in Matthew 27:34, without a note there, and sour wine / wine vinegar at 27:48 and John 19:29. Nestle 1904 reads οἶνον at 27:34; RP 2005 and Scrivener 1894 read ὄξος. The seed’s exact wine/vinegar match at that verse therefore varies by textual tradition.",
+      "significance": "material",
+      "source_ids": [
+        "src-greek-matthew-2734",
+        "src-bsb-v59"
+      ]
+    },
+    {
+      "issue": "The UBS handbook treats the gall/poison image as possibly figurative and explains vinegar as probably cheap sour wine, while reporting another interpretation. The narrative’s gall in a drink is not an exact reproduction of the psalm’s gall in food.",
+      "significance": "material",
+      "source_ids": [
+        "src-ubs-6919-6921",
+        "src-bsb-v59"
+      ]
+    }
+  ],
+  "verdict": {
+    "category": "mixed_or_indeterminate",
+    "summary": "The seed citation varies by Greek edition: BSB’s Matthew 27:34 offers wine and gall, tasted and refused, while other editions read vinegar. The combined gall, thirst and sour-wine details across the accounts support a substantial Christian fulfilment reading. The earlier lament does not by itself establish this crucifixion as an advance forecast.",
+    "confidence": "medium"
+  },
+  "sources": [
+    {
+      "id": "src-gill",
+      "tier": 3,
+      "stance": "christian_case",
+      "type": "commentary",
+      "title": "Exposition of the Old Testament (1746–1763)",
+      "author": "John Gill",
+      "publisher": "Bible Hub",
+      "url": "https://biblehub.com/commentaries/gill/psalms/69.htm",
+      "locator": "Psalm 69:21; distinct references to Matthew 27:34 and 48",
+      "accessed": "2026-12-22",
+      "checked": true,
+      "notes": "Gill directly reads the speaker as Christ. His polemics about Jewish people and unverified historical or medical assertions are not adopted."
+    },
+    {
+      "id": "src-ubs-6919-6921",
+      "tier": 2,
+      "stance": "critical_case",
+      "type": "commentary",
+      "title": "A Handbook on the Book of Psalms (1991)",
+      "author": "Robert G. Bratcher and William D. Reyburn",
+      "publisher": "United Bible Societies; excerpt hosted by TIPs",
+      "url": "https://tips.translation.bible/tip_verse/ps-6920/",
+      "locator": "Translation commentary on Psalm 69:19–21",
+      "accessed": "2026-12-22",
+      "checked": true,
+      "notes": ""
+    },
+    {
+      "id": "src-nabre-matthew-27",
+      "tier": 2,
+      "stance": "background",
+      "type": "commentary",
+      "title": "New American Bible, Revised Edition: Matthew notes",
+      "author": "NABRE editors",
+      "publisher": "Confraternity of Christian Doctrine; United States Conference of Catholic Bishops",
+      "url": "https://bible.usccb.org/bible/matthew/27",
+      "locator": "Matthew 27:34 and its note on a probable Psalm 69 allusion; 27:48",
+      "accessed": "2026-12-22",
+      "checked": true,
+      "notes": "Used for scholarly commentary and an academically oriented alternative translation, not for displayed Scripture. Psalm numbering includes the superscription."
+    },
+    {
+      "id": "src-greek-matthew-2734",
+      "tier": 1,
+      "stance": "primary_text",
+      "type": "critical_edition",
+      "title": "Matthew 27:34: parallel Greek New Testament editions",
+      "author": "Eberhard Nestle; Maurice A. Robinson and William G. Pierpont; F. H. A. Scrivener",
+      "publisher": "Bible Hub (parallel edition transcriptions)",
+      "url": "https://biblehub.com/text/matthew/27-34.htm",
+      "locator": "Nestle 1904; RP Byzantine Majority Text 2005; Scrivener Textus Receptus 1894",
+      "accessed": "2026-12-22",
+      "checked": true,
+      "notes": "Checked the displayed edition texts: Nestle has οἶνον (wine), RP and Scrivener have ὄξος (vinegar/sour wine). This verifies an edition-level variant, not a fresh manuscript collation or a determination of the original reading."
+    },
+    {
+      "id": "src-bsb-v59",
+      "tier": 1,
+      "stance": "primary_text",
+      "type": "biblical_text",
+      "title": "Berean Standard Bible v5.9",
+      "author": "BSB Publishing",
+      "publisher": "BSB Publishing",
+      "url": "https://github.com/BSB-publishing/bsb2usfm/releases/tag/v5.9",
+      "locator": "Psalm 69 in full; Matthew 27:32–50 with notes; John 19:28–30 with notes",
+      "accessed": "2026-12-22",
+      "checked": true,
+      "notes": "Read in the pinned local corpus with its notes. All displayed Scripture is BSB."
+    }
+  ],
+  "reviews": [
+    {
+      "reviewer": "adversarial_llm",
+      "model": "gpt-6.1-terra (selected and reported by Codex runner)",
+      "date": "2026-12-22",
+      "prompt_version": "2",
+      "prompt_path": "editorial/review-prompts/prophecy-125-adversarial-2026-12-22.md",
+      "raw_output_path": "editorial/reviews/prophecy-125-adversarial-2026-12-22-raw.md",
+      "objections": [
+        {
+          "objection": "An independently identified forecast is a narrower test than theological fulfilment.",
+          "disposition": "accepted",
+          "reason": "Defined the prospective-expectation test in the scope and expressly affirmed a substantial Christian fulfilment reading in the final verdict. The mixed category separates the seed citation’s complication from the wider reading."
+        },
+        {
+          "objection": "The excerpt alone cannot establish the whole psalm’s original setting or exclude a messianic reading.",
+          "disposition": "accepted",
+          "reason": "The primary editor read all of Psalm 69 and expanded the source locator and reasoning to document that. The conclusion describes the lament’s lack of a sufficiently identifying forecast without claiming to disprove a messianic or representative theological reading."
+        },
+        {
+          "objection": "The combination of gall, vinegar, thirst and suffering deserves more weight than application alone suggests.",
+          "disposition": "accepted",
+          "reason": "Strengthened the verdict and Christian slide to emphasize the combined details and substantial fulfilment reading. The comparison is not reduced to generic suffering."
+        },
+        {
+          "objection": "Food versus drink, refusal versus reception and Matthew’s unstated thirst are material distinctions.",
+          "disposition": "accepted",
+          "reason": "Added all three distinctions to the record. The website explicitly contrasts the food and earlier refused drink with the later offer and John’s thirst/reception, and the first slide now includes the refusal."
+        },
+        {
+          "objection": "John explicitly invokes Scripture but does not name Psalm 69 or settle an exclusive referent.",
+          "disposition": "accepted",
+          "reason": "The record now lists BSB’s Psalm 22:15 and Psalm 69:21 notes. The website says John does not name a psalm; the Christian slide describes the sequence rather than a named quotation."
+        },
+        {
+          "objection": "The checked Greek editions do not prove the original reading, manuscript distribution or seed-list provenance.",
+          "disposition": "accepted",
+          "reason": "Retained the edition-only source limit and revised public wording to Greek editions. The record offers the older textual tradition as a possible explanation, not a demonstrated history of this seed list or an original-reading judgment."
+        },
+        {
+          "objection": "Independent confirmation is undefined and narrative shaping does not decide historicity.",
+          "disposition": "accepted",
+          "reason": "Added the shared evidential standard and an explicit separation from historical verification. The record continues to reject an inference from allusion to fabrication and makes no finding that the drink event was historically invented."
+        },
+        {
+          "objection": "The first slide omits refusal and wording varies should identify the evidence level.",
+          "disposition": "accepted",
+          "reason": "Included Jesus’s refusal on the first slide and changed the final heading to varies by Greek edition, matching the level actually checked."
+        }
+      ]
+    }
+  ],
+  "human_review": {
+    "required": false,
+    "questions": []
+  },
+  "publication_copy": {
+    "title": "Vinegar for thirst",
+    "scripture_excerpt": "They poisoned my food with gall and gave me vinegar to quench my thirst.",
+    "website": {
+      "description": "Did Psalm 69 predict vinegar at Jesus’s crucifixion?",
+      "summary": "The cited verse has a wine/vinegar variant; the later sour-wine scene supplies the clearer connection with the psalm’s thirst.",
+      "christian_case": "Gill treats the combined gall and vinegar details as literal fulfilment, linking them to Matthew 27:34 and 48 respectively. John frames Jesus’s thirst and received sour wine through Scripture, strengthening the connection without naming a psalm. Some Greek editions also read vinegar at the seed’s cited verse.",
+      "critical_case": "The psalm puts gall in food; Matthew 27:34 puts it in wine that Jesus tastes and refuses. Matthew 27:48 offers sour wine, while John explicitly describes thirst and drinking. The genuine wine/vinegar variant qualifies the seed citation. The combined correspondence is substantial, but the later accounts’ use of Scripture is not itself a demonstration that this crucifixion was forecast in the earlier lament.",
+      "verdict_label": "A strong wider connection; a variable citation",
+      "verdict": "The seed citation varies by Greek edition: BSB’s Matthew 27:34 offers wine and gall, tasted and refused, while other editions read vinegar. The combined gall, thirst and sour-wine details across the accounts support a substantial Christian fulfilment reading. The earlier lament does not by itself establish this crucifixion as an advance forecast."
+    },
+    "carousel": [
+      {
+        "heading": "Did Psalm 69 predict Jesus’s drink?",
+        "body": "The psalm describes bitter food and vinegar for thirst. The cited verse offers wine mixed with gall, which Jesus refuses. Matthew describes sour wine later.",
+        "alt_text": "Did Psalm 69 predict Jesus’s drink? The psalm describes bitter food and vinegar for thirst. The cited verse offers wine mixed with gall, which Jesus refuses. Matthew describes sour wine later."
+      },
+      {
+        "heading": "Christians connect the combined details",
+        "body": "Gill links gall to Matthew 27:34 and vinegar to 27:48. John describes Jesus’s thirst and received sour wine in a sequence framed through Scripture.",
+        "alt_text": "Christians connect the combined details Gill links gall to Matthew 27:34 and vinegar to 27:48. John describes Jesus’s thirst and received sour wine in a sequence framed through Scripture."
+      },
+      {
+        "heading": "The Greek wording varies",
+        "body": "Some Greek editions read vinegar where BSB has wine. The later sour-wine scene strengthens the Christian connection. These linked details support a fulfilment reading, but do not by themselves establish a specific advance forecast.",
+        "alt_text": "The Greek wording varies Some Greek editions read vinegar where BSB has wine. The later sour-wine scene strengthens the Christian connection. These linked details support a fulfilment reading, but do not by themselves establish a specific advance forecast."
+      }
+    ]
+  }
+}

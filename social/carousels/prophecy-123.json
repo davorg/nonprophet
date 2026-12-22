@@ -1,0 +1,48 @@
+{
+   "caption" : "Psalm 69’s distressed prayer and missing comfort fit a Christian reading of Jesus in the garden. Matthew describes the scene without quoting these lines. The pattern does not establish a specific forecast.",
+   "claim_id" : "prophecy-123",
+   "editorial_status" : "ready_to_publish",
+   "hashtags" : [
+      "#Bible",
+      "#Jesus",
+      "#Prophecy",
+      "#Christianity",
+      "#NonProphet"
+   ],
+   "schema_version" : 1,
+   "slides" : [
+      {
+         "alt_text" : "Editorial slide: Did Psalm 69 predict Jesus’s garden anguish? The psalm’s sufferer asks God for rescue and finds no comfort. Matthew describes Jesus praying in deep sorrow while his companions sleep.",
+         "body" : "The psalm’s sufferer asks God for rescue and finds no comfort. Matthew describes Jesus praying in deep sorrow while his companions sleep.",
+         "heading" : "Did Psalm 69 predict Jesus’s garden anguish?",
+         "type" : "editorial"
+      },
+      {
+         "alt_text" : "The BSB text of Ps 69:14-20: Hide not Your face from Your servant, for I am in distress. Answer me quickly!",
+         "body" : "Hide not Your face from Your servant, for I am in distress. Answer me quickly!",
+         "heading" : "Ps 69:14-20",
+         "type" : "scripture"
+      },
+      {
+         "alt_text" : "The claimed New Testament fulfilment in Matt 26:36–45, BSB: Then He said to them, “My soul is consumed with sorrow to the point of death. Stay here and keep watch with Me.”",
+         "body" : "Then He said to them, “My soul is consumed with sorrow to the point of death. Stay here and keep watch with Me.”",
+         "heading" : "Claimed fulfilment · Matt 26:36–45",
+         "type" : "scripture"
+      },
+      {
+         "alt_text" : "Editorial slide: Christians connect prayer and loneliness Gill directly links the sufferer with Jesus in the garden. The sleeping companions can be compared with missing sympathy. John and Paul also apply other lines of this psalm to Jesus.",
+         "body" : "Gill directly links the sufferer with Jesus in the garden. The sleeping companions can be compared with missing sympathy. John and Paul also apply other lines of this psalm to Jesus.",
+         "heading" : "Christians connect prayer and loneliness",
+         "type" : "editorial"
+      },
+      {
+         "alt_text" : "Editorial slide: A qualified comparison Matthew asks the disciples to keep watch; he does not call them comforters or quote these lines. Christians can read the lament through Jesus’s suffering, but the pairing does not show this particular scene was predicted in advance.",
+         "body" : "Matthew asks the disciples to keep watch; he does not call them comforters or quote these lines. Christians can read the lament through Jesus’s suffering, but the pairing does not show this particular scene was predicted in advance.",
+         "heading" : "A qualified comparison",
+         "type" : "editorial"
+      }
+   ],
+   "source_url" : "https://nonprophet.app/claims/prophecy-123/",
+   "title" : "Prayer in deep distress",
+   "verdict_category" : "plausible_typology_not_prediction"
+}

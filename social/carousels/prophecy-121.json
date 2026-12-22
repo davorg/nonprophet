@@ -1,0 +1,48 @@
+{
+   "caption" : "Psalm 69 describes family estrangement. John reports unbelief among Jesus’s brothers at one stage, while Acts later places them in prayer. The Christian pattern is coherent; a specific forecast is not established.",
+   "claim_id" : "prophecy-121",
+   "editorial_status" : "ready_to_publish",
+   "hashtags" : [
+      "#Bible",
+      "#Jesus",
+      "#Prophecy",
+      "#Christianity",
+      "#NonProphet"
+   ],
+   "schema_version" : 1,
+   "slides" : [
+      {
+         "alt_text" : "Editorial slide: Did Psalm 69 predict family unbelief? The psalm’s sufferer feels like a stranger to his own family. John says Jesus’s brothers did not believe in him during his ministry.",
+         "body" : "The psalm’s sufferer feels like a stranger to his own family. John says Jesus’s brothers did not believe in him during his ministry.",
+         "heading" : "Did Psalm 69 predict family unbelief?",
+         "type" : "editorial"
+      },
+      {
+         "alt_text" : "The BSB text of Ps 69:8: I have become a stranger to my brothers and a foreigner to my mother’s sons,",
+         "body" : "I have become a stranger to my brothers and a foreigner to my mother’s sons,",
+         "heading" : "Ps 69:8",
+         "type" : "scripture"
+      },
+      {
+         "alt_text" : "The claimed New Testament fulfilment in Jn 7:5, BSB: For even His own brothers did not believe in Him.",
+         "body" : "For even His own brothers did not believe in Him.",
+         "heading" : "Claimed fulfilment · Jn 7:5",
+         "type" : "scripture"
+      },
+      {
+         "alt_text" : "Editorial slide: Christians connect family tension Gill reads the psalm as speaking of Christ and links it with Jesus’s own people and brothers. John also applies the nearby zeal verse to Jesus.",
+         "body" : "Gill reads the psalm as speaking of Christ and links it with Jesus’s own people and brothers. John also applies the nearby zeal verse to Jesus.",
+         "heading" : "Christians connect family tension",
+         "type" : "editorial"
+      },
+      {
+         "alt_text" : "Editorial slide: Unbelief differs from estrangement John reports unbelief; comparing that with estrangement takes an extra step. Neither cited verse quotes this psalm, though a wider connection is possible. The Christian pattern does not show this family episode was predicted in advance.",
+         "body" : "John reports unbelief; comparing that with estrangement takes an extra step. Neither cited verse quotes this psalm, though a wider connection is possible. The Christian pattern does not show this family episode was predicted in advance.",
+         "heading" : "Unbelief differs from estrangement",
+         "type" : "editorial"
+      }
+   ],
+   "source_url" : "https://nonprophet.app/claims/prophecy-121/",
+   "title" : "A stranger to his own brothers",
+   "verdict_category" : "plausible_typology_not_prediction"
+}

@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "claim_id": "prophecy-120",
+  "status": "ready_to_publish",
+  "claim": {
+    "precise": "Psalm 69:4’s hatred without cause is claimed to predict opposition to Jesus, paired with John 15:25’s explicit fulfilment quotation.",
+    "type": "nt_rereading",
+    "scope_notes": "John’s fulfilment claim must be taken seriously, while distinguishing it from evidence that the earlier lament uniquely forecast Jesus. Psalm 35:19, already treated in claim 101, shares the wording; Psalm 69 is a plausible source but not uniquely identifiable. Do not turn John’s opponents into a claim about all Jews. The assessment of advance prediction does not require every valid theological fulfilment to be an independently identifiable forecast. John’s description of unjust hatred is assessed as John’s portrayal, not as a separately verified historical finding."
+  },
+  "context": {
+    "summary": "Psalm 69 opens as a sufferer’s plea for rescue from unjust enemies and false accusation. Verse 5 also acknowledges folly and guilt. In John 15 Jesus describes hostility despite his words and works and applies Scripture about hatred without reason to that opposition.",
+    "shared_context_id": "psalm-69"
+  },
+  "strongest_case": {
+    "summary": "Gill directly applies the unjust hatred to Jesus and identifies John 15:25 as a citation of this psalm. John explicitly calls the hostility fulfilment, within a Gospel that also applies Psalm 69:9 to Jesus. Gill reads v. 5’s sins as borne on behalf of others, preserving a whole-psalm Christian reading.",
+    "reasoning": [
+      "The NT expressly invokes fulfilment; this is not merely a resemblance noticed by a later list.",
+      "The sufferer’s undeserved hatred provides a coherent pattern for the opposition described in John.",
+      "Christian interpretation can apply a lament selectively or understand its guilt language representatively; a confession elsewhere is not an automatic refutation of either method.",
+      "John 2:17’s explicit use of Psalm 69:9 strengthens the possibility that Psalm 69 also informs John 15:25, without making it the exclusive source."
+    ],
+    "source_ids": [
+      "src-gill",
+      "src-bsb-v59"
+    ]
+  },
+  "critical_case": {
+    "summary": "The UBS handbook reads v. 4 as a lament about unjust enemies and an accusation of theft, not a verse that explicitly identifies a future Messiah. The same hatred wording occurs in Psalm 35:19. John clearly applies that scriptural pattern to Jesus, but the application is not an independent demonstration that Psalm 69:4 originally specified his opponents.",
+    "reasoning": [
+      "Verse 5’s guilt language complicates treating every line as an unqualified speech by a sinless Jesus, without defeating selective or representative Christian readings.",
+      "John’s fulfilment formula establishes Christian reception, while leaving the original lament and later application distinguishable.",
+      "The repeated NT pairing in claims 101 and 120 is disclosed rather than presented as two independent fulfilment reports.",
+      "The same Johannine passage reports the opposition and calls it fulfilment; it is not an independent historical test of the opposition or its justification. Without reason is a judgment of undeserved hostility, not a claim that opponents offered no stated motives."
+    ],
+    "source_ids": [
+      "src-ubs-694",
+      "src-bsb-v59"
+    ]
+  },
+  "textual_issues": [
+    {
+      "issue": "BSB’s note at John 15:25 points to Psalms 35:19, 38:19 and 69:4. The short quotation cannot securely identify Psalm 69 as its exclusive source.",
+      "significance": "material",
+      "source_ids": [
+        "src-bsb-v59"
+      ]
+    },
+    {
+      "issue": "Psalm 38:19 is another BSB cross-reference, but its BSB hatred-without-reason wording follows one DSS manuscript; the note gives the different MT reading. It is not treated as an equally secure exact source alongside Psalms 35:19 and 69:4.",
+      "significance": "material",
+      "source_ids": [
+        "src-bsb-v59"
+      ]
+    }
+  ],
+  "verdict": {
+    "category": "retrospective_rereading",
+    "summary": "John explicitly portrays the hostility as unjust and applies scriptural hatred language to Jesus, with Psalm 69:4 among the plausible sources. This is a substantial Christian reading of a suffering pattern. The lament does not independently specify Jesus’s opponents in advance; that limit does not disprove theological fulfilment.",
+    "confidence": "medium"
+  },
+  "sources": [
+    {
+      "id": "src-gill",
+      "tier": 3,
+      "stance": "christian_case",
+      "type": "commentary",
+      "title": "Exposition of the Old Testament (1746–1763)",
+      "author": "John Gill",
+      "publisher": "Bible Hub",
+      "url": "https://biblehub.com/commentaries/gill/psalms/69.htm",
+      "locator": "Introduction; Psalm 69:4–5",
+      "accessed": "2026-12-22",
+      "checked": true,
+      "notes": "The recorded argument is Gill’s own Christian reading. His proposed historical setting and reports of earlier interpreters are not independently established here; his polemics about Jews are not adopted."
+    },
+    {
+      "id": "src-ubs-694",
+      "tier": 2,
+      "stance": "critical_case",
+      "type": "commentary",
+      "title": "A Handbook on the Book of Psalms (1991)",
+      "author": "Robert G. Bratcher and William D. Reyburn",
+      "publisher": "United Bible Societies; excerpt hosted by TIPs",
+      "url": "https://tips.translation.bible/tip_verse/ps-694/",
+      "locator": "Translation commentary on Psalm 69:4",
+      "accessed": "2026-12-22",
+      "checked": true,
+      "notes": ""
+    },
+    {
+      "id": "src-bsb-v59",
+      "tier": 1,
+      "stance": "primary_text",
+      "type": "biblical_text",
+      "title": "Berean Standard Bible v5.9",
+      "author": "BSB Publishing",
+      "publisher": "BSB Publishing",
+      "url": "https://github.com/BSB-publishing/bsb2usfm/releases/tag/v5.9",
+      "locator": "Psalm 69:1–9; Psalms 35:19 and 38:19; John 15:18–25 with note; John 2:17",
+      "accessed": "2026-12-22",
+      "checked": true,
+      "notes": "Read directly in the pinned local corpus, including notes. All displayed Scripture is BSB."
+    }
+  ],
+  "reviews": [
+    {
+      "reviewer": "adversarial_llm",
+      "model": "gpt-6.1-terra (selected and reported by Codex runner)",
+      "date": "2026-12-22",
+      "prompt_version": "2",
+      "prompt_path": "editorial/review-prompts/prophecy-120-adversarial-2026-12-22.md",
+      "raw_output_path": "editorial/reviews/prophecy-120-adversarial-2026-12-22-raw.md",
+      "objections": [
+        {
+          "objection": "The standard of an independently specific forecast needs to be distinguished from theological fulfilment.",
+          "disposition": "accepted",
+          "reason": "The scope and verdict now explicitly distinguish those questions and do not define legitimate fulfilment as prediction alone."
+        },
+        {
+          "objection": "John 2:17 strengthens the Psalm 69 connection beyond a short phrase match.",
+          "disposition": "accepted",
+          "reason": "Added that argument to the reasoning, Christian website case and slide. Psalm 69 remains plausible without being declared the exclusive source of John 15:25."
+        },
+        {
+          "objection": "John’s portrayal of unjust hatred is not independently established history and need not mean opponents lacked stated motives.",
+          "disposition": "accepted",
+          "reason": "The verdict attributes unjust hostility to John’s portrayal. Added an explicit independence limitation and distinguished undeserved hostility from an absence of stated motives; no external historical survey is claimed."
+        },
+        {
+          "objection": "The guilt objection has limited force, especially in a short carousel.",
+          "disposition": "accepted",
+          "reason": "Removed it from the final slide so it cannot dominate the conclusion. The website explicitly limits it to a simple whole-psalm identification while preserving selective and representative Christian readings."
+        },
+        {
+          "objection": "Psalm 38:19’s textually variable wording qualifies the list of possible sources.",
+          "disposition": "accepted",
+          "reason": "Read its pinned BSB note: one DSS manuscript versus the MT reading. Added a material textual issue and a brief website qualification. No new assertion about manuscript priority or the Greek available to John is made."
+        },
+        {
+          "objection": "Gill and UBS descriptions require direct source checking outside the bounded packet.",
+          "disposition": "accepted",
+          "reason": "Verified Gill’s introduction and vv. 4–5, including both unjust hatred and imputed sins, and the opened UBS v. 4 commentary on false accusation and the Psalm 35 parallel. All source metadata remain tied to checked passages."
+        }
+      ]
+    }
+  ],
+  "human_review": {
+    "required": false,
+    "questions": []
+  },
+  "publication_copy": {
+    "title": "Hated without a cause",
+    "scripture_excerpt": "Those who hate me without cause outnumber the hairs of my head;",
+    "website": {
+      "description": "Did Psalm 69 predict hatred of Jesus?",
+      "summary": "John explicitly applies hatred without reason to Jesus. Psalm 69 is a plausible source alongside Psalm 35.",
+      "christian_case": "Gill reads the unjustly hated sufferer as Christ. John explicitly calls the hostility fulfilment and also applies Psalm 69:9 to Jesus in John 2:17, strengthening the wider connection to this psalm.",
+      "critical_case": "The lament describes unjust enemies and false accusations; the next verse acknowledges guilt. That complicates a simple whole-psalm identification but does not defeat selective application or Gill’s reading of sins borne for others. Psalm 35 also fits the quotation; BSB additionally cross-references a textually variable Psalm 38:19. John’s portrayal and fulfilment claim are not independent confirmation of a forecast.",
+      "verdict_label": "John applies a scriptural suffering pattern",
+      "verdict": "John explicitly portrays the hostility as unjust and applies scriptural hatred language to Jesus, with Psalm 69:4 among the plausible sources. This is a substantial Christian reading of a suffering pattern. The lament does not independently specify Jesus’s opponents in advance; that limit does not disprove theological fulfilment."
+    },
+    "carousel": [
+      {
+        "heading": "Did Psalm 69 predict hatred of Jesus?",
+        "body": "The psalm describes a sufferer hated without cause. John says hatred of Jesus fulfils Scripture about hatred without reason.",
+        "alt_text": "Did Psalm 69 predict hatred of Jesus? The psalm describes a sufferer hated without cause. John says hatred of Jesus fulfils Scripture about hatred without reason."
+      },
+      {
+        "heading": "John explicitly claims fulfilment",
+        "body": "Gill reads this psalm as speaking of Christ. John directly applies the hatred language to Jesus and elsewhere quotes Psalm 69 about him.",
+        "alt_text": "John explicitly claims fulfilment Gill reads this psalm as speaking of Christ. John directly applies the hatred language to Jesus and elsewhere quotes Psalm 69 about him."
+      },
+      {
+        "heading": "John applies a wider suffering pattern",
+        "body": "The lament describes unjust hatred, and Psalm 35 has similar words. Christians see the pattern completed in Jesus. John’s account makes that connection; it does not independently establish a specific advance forecast.",
+        "alt_text": "John applies a wider suffering pattern The lament describes unjust hatred, and Psalm 35 has similar words. Christians see the pattern completed in Jesus. John’s account makes that connection; it does not independently establish a specific advance forecast."
+      }
+    ]
+  }
+}

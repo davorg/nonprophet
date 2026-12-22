@@ -1,0 +1,210 @@
+{
+  "schema_version": 1,
+  "claim_id": "prophecy-123",
+  "status": "ready_to_publish",
+  "claim": {
+    "precise": "Psalm 69:14–20’s plea for rescue and lack of comfort are claimed to anticipate the Messiah’s anguish before crucifixion, paired with Matthew 26:36–45 at Gethsemane.",
+    "type": "later_christian_typology",
+    "scope_notes": "Assess the broad prayer-and-suffering pattern without asserting a verbatim citation or a forecast of a named garden. Gill’s interpretation includes the garden, cross and resurrection rather than only the period before crucifixion. Claim 124 overlaps this OT range and NT scene; the two entries are not independent fulfilment reports. Here advance forecast asks whether the earlier passage gives a prospective expectation specific enough to support this event, beyond the later application itself. Explicit names and verbatim repetition are not required; theological fulfilment is a separate question. This is not a claim to have independently verified or disproved the narrated history."
+  },
+  "context": {
+    "summary": "The psalmist asks God for rescue from threatening waters, enemies and death, then laments humiliation and missing comfort. Matthew portrays Jesus sorrowful, praying for the cup to pass while submitting to the Father, and finding his companions asleep. Later in the chapter they flee.",
+    "shared_context_id": "psalm-69"
+  },
+  "strongest_case": {
+    "summary": "Gill identifies the speaker as Christ, directly connects v. 20 with Matthew 26:38, and reads the wider prayers through garden, cross and deliverance. Jesus’s prayer and sleeping companions can be compared with the distressed and uncomforted sufferer, without claiming that watch means comfort.",
+    "reasoning": [
+      "The argument includes appeal to God and a possible comparison between missing sympathy and companions failing to keep watch. Matthew does not expressly say that their sleep denied requested comfort.",
+      "The NT directly applies other Psalm 69 lines to Jesus, giving the wider suffering reading a recognizable scriptural method.",
+      "Matthew 26:56’s general fulfilment language and disciples’ flight support a wider passion framework without naming this psalm."
+    ],
+    "source_ids": [
+      "src-gill",
+      "src-bsb-v59"
+    ]
+  },
+  "critical_case": {
+    "summary": "The UBS handbook reads the water and pit images as death and destruction, and v. 20 as the pain of insults. These supply a broad suffering context, not a statement about a future crucifixion or its preceding garden. Matthew does not explicitly quote Psalm 69:14–20 in this scene.",
+    "reasoning": [
+      "Jesus’s request is qualified by submission to the Father’s will, whereas the psalm’s petitions include rescue because of enemies; the correspondence is interpretive rather than exact.",
+      "The NABRE note at Matthew 26:38 points to Psalm 42’s Greek sorrow language. That possible allusion does not rule out a wider Psalm 69 pattern.",
+      "Absence of a direct quotation does not disprove theological typology. The limitation is the pairing’s ability to establish this particular future event independently.",
+      "Psalm 69:5’s folly and guilt complicate a straightforward identification of every line with a sinless Christ. Gill explains the guilt as borne for others; selective typology also remains possible.",
+      "The psalm contains multiple petitions, while Matthew narrates separate occasions of prayer. Their literary repetition is not asserted to be the same chronological pattern."
+    ],
+    "source_ids": [
+      "src-ubs-6913-6915",
+      "src-ubs-6919-6921",
+      "src-nabre-matthew-26",
+      "src-bsb-v59"
+    ]
+  },
+  "textual_issues": [],
+  "verdict": {
+    "category": "plausible_typology_not_prediction",
+    "summary": "Gill documents a Christian reading of these prayers through Jesus’s garden and passion. Distress, appeal to God and companions’ failed watchfulness support a qualified comparison with missing comfort. The lament does not establish this particular event as an advance forecast; that limitation does not disprove theological fulfilment.",
+    "confidence": "medium"
+  },
+  "sources": [
+    {
+      "id": "src-gill",
+      "tier": 3,
+      "stance": "christian_case",
+      "type": "commentary",
+      "title": "Exposition of the Old Testament (1746–1763)",
+      "author": "John Gill",
+      "publisher": "Bible Hub",
+      "url": "https://biblehub.com/commentaries/gill/psalms/69.htm",
+      "locator": "Psalm 69:14–20, especially v. 20’s explicit Matthew 26:38 reference; v. 5’s representative reading of guilt",
+      "accessed": "2026-12-22",
+      "checked": true,
+      "notes": "Gill directly reads the speaker as Christ. His polemics about Jewish people and unverified historical or medical assertions are not adopted."
+    },
+    {
+      "id": "src-ubs-6913-6915",
+      "tier": 2,
+      "stance": "critical_case",
+      "type": "commentary",
+      "title": "A Handbook on the Book of Psalms (1991)",
+      "author": "Robert G. Bratcher and William D. Reyburn",
+      "publisher": "United Bible Societies; excerpt hosted by TIPs",
+      "url": "https://tips.translation.bible/tip_verse/ps-6914/",
+      "locator": "Translation commentary on Psalm 69:13–15",
+      "accessed": "2026-12-22",
+      "checked": true,
+      "notes": ""
+    },
+    {
+      "id": "src-ubs-6919-6921",
+      "tier": 2,
+      "stance": "critical_case",
+      "type": "commentary",
+      "title": "A Handbook on the Book of Psalms (1991)",
+      "author": "Robert G. Bratcher and William D. Reyburn",
+      "publisher": "United Bible Societies; excerpt hosted by TIPs",
+      "url": "https://tips.translation.bible/tip_verse/ps-6920/",
+      "locator": "Translation commentary on Psalm 69:19–21",
+      "accessed": "2026-12-22",
+      "checked": true,
+      "notes": ""
+    },
+    {
+      "id": "src-nabre-matthew-26",
+      "tier": 2,
+      "stance": "background",
+      "type": "commentary",
+      "title": "New American Bible, Revised Edition: Matthew notes",
+      "author": "NABRE editors",
+      "publisher": "Confraternity of Christian Doctrine; United States Conference of Catholic Bishops",
+      "url": "https://bible.usccb.org/bible/matthew/26",
+      "locator": "Note at Matthew 26:38; Psalm 42 references and Septuagint sorrow language",
+      "accessed": "2026-12-22",
+      "checked": true,
+      "notes": "Used for scholarly commentary and an academically oriented alternative translation, not for displayed Scripture. Psalm numbering includes the superscription."
+    },
+    {
+      "id": "src-bsb-v59",
+      "tier": 1,
+      "stance": "primary_text",
+      "type": "biblical_text",
+      "title": "Berean Standard Bible v5.9",
+      "author": "BSB Publishing",
+      "publisher": "BSB Publishing",
+      "url": "https://github.com/BSB-publishing/bsb2usfm/releases/tag/v5.9",
+      "locator": "Psalm 69:1–21; Matthew 26:36–45 and 56; Psalm 42:5, 11; John 2:17; Romans 15:3",
+      "accessed": "2026-12-22",
+      "checked": true,
+      "notes": "Read in the pinned local corpus with its notes. All displayed Scripture is BSB."
+    }
+  ],
+  "reviews": [
+    {
+      "reviewer": "adversarial_llm",
+      "model": "gpt-6.1-terra (selected and reported by Codex runner)",
+      "date": "2026-12-22",
+      "prompt_version": "2",
+      "prompt_path": "editorial/review-prompts/prophecy-123-adversarial-2026-12-22.md",
+      "raw_output_path": "editorial/reviews/prophecy-123-adversarial-2026-12-22-raw.md",
+      "objections": [
+        {
+          "objection": "Lack of a named garden or crucifixion must not be treated as a refutation of typology.",
+          "disposition": "accepted",
+          "reason": "Removed that as the public slide’s main objection. The scope defines prediction without requiring names, and the verdict expressly allows theological fulfilment."
+        },
+        {
+          "objection": "Independently establish is ambiguous between theological, literary and historical tests.",
+          "disposition": "accepted",
+          "reason": "Added the shared prospective-expectation standard, distinguishing it from independent verification of the narrated history. Removed the ambiguous phrase from the public verdict and slides."
+        },
+        {
+          "objection": "Other NT applications of the same psalm strengthen the Christian case without proving Matthew’s allusion.",
+          "disposition": "accepted",
+          "reason": "Added John and Paul’s applications to the website and Christian slide, retaining the explicit limit that they do not identify Matthew’s garden scene as a citation of vv. 14–20."
+        },
+        {
+          "objection": "Insults, sought comfort, sleeping disciples and later flight are related but distinct events.",
+          "disposition": "accepted",
+          "reason": "Qualified sleep as a comparison with missing support rather than a direct lexical match. The record distinguishes the later flight and Gill’s broader passion reading from the garden-only seed selection."
+        },
+        {
+          "objection": "Psalm 69:5 and Gill’s answer need direct treatment.",
+          "disposition": "accepted",
+          "reason": "Added the confession issue and Gill’s representative reading to the critical reasoning and expanded his source locator. Checked his actual v. 5 argument; this complication is not treated as defeating selective typology."
+        },
+        {
+          "objection": "The Psalm 42 connection needs verification of the actual note and careful limits.",
+          "disposition": "accepted",
+          "reason": "Rechecked the NABRE Matthew 26:38 note, which identifies the shared Greek sorrow adjective with Psalm 42 in its Septuagint numbering. It is presented as a possible additional echo, not an exclusive source or a fresh collation of Greek manuscripts."
+        },
+        {
+          "objection": "Multiple psalm petitions are not necessarily repeated prayer occasions like Matthew’s.",
+          "disposition": "accepted",
+          "reason": "Added that distinction and removed wording implying identical repeated occasions. Repetition of Jesus’s prayer remains a statement about Matthew’s narrative only."
+        },
+        {
+          "objection": "Full source arguments are absent from the packet; the Matthew 26:45 selection ends within a quotation.",
+          "disposition": "accepted",
+          "reason": "Verified Gill vv. 14–20 and UBS vv. 13–15, 19–21 against the opened sources. The canonical 36–45 range intentionally ends within Jesus’s speech; the social selection uses the complete v. 38 instead, and the canonical corpus remains unchanged."
+        },
+        {
+          "objection": "The question framing could be read as rejecting a broader fulfilment reading.",
+          "disposition": "accepted",
+          "reason": "The title preserves the inherited prediction question, while the Christian slide and final verdict affirm the documented broader reading and explicitly limit the negative conclusion to an advance forecast."
+        }
+      ]
+    }
+  ],
+  "human_review": {
+    "required": false,
+    "questions": []
+  },
+  "publication_copy": {
+    "title": "Prayer in deep distress",
+    "scripture_excerpt": "Hide not Your face from Your servant, for I am in distress. Answer me quickly!",
+    "website": {
+      "description": "Did Psalm 69 predict Jesus’s anguish in Gethsemane?",
+      "summary": "The psalm’s prayers and missing comfort resemble Matthew’s scene of Jesus praying in sorrow while his companions sleep.",
+      "christian_case": "Gill reads the speaker as Christ and directly connects the broken heart with Jesus in the garden. Matthew’s prayer and sleeping companions can be compared with the psalm’s distress and missing sympathy. John and Paul also apply other lines of Psalm 69 to Jesus, giving this reading wider scriptural support.",
+      "critical_case": "The psalm describes hurt from insults and a plea for rescue; Matthew asks the disciples to keep watch without explicitly calling them comforters. The comparison is suggestive rather than exact. Matthew does not explicitly quote these lines. Their original lament does not establish this particular event as a forecast, while a Christian suffering pattern remains possible.",
+      "verdict_label": "A Christian pattern of distress and prayer",
+      "verdict": "Gill documents a Christian reading of these prayers through Jesus’s garden and passion. Distress, appeal to God and companions’ failed watchfulness support a qualified comparison with missing comfort. The lament does not establish this particular event as an advance forecast; that limitation does not disprove theological fulfilment."
+    },
+    "carousel": [
+      {
+        "heading": "Did Psalm 69 predict Jesus’s garden anguish?",
+        "body": "The psalm’s sufferer asks God for rescue and finds no comfort. Matthew describes Jesus praying in deep sorrow while his companions sleep.",
+        "alt_text": "Did Psalm 69 predict Jesus’s garden anguish? The psalm’s sufferer asks God for rescue and finds no comfort. Matthew describes Jesus praying in deep sorrow while his companions sleep."
+      },
+      {
+        "heading": "Christians connect prayer and loneliness",
+        "body": "Gill directly links the sufferer with Jesus in the garden. The sleeping companions can be compared with missing sympathy. John and Paul also apply other lines of this psalm to Jesus.",
+        "alt_text": "Christians connect prayer and loneliness Gill directly links the sufferer with Jesus in the garden. The sleeping companions can be compared with missing sympathy. John and Paul also apply other lines of this psalm to Jesus."
+      },
+      {
+        "heading": "A qualified comparison",
+        "body": "Matthew asks the disciples to keep watch; he does not call them comforters or quote these lines. Christians can read the lament through Jesus’s suffering, but the pairing does not show this particular scene was predicted in advance.",
+        "alt_text": "A qualified comparison Matthew asks the disciples to keep watch; he does not call them comforters or quote these lines. Christians can read the lament through Jesus’s suffering, but the pairing does not show this particular scene was predicted in advance."
+      }
+    ]
+  }
+}

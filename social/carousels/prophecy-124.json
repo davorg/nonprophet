@@ -1,0 +1,48 @@
+{
+   "caption" : "Gill connects Psalm 69’s broken heart with Jesus’s garden sorrow. The wording differs, and Psalm 42 offers another possible echo. A Christian comparison survives without establishing a specific forecast.",
+   "claim_id" : "prophecy-124",
+   "editorial_status" : "ready_to_publish",
+   "hashtags" : [
+      "#Bible",
+      "#Jesus",
+      "#Prophecy",
+      "#Christianity",
+      "#NonProphet"
+   ],
+   "schema_version" : 1,
+   "slides" : [
+      {
+         "alt_text" : "Editorial slide: Did Psalm 69 predict Jesus’s sorrow? The psalm’s sufferer has a broken heart and finds no comfort. Jesus tells his disciples that his sorrow is close to death.",
+         "body" : "The psalm’s sufferer has a broken heart and finds no comfort. Jesus tells his disciples that his sorrow is close to death.",
+         "heading" : "Did Psalm 69 predict Jesus’s sorrow?",
+         "type" : "editorial"
+      },
+      {
+         "alt_text" : "The BSB text of Ps 69:20: Insults have broken my heart, and I am in despair. I looked for sympathy, but there was none, for comforters, but I found no one.",
+         "body" : "Insults have broken my heart, and I am in despair. I looked for sympathy, but there was none, for comforters, but I found no one.",
+         "heading" : "Ps 69:20",
+         "type" : "scripture"
+      },
+      {
+         "alt_text" : "The claimed New Testament fulfilment in Matt 26:38, BSB: Then He said to them, “My soul is consumed with sorrow to the point of death. Stay here and keep watch with Me.”",
+         "body" : "Then He said to them, “My soul is consumed with sorrow to the point of death. Stay here and keep watch with Me.”",
+         "heading" : "Claimed fulfilment · Matt 26:38",
+         "type" : "scripture"
+      },
+      {
+         "alt_text" : "Editorial slide: Gill directly connects the two scenes Gill reads the speaker as Christ and links the broken heart with Jesus in the garden. The disciples’ sleep can also be compared with missing human support.",
+         "body" : "Gill reads the speaker as Christ and links the broken heart with Jesus in the garden. The disciples’ sleep can also be compared with missing human support.",
+         "heading" : "Gill directly connects the two scenes",
+         "type" : "editorial"
+      },
+      {
+         "alt_text" : "Editorial slide: A Christian pattern in sorrow Matthew uses different words and asks for watchfulness. Psalm 42 offers another possible echo without excluding Psalm 69. The Christian comparison is coherent, but these passages do not show this scene was predicted in advance.",
+         "body" : "Matthew uses different words and asks for watchfulness. Psalm 42 offers another possible echo without excluding Psalm 69. The Christian comparison is coherent, but these passages do not show this scene was predicted in advance.",
+         "heading" : "A Christian pattern in sorrow",
+         "type" : "editorial"
+      }
+   ],
+   "source_url" : "https://nonprophet.app/claims/prophecy-124/",
+   "title" : "A broken heart and overwhelming sorrow",
+   "verdict_category" : "plausible_typology_not_prediction"
+}

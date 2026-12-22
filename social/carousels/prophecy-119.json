@@ -1,0 +1,48 @@
+{
+   "caption" : "Luke describes Jesus ascending to heaven. Ephesians connects Christ’s ascent with Psalm 68. The Christian pattern is clear, but the psalm’s words do not independently specify Luke’s event.",
+   "claim_id" : "prophecy-119",
+   "editorial_status" : "ready_to_publish",
+   "hashtags" : [
+      "#Bible",
+      "#Jesus",
+      "#Prophecy",
+      "#Christianity",
+      "#NonProphet"
+   ],
+   "schema_version" : 1,
+   "slides" : [
+      {
+         "alt_text" : "Editorial slide: Did Psalm 68 predict Jesus’s ascension? The psalm celebrates God’s victorious ascent. Luke says Jesus was carried up into heaven while blessing his followers.",
+         "body" : "The psalm celebrates God’s victorious ascent. Luke says Jesus was carried up into heaven while blessing his followers.",
+         "heading" : "Did Psalm 68 predict Jesus’s ascension?",
+         "type" : "editorial"
+      },
+      {
+         "alt_text" : "The BSB text of Ps 68:18: You have ascended on high; You have led captives away.",
+         "body" : "You have ascended on high; You have led captives away.",
+         "heading" : "Ps 68:18",
+         "type" : "scripture"
+      },
+      {
+         "alt_text" : "The claimed New Testament fulfilment in Lk 24:51, BSB: While He was blessing them, He left them and was carried up into heaven.",
+         "body" : "While He was blessing them, He left them and was carried up into heaven.",
+         "heading" : "Claimed fulfilment · Lk 24:51",
+         "type" : "scripture"
+      },
+      {
+         "alt_text" : "Editorial slide: Ephesians supplies the Christian connection Gill reads God’s ascent as Christ returning to heaven, following Ephesians. Christians see the psalm’s hopes of further divine victory completed in Jesus.",
+         "body" : "Gill reads God’s ascent as Christ returning to heaven, following Ephesians. Christians see the psalm’s hopes of further divine victory completed in Jesus.",
+         "heading" : "Ephesians supplies the Christian connection",
+         "type" : "editorial"
+      },
+      {
+         "alt_text" : "Editorial slide: The pattern is a Christian interpretation The psalm places the ascent among mountain and sanctuary images. Luke does not quote it; Ephesians makes the Christian connection. This supports a pattern without independently establishing a specific forecast of Luke’s scene.",
+         "body" : "The psalm places the ascent among mountain and sanctuary images. Luke does not quote it; Ephesians makes the Christian connection. This supports a pattern without independently establishing a specific forecast of Luke’s scene.",
+         "heading" : "The pattern is a Christian interpretation",
+         "type" : "editorial"
+      }
+   ],
+   "source_url" : "https://nonprophet.app/claims/prophecy-119/",
+   "title" : "An ascent on high",
+   "verdict_category" : "plausible_typology_not_prediction"
+}

@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "claim_id": "prophecy-121",
+  "status": "ready_to_publish",
+  "claim": {
+    "precise": "Psalm 69:8’s estrangement from brothers and mother’s sons is claimed to anticipate Jesus’s experience, paired with non-reception in John 1:11 and his brothers’ unbelief in John 7:5.",
+    "type": "later_christian_typology",
+    "scope_notes": "Distinguish rejection by one’s people from unbelief within one’s family. Neither NT verse explicitly quotes Psalm 69:8. The assessment concerns a specific advance forecast, not whether Christians can see an intended pattern. Do not infer permanent family unbelief or universal rejection by all Jewish people. Here advance forecast asks whether the earlier passage gives a prospective expectation specific enough to support this event, beyond the later application itself. Explicit names and verbatim repetition are not required; theological fulfilment is a separate question. This is not a claim to have independently verified or disproved the narrated history."
+  },
+  "context": {
+    "summary": "The psalmist endures shame for God’s sake and estrangement linked to devotion to God’s house. John’s prologue speaks of non-reception among his own, followed by those who do receive him. John 7 describes unbelief among Jesus’s brothers during his ministry; Acts 1:14 later places his brothers among those praying with the disciples.",
+    "shared_context_id": "psalm-69"
+  },
+  "strongest_case": {
+    "summary": "Gill reads both the rejection by Jesus’s own people and unbelief among his brothers as fulfilling the psalm’s estrangement. Its nearby zeal verse is directly applied to Jesus in John 2:17, giving this reading a wider Christian context within the same lament.",
+    "reasoning": [
+      "John 7:5 supplies a close family comparison, although unbelief and estrangement are not identical and the identification between them is interpretive.",
+      "Gill takes John 1:11’s own as the broader people; John 7:5 expressly names brothers. That broader identification is interpretation of the prologue, not an explicit definition within v. 11.",
+      "Gill directly cites John 7:5 in expounding Psalm 69:8, so the comparison has documented interpretive support."
+    ],
+    "source_ids": [
+      "src-gill",
+      "src-bsb-v59"
+    ]
+  },
+  "critical_case": {
+    "summary": "The UBS handbook reads the lines as estrangement from fellow Israelites intensifying to blood relatives. John 7:5 reports unbelief, which can be compared with estrangement but is not the same statement. Neither cited NT verse explicitly quotes Psalm 69:8; a wider intended allusion remains possible, especially given John 2:17.",
+    "reasoning": [
+      "John 1:12 immediately qualifies non-reception by speaking of people who did receive Jesus.",
+      "Acts 1:14 places Jesus’s brothers alongside the disciples in prayer later. It does not contradict their earlier unbelief or prove that estrangement could never have occurred.",
+      "The surrounding psalm’s confession of guilt complicates a simple whole-psalm identification, but Christians may interpret it representatively or apply the estrangement selectively."
+    ],
+    "source_ids": [
+      "src-ubs-697-698",
+      "src-bsb-v59"
+    ]
+  },
+  "textual_issues": [],
+  "verdict": {
+    "category": "plausible_typology_not_prediction",
+    "summary": "Gill documents a coherent Christian reading of family estrangement through Jesus’s experience. John 7:5 reports unbelief rather than explicitly describing estrangement; John’s use of the next psalm verse supports a wider possible connection. These texts support a Christian pattern without establishing this family episode as an advance forecast.",
+    "confidence": "medium"
+  },
+  "sources": [
+    {
+      "id": "src-gill",
+      "tier": 3,
+      "stance": "christian_case",
+      "type": "commentary",
+      "title": "Exposition of the Old Testament (1746–1763)",
+      "author": "John Gill",
+      "publisher": "Bible Hub",
+      "url": "https://biblehub.com/commentaries/gill/psalms/69.htm",
+      "locator": "Introduction; Psalm 69:5 and 8",
+      "accessed": "2026-12-22",
+      "checked": true,
+      "notes": "Gill directly reads the speaker as Christ. His polemics about Jewish people and unverified historical or medical assertions are not adopted."
+    },
+    {
+      "id": "src-ubs-697-698",
+      "tier": 2,
+      "stance": "critical_case",
+      "type": "commentary",
+      "title": "A Handbook on the Book of Psalms (1991)",
+      "author": "Robert G. Bratcher and William D. Reyburn",
+      "publisher": "United Bible Societies; excerpt hosted by TIPs",
+      "url": "https://tips.translation.bible/story/translation-commentary-on-psalm-697-698/",
+      "locator": "Psalm 69:7–8",
+      "accessed": "2026-12-22",
+      "checked": true,
+      "notes": ""
+    },
+    {
+      "id": "src-bsb-v59",
+      "tier": 1,
+      "stance": "primary_text",
+      "type": "biblical_text",
+      "title": "Berean Standard Bible v5.9",
+      "author": "BSB Publishing",
+      "publisher": "BSB Publishing",
+      "url": "https://github.com/BSB-publishing/bsb2usfm/releases/tag/v5.9",
+      "locator": "Psalm 69:1–12; John 1:9–13; 2:17; 7:1–10; Acts 1:14",
+      "accessed": "2026-12-22",
+      "checked": true,
+      "notes": "Read in the pinned local corpus with its notes. All displayed Scripture is BSB."
+    }
+  ],
+  "reviews": [
+    {
+      "reviewer": "adversarial_llm",
+      "model": "gpt-6.1-terra (selected and reported by Codex runner)",
+      "date": "2026-12-22",
+      "prompt_version": "2",
+      "prompt_path": "editorial/review-prompts/prophecy-121-adversarial-2026-12-22.md",
+      "raw_output_path": "editorial/reviews/prophecy-121-adversarial-2026-12-22-raw.md",
+      "objections": [
+        {
+          "objection": "The seed does not define fulfilment, and interpretation must not be treated as an argument-free alternative to prediction.",
+          "disposition": "accepted",
+          "reason": "Added a consistent definition of the advance-forecast test and kept the documented Christian interpretation as a supported case, not an unfalsifiable substitute. The category affirms typology without declaring theological fulfilment disproved."
+        },
+        {
+          "objection": "Absence of explicit quotation does not exclude an intended allusion.",
+          "disposition": "accepted",
+          "reason": "The critical case and final slide now explicitly allow a wider connection; the verdict also weighs John 2:17’s adjacent-verse use. No claim of proved non-allusion remains."
+        },
+        {
+          "objection": "Family unbelief is related to estrangement but is not identical to it.",
+          "disposition": "accepted",
+          "reason": "Changed the precise claim, verdict, reasoning and publication copy to make that interpretive step explicit; removed the family-rejection heading."
+        },
+        {
+          "objection": "Acts 1:14 does not contradict earlier unbelief or explicitly define the brothers’ faith.",
+          "disposition": "accepted",
+          "reason": "Removed praying believers from the article. Their later presence in prayer limits permanent-unbelief language only, and the record expressly says it does not refute the earlier comparison."
+        },
+        {
+          "objection": "His own people is an interpretation of John 1:11’s own.",
+          "disposition": "accepted",
+          "reason": "Attributed the broader own-people reading to Gill rather than treating it as the verse’s explicit definition. John 1:12 remains a limit on universal non-reception."
+        },
+        {
+          "objection": "The guilt confession complicates whole-psalm identification but does not disprove selective or representative readings.",
+          "disposition": "accepted",
+          "reason": "Checked Gill v. 5: he offers alleged foolishness and sins of others borne by Christ. The record retains both the complication and the available representative/selective response, without deciding the theology."
+        },
+        {
+          "objection": "Full Gill and UBS characterizations and metadata are not independently verifiable in the bounded packet.",
+          "disposition": "accepted",
+          "reason": "Verified the opened Gill v. 8 exposition, including both national and family applications, and the UBS vv. 7–8 discussion, including its intensifying parallelism. The source locators identify the exact checked portions."
+        },
+        {
+          "objection": "Family rejection and independently establishes may overstate the evidence or obscure the test.",
+          "disposition": "accepted",
+          "reason": "Used unbelief in the public question and described the comparison as interpretive. The common scope now defines the evidential test, and the public verdict uses a plain statement about the episode being predicted in advance."
+        }
+      ]
+    }
+  ],
+  "human_review": {
+    "required": false,
+    "questions": []
+  },
+  "publication_copy": {
+    "title": "A stranger to his own brothers",
+    "scripture_excerpt": "I have become a stranger to my brothers and a foreigner to my mother’s sons,",
+    "website": {
+      "description": "Did Psalm 69 predict unbelief among Jesus’s brothers?",
+      "summary": "John describes rejection by Jesus’s own people and unbelief among his brothers, offering two related but distinct comparisons with the psalm.",
+      "christian_case": "Gill reads the psalm’s speaker as Christ and connects the estrangement with rejection among his own people and unbelief among his brothers. John’s direct use of the next verse about zeal gives this a wider scriptural context.",
+      "critical_case": "The psalm laments estrangement, while John 7 reports unbelief; identifying the two experiences requires interpretation. Neither cited verse explicitly quotes the psalm, though that does not exclude an allusion. Acts later places the brothers alongside the disciples in prayer, without contradicting their earlier unbelief. The pairing supports a Christian pattern but does not show this family episode was predicted in advance.",
+      "verdict_label": "A Christian pattern of family estrangement",
+      "verdict": "Gill documents a coherent Christian reading of family estrangement through Jesus’s experience. John 7:5 reports unbelief rather than explicitly describing estrangement; John’s use of the next psalm verse supports a wider possible connection. These texts support a Christian pattern without establishing this family episode as an advance forecast."
+    },
+    "carousel": [
+      {
+        "heading": "Did Psalm 69 predict family unbelief?",
+        "body": "The psalm’s sufferer feels like a stranger to his own family. John says Jesus’s brothers did not believe in him during his ministry.",
+        "alt_text": "Did Psalm 69 predict family unbelief? The psalm’s sufferer feels like a stranger to his own family. John says Jesus’s brothers did not believe in him during his ministry."
+      },
+      {
+        "heading": "Christians connect family tension",
+        "body": "Gill reads the psalm as speaking of Christ and links it with Jesus’s own people and brothers. John also applies the nearby zeal verse to Jesus.",
+        "alt_text": "Christians connect family tension Gill reads the psalm as speaking of Christ and links it with Jesus’s own people and brothers. John also applies the nearby zeal verse to Jesus."
+      },
+      {
+        "heading": "Unbelief differs from estrangement",
+        "body": "John reports unbelief; comparing that with estrangement takes an extra step. Neither cited verse quotes this psalm, though a wider connection is possible. The Christian pattern does not show this family episode was predicted in advance.",
+        "alt_text": "Unbelief differs from estrangement John reports unbelief; comparing that with estrangement takes an extra step. Neither cited verse quotes this psalm, though a wider connection is possible. The Christian pattern does not show this family episode was predicted in advance."
+      }
+    ]
+  }
+}

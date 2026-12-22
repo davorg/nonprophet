@@ -1,0 +1,48 @@
+{
+   "caption" : "The vinegar claim cites a verse with a wine/vinegar variant. Matthew’s later sour-wine scene and John’s account give a stronger connection. That Christian reading does not establish a specific advance forecast.",
+   "claim_id" : "prophecy-125",
+   "editorial_status" : "ready_to_publish",
+   "hashtags" : [
+      "#Bible",
+      "#Jesus",
+      "#Prophecy",
+      "#Christianity",
+      "#NonProphet"
+   ],
+   "schema_version" : 1,
+   "slides" : [
+      {
+         "alt_text" : "Editorial slide: Did Psalm 69 predict Jesus’s drink? The psalm describes bitter food and vinegar for thirst. The cited verse offers wine mixed with gall, which Jesus refuses. Matthew describes sour wine later.",
+         "body" : "The psalm describes bitter food and vinegar for thirst. The cited verse offers wine mixed with gall, which Jesus refuses. Matthew describes sour wine later.",
+         "heading" : "Did Psalm 69 predict Jesus’s drink?",
+         "type" : "editorial"
+      },
+      {
+         "alt_text" : "The BSB text of Ps 69:21: They poisoned my food with gall and gave me vinegar to quench my thirst.",
+         "body" : "They poisoned my food with gall and gave me vinegar to quench my thirst.",
+         "heading" : "Ps 69:21",
+         "type" : "scripture"
+      },
+      {
+         "alt_text" : "The claimed New Testament fulfilment in Matt 27:34, BSB: they offered Him wine to drink, mixed with gall; but after tasting it, He refused to drink it.",
+         "body" : "they offered Him wine to drink, mixed with gall; but after tasting it, He refused to drink it.",
+         "heading" : "Claimed fulfilment · Matt 27:34",
+         "type" : "scripture"
+      },
+      {
+         "alt_text" : "Editorial slide: Christians connect the combined details Gill links gall to Matthew 27:34 and vinegar to 27:48. John describes Jesus’s thirst and received sour wine in a sequence framed through Scripture.",
+         "body" : "Gill links gall to Matthew 27:34 and vinegar to 27:48. John describes Jesus’s thirst and received sour wine in a sequence framed through Scripture.",
+         "heading" : "Christians connect the combined details",
+         "type" : "editorial"
+      },
+      {
+         "alt_text" : "Editorial slide: The Greek wording varies Some Greek editions read vinegar where BSB has wine. The later sour-wine scene strengthens the Christian connection. These linked details support a fulfilment reading, but do not by themselves establish a specific advance forecast.",
+         "body" : "Some Greek editions read vinegar where BSB has wine. The later sour-wine scene strengthens the Christian connection. These linked details support a fulfilment reading, but do not by themselves establish a specific advance forecast.",
+         "heading" : "The Greek wording varies",
+         "type" : "editorial"
+      }
+   ],
+   "source_url" : "https://nonprophet.app/claims/prophecy-125/",
+   "title" : "Vinegar for thirst",
+   "verdict_category" : "mixed_or_indeterminate"
+}

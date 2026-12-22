@@ -1,0 +1,208 @@
+{
+  "schema_version": 1,
+  "claim_id": "prophecy-124",
+  "status": "ready_to_publish",
+  "claim": {
+    "precise": "Psalm 69:20’s broken heart and lack of comfort are paired with Jesus’s sorrow to the point of death in Matthew 26:38 as a prediction of his anguish.",
+    "type": "later_christian_typology",
+    "scope_notes": "The seed quotes an older English form of Matthew’s words, not a quotation of Psalm 69:20. The inherited pairing shares the scene already assessed in claim 123. Assess the particular broken-heart correspondence without pretending the two entries supply independent confirmation or requiring all theological fulfilment to be a literal verbal prediction. Here advance forecast asks whether the earlier passage gives a prospective expectation specific enough to support this event, beyond the later application itself. Explicit names and verbatim repetition are not required; theological fulfilment is a separate question. This is not a claim to have independently verified or disproved the narrated history."
+  },
+  "context": {
+    "summary": "The psalm attributes a broken heart to insults and the absence of comforters. In Matthew, Jesus tells three disciples of sorrow to the point of death and asks them to keep watch; the following verses show their sleep and his repeated prayer.",
+    "shared_context_id": "psalm-69"
+  },
+  "strongest_case": {
+    "summary": "Gill directly reads the speaker as Christ and cites Matthew 26:38 for the broken heart, linking heaviness with the garden. The surrounding sleep can be compared with missing human support, but Matthew’s request to watch is not explicitly a request for comforters.",
+    "reasoning": [
+      "The mapping is documented in a named Christian exposition rather than inferred only from two English phrases.",
+      "John’s direct use of Psalm 69 elsewhere supports a wider Christian practice of reading its suffering voice through Jesus.",
+      "The comparison concerns the depth of sorrow and failed support, not a claim that Matthew reproduces the psalm word for word."
+    ],
+    "source_ids": [
+      "src-gill",
+      "src-bsb-v59"
+    ]
+  },
+  "critical_case": {
+    "summary": "The UBS handbook reads the broken heart as hurt from insults. Matthew 26:38 expresses sorrow in different words; its NABRE note highlights Psalm 42’s Greek wording. The immediate causes and language are not identical, and neither quoted verse independently identifies the later event.",
+    "reasoning": [
+      "The psalm is a lament about experienced mistreatment, not an explicitly introduced prediction of Jesus’s garden sorrow.",
+      "Psalm 42 is a possible textual echo, not evidence that Matthew cannot also evoke Psalm 69.",
+      "The absence of comfort becomes clearer in Matthew’s surrounding scene, so the Christian case should not be restricted artificially to the single seed verse.",
+      "Difference in wording rules out a verbatim quotation in the displayed texts, not an intended allusion. A broader Psalm 69 echo remains possible alongside the Psalm 42 comparison."
+    ],
+    "source_ids": [
+      "src-ubs-6919-6921",
+      "src-nabre-matthew-26",
+      "src-bsb-v59"
+    ]
+  },
+  "textual_issues": [
+    {
+      "issue": "The seed’s My soul is exceeding sorrowful is an older English rendering of Matthew 26:38. It is not the wording of Psalm 69:20. NABRE identifies a Greek sorrow parallel with Psalm 42; no exclusive source identification is asserted.",
+      "significance": "minor",
+      "source_ids": [
+        "src-nabre-matthew-26",
+        "src-bsb-v59",
+        "src-kjv-matthew-2638"
+      ]
+    }
+  ],
+  "verdict": {
+    "category": "plausible_typology_not_prediction",
+    "summary": "Gill expressly connects Psalm 69’s broken-hearted speaker with Christ’s garden sorrow. The disciples’ sleep adds a suggestive comparison with missing support, rather than an explicit statement about comforters. This supports a Christian correspondence without establishing this scene as a specific advance forecast.",
+    "confidence": "medium"
+  },
+  "sources": [
+    {
+      "id": "src-gill",
+      "tier": 3,
+      "stance": "christian_case",
+      "type": "commentary",
+      "title": "Exposition of the Old Testament (1746–1763)",
+      "author": "John Gill",
+      "publisher": "Bible Hub",
+      "url": "https://biblehub.com/commentaries/gill/psalms/69.htm",
+      "locator": "Psalm 69:20 and its Matthew 26:38 / Mark 14:33 references",
+      "accessed": "2026-12-22",
+      "checked": true,
+      "notes": "Gill directly reads the speaker as Christ. His polemics about Jewish people and unverified historical or medical assertions are not adopted."
+    },
+    {
+      "id": "src-ubs-6919-6921",
+      "tier": 2,
+      "stance": "critical_case",
+      "type": "commentary",
+      "title": "A Handbook on the Book of Psalms (1991)",
+      "author": "Robert G. Bratcher and William D. Reyburn",
+      "publisher": "United Bible Societies; excerpt hosted by TIPs",
+      "url": "https://tips.translation.bible/tip_verse/ps-6920/",
+      "locator": "Translation commentary on Psalm 69:19–21",
+      "accessed": "2026-12-22",
+      "checked": true,
+      "notes": ""
+    },
+    {
+      "id": "src-nabre-matthew-26",
+      "tier": 2,
+      "stance": "background",
+      "type": "commentary",
+      "title": "New American Bible, Revised Edition: Matthew notes",
+      "author": "NABRE editors",
+      "publisher": "Confraternity of Christian Doctrine; United States Conference of Catholic Bishops",
+      "url": "https://bible.usccb.org/bible/matthew/26",
+      "locator": "Note at Matthew 26:38 and its Psalm 42 / Septuagint comparison",
+      "accessed": "2026-12-22",
+      "checked": true,
+      "notes": "Used for scholarly commentary and an academically oriented alternative translation, not for displayed Scripture. Psalm numbering includes the superscription."
+    },
+    {
+      "id": "src-bsb-v59",
+      "tier": 1,
+      "stance": "primary_text",
+      "type": "biblical_text",
+      "title": "Berean Standard Bible v5.9",
+      "author": "BSB Publishing",
+      "publisher": "BSB Publishing",
+      "url": "https://github.com/BSB-publishing/bsb2usfm/releases/tag/v5.9",
+      "locator": "Psalm 69:19–21 and wider vv. 1–9; Matthew 26:36–45; Psalm 42:5, 11; John 2:17",
+      "accessed": "2026-12-22",
+      "checked": true,
+      "notes": "Read in the pinned local corpus with its notes. All displayed Scripture is BSB."
+    },
+    {
+      "id": "src-kjv-matthew-2638",
+      "tier": 1,
+      "stance": "primary_text",
+      "type": "biblical_text",
+      "title": "King James Bible: Matthew 26:38",
+      "author": "King James Bible translators",
+      "publisher": "Bible Hub",
+      "url": "https://biblehub.com/matthew/26-38.htm",
+      "locator": "King James Bible row at Matthew 26:38",
+      "accessed": "2026-12-22",
+      "checked": true,
+      "notes": "Verified the seed’s older English sorrow wording. Public display remains BSB; this source establishes the seed wording only."
+    }
+  ],
+  "reviews": [
+    {
+      "reviewer": "adversarial_llm",
+      "model": "gpt-6.1-terra (selected and reported by Codex runner)",
+      "date": "2026-12-22",
+      "prompt_version": "2",
+      "prompt_path": "editorial/review-prompts/prophecy-124-adversarial-2026-12-22.md",
+      "raw_output_path": "editorial/reviews/prophecy-124-adversarial-2026-12-22-raw.md",
+      "objections": [
+        {
+          "objection": "Testing specific forecast must be distinguished from assessing theological fulfilment.",
+          "disposition": "accepted",
+          "reason": "The shared scope defines the prediction test, and the final verdict affirmatively preserves Gill’s Christian correspondence. It does not use lack of exact wording as a disproof of fulfilment."
+        },
+        {
+          "objection": "Sleep is not explicitly described as failure to comfort.",
+          "disposition": "accepted",
+          "reason": "Revised the strongest case, website, verdict and Christian slide to call it a suggestive comparison with missing support. The final slide identifies the actual request as watchfulness."
+        },
+        {
+          "objection": "Different wording does not exclude an intended echo.",
+          "disposition": "accepted",
+          "reason": "Added an explicit reasoning limit and carried it into the website. Wording differences distinguish quotation from comparison rather than deciding whether allusion is possible."
+        },
+        {
+          "objection": "The Psalm 42 echo is not an exclusive source and requires direct checking.",
+          "disposition": "accepted",
+          "reason": "Verified the NABRE note at Matthew 26:38 and its Greek sorrow-language comparison. Kept it as a possible additional echo, without claiming manuscript collation or exclusion of Psalm 69."
+        },
+        {
+          "objection": "Other uses of Psalm 69 establish reception rather than this particular Matthean allusion.",
+          "disposition": "accepted",
+          "reason": "John 2:17 is in the packet and was reread; Romans 15:3 was also checked directly in the pinned corpus. These support a broader interpretive method only. The record makes no inference of a proved Psalm 69:20 citation in Matthew."
+        },
+        {
+          "objection": "Original lament, Gill’s direct reading and theological significance require distinct footing.",
+          "disposition": "accepted",
+          "reason": "The record identifies the first-person lament’s context and now explicitly states Gill’s direct Christ reading. Neither is treated as sufficient by itself to prove or disprove divine intention."
+        },
+        {
+          "objection": "The older English seed, source wording and verse numbering should be checked directly.",
+          "disposition": "accepted",
+          "reason": "Opened the King James Matthew 26:38 row and added its primary source entry. Rechecked Gill v. 20, UBS vv. 19–21 and NABRE’s note. BSB numbering remains the display standard and the canonical seed is preserved."
+        }
+      ]
+    }
+  ],
+  "human_review": {
+    "required": false,
+    "questions": []
+  },
+  "publication_copy": {
+    "title": "A broken heart and overwhelming sorrow",
+    "scripture_excerpt": "Insults have broken my heart, and I am in despair. I looked for sympathy, but there was none, for comforters, but I found no one.",
+    "website": {
+      "description": "Did Psalm 69 predict Jesus’s overwhelming sorrow?",
+      "summary": "Gill connects the psalm’s broken heart with Jesus’s sorrow, though Matthew does not quote the same words.",
+      "christian_case": "Gill reads the speaker as Christ and directly links the broken heart with Jesus’s garden sorrow. The disciples’ sleep can also be compared with missing human support, though Matthew does not expressly describe them as comforters.",
+      "critical_case": "Psalm 69 describes hurt from insults; Matthew reports sorrow to the point of death. The words differ, but that does not exclude an allusion. Psalm 42 offers another possible echo. Gill’s documented reading supports a Christian correspondence without showing that the earlier lament specifically forecast this scene.",
+      "verdict_label": "A Christian correspondence in sorrow",
+      "verdict": "Gill expressly connects Psalm 69’s broken-hearted speaker with Christ’s garden sorrow. The disciples’ sleep adds a suggestive comparison with missing support, rather than an explicit statement about comforters. This supports a Christian correspondence without establishing this scene as a specific advance forecast."
+    },
+    "carousel": [
+      {
+        "heading": "Did Psalm 69 predict Jesus’s sorrow?",
+        "body": "The psalm’s sufferer has a broken heart and finds no comfort. Jesus tells his disciples that his sorrow is close to death.",
+        "alt_text": "Did Psalm 69 predict Jesus’s sorrow? The psalm’s sufferer has a broken heart and finds no comfort. Jesus tells his disciples that his sorrow is close to death."
+      },
+      {
+        "heading": "Gill directly connects the two scenes",
+        "body": "Gill reads the speaker as Christ and links the broken heart with Jesus in the garden. The disciples’ sleep can also be compared with missing human support.",
+        "alt_text": "Gill directly connects the two scenes Gill reads the speaker as Christ and links the broken heart with Jesus in the garden. The disciples’ sleep can also be compared with missing human support."
+      },
+      {
+        "heading": "A Christian pattern in sorrow",
+        "body": "Matthew uses different words and asks for watchfulness. Psalm 42 offers another possible echo without excluding Psalm 69. The Christian comparison is coherent, but these passages do not show this scene was predicted in advance.",
+        "alt_text": "A Christian pattern in sorrow Matthew uses different words and asks for watchfulness. Psalm 42 offers another possible echo without excluding Psalm 69. The Christian comparison is coherent, but these passages do not show this scene was predicted in advance."
+      }
+    ]
+  }
+}

@@ -115,6 +115,216 @@
     {"claim_id":"prophecy-112","explanation":"Hebrews explicitly introduces Psalm 45:6 as speech about the Son. The direct address O God is well supported in its Greek context, although both the Hebrew phrase and an alternative Greek construal have been debated.","passages":[{"reference":"Hebrews 1:8","verses":["Heb.1.8"],"social":true}]},
     {"claim_id":"prophecy-113","explanation":"Hebrews directly quotes Psalm 45:7 about the Son. Matthew supplies the baptismal descent of the Spirit, while Acts 10:38 explicitly calls Jesus anointed with the Holy Spirit. Hebrews does not date its anointing to the baptism.","passages":[{"reference":"Hebrews 1:9","verses":["Heb.1.9"],"social":true},{"reference":"Matthew 3:16","verses":["Matt.3.16"],"social":false},{"reference":"Acts 10:38","verses":["Acts.10.38"],"social":false}]},
     {"claim_id":"prophecy-114","explanation":"Luke calls the newborn Jesus Christ the Lord in David’s city. Christ means Anointed One, connecting the title with royal anointing language. Luke does not explicitly quote Psalm 45; Hebrews supplies a separate direct application of its anointing verse.","passages":[{"reference":"Luke 2:11","verses":["Luke.2.11"],"social":true}]},
-    {"claim_id":"prophecy-115","explanation":"Ephesians describes Christ exalted above every power and name in both ages. Hebrews directly applies Psalm 45:6, not v. 17, to the Son. These provide the wider royal framework rather than an explicit quotation of the enduring-remembrance promise.","passages":[{"reference":"Ephesians 1:20–21","verses":["Eph.1.20","Eph.1.21"],"social":true,"social_text":"far above all rule and authority, power and dominion, and every name that is named, not only in the present age but also in the one to come."},{"reference":"Hebrews 1:8","verses":["Heb.1.8"],"social":false}]}
+    {"claim_id":"prophecy-115","explanation":"Ephesians describes Christ exalted above every power and name in both ages. Hebrews directly applies Psalm 45:6, not v. 17, to the Son. These provide the wider royal framework rather than an explicit quotation of the enduring-remembrance promise.","passages":[{"reference":"Ephesians 1:20–21","verses":["Eph.1.20","Eph.1.21"],"social":true,"social_text":"far above all rule and authority, power and dominion, and every name that is named, not only in the present age but also in the one to come."},{"reference":"Hebrews 1:8","verses":["Heb.1.8"],"social":false}]},
+{
+  "claim_id": "prophecy-116",
+  "explanation": "John’s supper scene describes betrayal by a companion but quotes Psalm 41:9. Psalm 55 supplies a related betrayal pattern rather than the words quoted here.",
+  "passages": [
+    {
+      "reference": "John 13:18",
+      "verses": [
+        "John.13.18"
+      ],
+      "social": true
+    }
   ]
+},
+{
+  "claim_id": "prophecy-117",
+  "explanation": "Matthew records remorse, confession, returned money and Judas’s death. Acts describes his end and scriptural replacement; v. 20 identifies quotations from Psalms 69 and 109, rather than Psalm 55.",
+  "passages": [
+    {
+      "reference": "Matthew 27:3–5",
+      "verses": [
+        "Matt.27.3",
+        "Matt.27.4",
+        "Matt.27.5"
+      ],
+      "social": true,
+      "social_text": "When Judas, who had betrayed Him, saw that Jesus was condemned, he was filled with remorse and returned the thirty pieces of silver to the chief priests and elders."
+    },
+    {
+      "reference": "Acts 1:16–20",
+      "verses": [
+        "Acts.1.16",
+        "Acts.1.17",
+        "Acts.1.18",
+        "Acts.1.19",
+        "Acts.1.20"
+      ],
+      "social": false
+    }
+  ]
+},
+{
+  "claim_id": "prophecy-118",
+  "explanation": "Ephesians explicitly quotes Psalm 68’s ascent and captives but changes received gifts to gave gifts. The following verses describe Christ’s gifts for equipping and building his people.",
+  "passages": [
+    {
+      "reference": "Ephesians 4:7–16",
+      "verses": [
+        "Eph.4.7",
+        "Eph.4.8",
+        "Eph.4.9",
+        "Eph.4.10",
+        "Eph.4.11",
+        "Eph.4.12",
+        "Eph.4.13",
+        "Eph.4.14",
+        "Eph.4.15",
+        "Eph.4.16"
+      ],
+      "social": true,
+      "social_text": "This is why it says: “When He ascended on high, He led captives away, and gave gifts to men.”"
+    }
+  ]
+},
+{
+  "claim_id": "prophecy-119",
+  "explanation": "Luke narrates Jesus’s ascent without quoting Psalm 68. Ephesians 4:8–10 explicitly applies that psalm’s ascent to Christ and supplies the wider Christian interpretive bridge.",
+  "passages": [
+    {
+      "reference": "Luke 24:51",
+      "verses": [
+        "Luke.24.51"
+      ],
+      "social": true
+    },
+    {
+      "reference": "Ephesians 4:8–10",
+      "verses": [
+        "Eph.4.8",
+        "Eph.4.9",
+        "Eph.4.10"
+      ],
+      "social": false
+    }
+  ]
+},
+{
+  "claim_id": "prophecy-120",
+  "explanation": "John explicitly applies hatred without reason to opposition to Jesus. The short quotation fits Psalms 35:19 and 69:4; the BSB note also refers to Psalm 38:19. Psalm 69 is not securely the exclusive source.",
+  "passages": [
+    {
+      "reference": "John 15:25",
+      "verses": [
+        "John.15.25"
+      ],
+      "social": true
+    }
+  ]
+},
+{
+  "claim_id": "prophecy-121",
+  "explanation": "John 1 describes non-reception among Jesus’s own; John 7 specifically describes his brothers’ unbelief at that stage. Neither explicitly quotes Psalm 69:8. Acts later places his brothers among those praying with the disciples.",
+  "passages": [
+    {
+      "reference": "John 1:11",
+      "verses": [
+        "John.1.11"
+      ],
+      "social": false
+    },
+    {
+      "reference": "John 7:5",
+      "verses": [
+        "John.7.5"
+      ],
+      "social": true
+    },
+    {
+      "reference": "Acts 1:14",
+      "verses": [
+        "Acts.1.14"
+      ],
+      "social": false
+    }
+  ]
+},
+{
+  "claim_id": "prophecy-122",
+  "explanation": "John explicitly quotes Psalm 69:9 in the temple scene, with future will consume wording. The surrounding body-temple saying points toward death and resurrection. Romans also applies the verse’s second half to Christ.",
+  "passages": [
+    {
+      "reference": "John 2:17",
+      "verses": [
+        "John.2.17"
+      ],
+      "social": true
+    },
+    {
+      "reference": "Romans 15:3",
+      "verses": [
+        "Rom.15.3"
+      ],
+      "social": false
+    }
+  ]
+},
+{
+  "claim_id": "prophecy-123",
+  "explanation": "Matthew depicts Jesus praying in sorrow and finding his companions asleep. This supports the later Christian comparison with distress and missing comfort, without an explicit citation of Psalm 69:14–20 in the scene.",
+  "passages": [
+    {
+      "reference": "Matthew 26:36–45",
+      "verses": [
+        "Matt.26.36",
+        "Matt.26.37",
+        "Matt.26.38",
+        "Matt.26.39",
+        "Matt.26.40",
+        "Matt.26.41",
+        "Matt.26.42",
+        "Matt.26.43",
+        "Matt.26.44",
+        "Matt.26.45"
+      ],
+      "social": true,
+      "social_text": "Then He said to them, “My soul is consumed with sorrow to the point of death. Stay here and keep watch with Me.”"
+    }
+  ]
+},
+{
+  "claim_id": "prophecy-124",
+  "explanation": "Jesus expresses sorrow to the point of death and asks his companions to watch. The surrounding scene adds their failure to stay awake. Gill explicitly connects this with Psalm 69:20; Matthew does not quote that verse here.",
+  "passages": [
+    {
+      "reference": "Matthew 26:38",
+      "verses": [
+        "Matt.26.38"
+      ],
+      "social": true
+    }
+  ]
+},
+{
+  "claim_id": "prophecy-125",
+  "explanation": "The inherited Matthew 27:34 reference is retained: BSB says wine mixed with gall, while some Greek traditions read vinegar. Matthew 27:48 supplies the later sour-wine episode; John 19:28–30 explicitly frames thirst and sour wine as scriptural completion.",
+  "passages": [
+    {
+      "reference": "Matthew 27:34",
+      "verses": [
+        "Matt.27.34"
+      ],
+      "social": true
+    },
+    {
+      "reference": "Matthew 27:48",
+      "verses": [
+        "Matt.27.48"
+      ],
+      "social": false
+    },
+    {
+      "reference": "John 19:28–30",
+      "verses": [
+        "John.19.28",
+        "John.19.29",
+        "John.19.30"
+      ],
+      "social": false
+    }
+  ]
+}
+   ]
 }

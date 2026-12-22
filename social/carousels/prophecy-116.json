@@ -1,0 +1,48 @@
+{
+   "caption" : "Psalm 55 describes betrayal by a close companion. Christians connect it with Judas, but John’s quoted fulfilment text is Psalm 41. The betrayal pattern is meaningful; this specific forecast is not established.",
+   "claim_id" : "prophecy-116",
+   "editorial_status" : "ready_to_publish",
+   "hashtags" : [
+      "#Bible",
+      "#Jesus",
+      "#Prophecy",
+      "#Christianity",
+      "#NonProphet"
+   ],
+   "schema_version" : 1,
+   "slides" : [
+      {
+         "alt_text" : "Editorial slide: Did Psalm 55 predict Judas’s betrayal? A sufferer says the betrayal hurts because it comes from a close companion. Christians connect that friendship with Jesus and Judas.",
+         "body" : "A sufferer says the betrayal hurts because it comes from a close companion. Christians connect that friendship with Jesus and Judas.",
+         "heading" : "Did Psalm 55 predict Judas’s betrayal?",
+         "type" : "editorial"
+      },
+      {
+         "alt_text" : "The BSB text of Ps 55:12-14: But it is you, a man like myself, my companion and close friend.",
+         "body" : "But it is you, a man like myself, my companion and close friend.",
+         "heading" : "Ps 55:12-14",
+         "type" : "scripture"
+      },
+      {
+         "alt_text" : "The claimed New Testament fulfilment in Jn 13:18, BSB: I am not speaking about all of you; I know whom I have chosen. But this is to fulfill the Scripture: ‘The one who shares My bread has lifted up his heel against Me.’",
+         "body" : "I am not speaking about all of you; I know whom I have chosen. But this is to fulfill the Scripture: ‘The one who shares My bread has lifted up his heel against Me.’",
+         "heading" : "Claimed fulfilment · Jn 13:18",
+         "type" : "scripture"
+      },
+      {
+         "alt_text" : "Editorial slide: Christians connect the trusted companion Gill reads the friend as a pattern of Judas. John places Judas at the meal with Jesus before the betrayal.",
+         "body" : "Gill reads the friend as a pattern of Judas. John places Judas at the meal with Jesus before the betrayal.",
+         "heading" : "Christians connect the trusted companion",
+         "type" : "editorial"
+      },
+      {
+         "alt_text" : "Editorial slide: John quotes a different psalm John’s bread-and-heel quotation comes from Psalm 41. Psalm 55 offers a related betrayal pattern, but John does not establish it as a specific prediction of Judas.",
+         "body" : "John’s bread-and-heel quotation comes from Psalm 41. Psalm 55 offers a related betrayal pattern, but John does not establish it as a specific prediction of Judas.",
+         "heading" : "John quotes a different psalm",
+         "type" : "editorial"
+      }
+   ],
+   "source_url" : "https://nonprophet.app/claims/prophecy-116/",
+   "title" : "Betrayed by a close companion",
+   "verdict_category" : "plausible_typology_not_prediction"
+}

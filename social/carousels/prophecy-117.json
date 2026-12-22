@@ -1,0 +1,48 @@
+{
+   "caption" : "Psalm 55 curses treacherous enemies. Christians connect their judgment with Judas, but Matthew records remorse and Acts quotes other psalms. The added claim about unrepentance goes beyond these texts.",
+   "claim_id" : "prophecy-117",
+   "editorial_status" : "ready_to_publish",
+   "hashtags" : [
+      "#Bible",
+      "#Jesus",
+      "#Prophecy",
+      "#Christianity",
+      "#NonProphet"
+   ],
+   "schema_version" : 1,
+   "slides" : [
+      {
+         "alt_text" : "Editorial slide: Did Psalm 55 predict Judas’s end? The psalm asks for sudden death upon treacherous enemies. The claim links that curse with Judas and calls his death unrepentant.",
+         "body" : "The psalm asks for sudden death upon treacherous enemies. The claim links that curse with Judas and calls his death unrepentant.",
+         "heading" : "Did Psalm 55 predict Judas’s end?",
+         "type" : "editorial"
+      },
+      {
+         "alt_text" : "The BSB text of Ps 55:15: Let death seize them by surprise; let them go down to Sheol alive, for evil is with them in their homes.",
+         "body" : "Let death seize them by surprise; let them go down to Sheol alive, for evil is with them in their homes.",
+         "heading" : "Ps 55:15",
+         "type" : "scripture"
+      },
+      {
+         "alt_text" : "The claimed New Testament fulfilment in Matt 27:3–5, BSB: When Judas, who had betrayed Him, saw that Jesus was condemned, he was filled with remorse and returned the thirty pieces of silver to the chief priests and elders.",
+         "body" : "When Judas, who had betrayed Him, saw that Jesus was condemned, he was filled with remorse and returned the thirty pieces of silver to the chief priests and elders.",
+         "heading" : "Claimed fulfilment · Matt 27:3–5",
+         "type" : "scripture"
+      },
+      {
+         "alt_text" : "Editorial slide: Christians connect betrayal and judgment Gill treats the curse as prophetic judgment on Judas and his associates. The psalm’s unchanged enemies also suggest persistent wrongdoing.",
+         "body" : "Gill treats the curse as prophetic judgment on Judas and his associates. The psalm’s unchanged enemies also suggest persistent wrongdoing.",
+         "heading" : "Christians connect betrayal and judgment",
+         "type" : "editorial"
+      },
+      {
+         "alt_text" : "Editorial slide: The comparison leaves repentance unresolved Matthew records Judas’s remorse and confession. Psalm 55 does not independently identify his final state, and Acts quotes other psalms. A judgment comparison is possible; the cited texts leave the repentance claim unsettled.",
+         "body" : "Matthew records Judas’s remorse and confession. Psalm 55 does not independently identify his final state, and Acts quotes other psalms. A judgment comparison is possible; the cited texts leave the repentance claim unsettled.",
+         "heading" : "The comparison leaves repentance unresolved",
+         "type" : "editorial"
+      }
+   ],
+   "source_url" : "https://nonprophet.app/claims/prophecy-117/",
+   "title" : "Did Psalm 55 predict Judas’s end?",
+   "verdict_category" : "mixed_or_indeterminate"
+}

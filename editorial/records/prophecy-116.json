@@ -1,0 +1,171 @@
+{
+  "schema_version": 1,
+  "claim_id": "prophecy-116",
+  "status": "ready_to_publish",
+  "claim": {
+    "precise": "Psalm 55:12–14’s betrayal by an intimate companion is presented as anticipating Judas’s betrayal of Jesus, with John 13:18 offered as fulfilment.",
+    "type": "later_christian_typology",
+    "scope_notes": "The inherited claim concerns friend-betrayal, not an assertion that Jesus had no enemies. Separate that recognizable pattern from the identity of John’s quotation. Ahithophel is Gill’s proposed setting, not a name supplied by the psalm. Claim 110 treats the directly quoted Psalm 41:9. Confidence concerns the textual pairing, not the possibility of divine intention. The assessment asks whether this pairing establishes an advance forecast; it does not require all legitimate fulfilment to take that form."
+  },
+  "context": {
+    "summary": "Psalm 55 is a prayer amid threats and city violence. The sufferer addresses a former companion with whom he shared worship; vv. 20–21 describe broken friendship and deceit. John 13 presents Jesus at supper identifying betrayal by one of those sharing his bread.",
+    "shared_context_id": "psalm-55"
+  },
+  "strongest_case": {
+    "summary": "Gill identifies Ahithophel as the psalm’s companion and reads him as a pattern of Judas. He explicitly links privileged access, friendship and shared worship with Judas’s place among Jesus’s disciples. John’s meal scene supports the broader betrayal pattern, though its quotation is from Psalm 41.",
+    "reasoning": [
+      "Gill explicitly applies vv. 12–14 to Jesus and Judas rather than leaving the connection to an anonymous list.",
+      "John portrays betrayal by a chosen companion and uses scriptural fulfilment language; this supports a broader Davidic betrayal pattern.",
+      "A Christian reading can recognize a pattern without requiring this psalm to name Judas or John to quote every relevant text."
+    ],
+    "source_ids": [
+      "src-gill",
+      "src-bsb-v59"
+    ]
+  },
+  "critical_case": {
+    "summary": "The UBS handbook reads these verses as the speaker’s distress at a former friend’s hostility. John 13:18 quotes Psalm 41:9, as the BSB note identifies, rather than Psalm 55. The companion pattern is real, but the cited quotation does not establish Psalm 55 as a specific advance forecast.",
+    "reasoning": [
+      "The poem describes a shared past and present betrayal without introducing a future messianic event.",
+      "Changing the quotation’s source would erase a real distinction between two related psalms.",
+      "The lack of a direct citation limits the claim of this particular fulfilment; it does not disprove broader Christian typology."
+    ],
+    "source_ids": [
+      "src-ubs-5512-5513",
+      "src-bsb-v59"
+    ]
+  },
+  "textual_issues": [
+    {
+      "issue": "John 13:18’s bread-and-heel quotation comes from Psalm 41:9; Psalm 55 supplies a related companion-betrayal theme.",
+      "significance": "material",
+      "source_ids": [
+        "src-bsb-v59"
+      ]
+    }
+  ],
+  "verdict": {
+    "category": "plausible_typology_not_prediction",
+    "summary": "Gill documents a coherent Christian pattern of betrayal by a close companion. John explicitly quotes Psalm 41:9. In this pairing, Psalm 55 supplies a related pattern without establishing a specific advance prediction of Judas; a wider intended allusion remains possible.",
+    "confidence": "medium"
+  },
+  "sources": [
+    {
+      "id": "src-gill",
+      "tier": 3,
+      "stance": "christian_case",
+      "type": "commentary",
+      "title": "Exposition of the Old Testament (1746–1763)",
+      "author": "John Gill",
+      "publisher": "Bible Hub",
+      "url": "https://biblehub.com/commentaries/gill/psalms/55.htm",
+      "locator": "Introduction and Psalm 55:12–14",
+      "accessed": "2026-12-22",
+      "checked": true,
+      "notes": "The recorded argument is Gill’s own Christian reading. His proposed historical setting and reports of earlier interpreters are not independently established here; his polemics about Jews are not adopted."
+    },
+    {
+      "id": "src-ubs-5512-5513",
+      "tier": 2,
+      "stance": "critical_case",
+      "type": "commentary",
+      "title": "A Handbook on the Book of Psalms (1991)",
+      "author": "Robert G. Bratcher and William D. Reyburn",
+      "publisher": "United Bible Societies; excerpt hosted by TIPs",
+      "url": "https://tips.translation.bible/tip_verse/ps-5512/",
+      "locator": "Translation commentary on Psalm 55:12–13",
+      "accessed": "2026-12-22",
+      "checked": true,
+      "notes": ""
+    },
+    {
+      "id": "src-bsb-v59",
+      "tier": 1,
+      "stance": "primary_text",
+      "type": "biblical_text",
+      "title": "Berean Standard Bible v5.9",
+      "author": "BSB Publishing",
+      "publisher": "BSB Publishing",
+      "url": "https://github.com/BSB-publishing/bsb2usfm/releases/tag/v5.9",
+      "locator": "Psalm 55; Psalm 41:9; John 13:18–30",
+      "accessed": "2026-12-22",
+      "checked": true,
+      "notes": "Read directly in the pinned local corpus, including notes. All displayed Scripture is BSB."
+    }
+  ],
+  "reviews": [
+    {
+      "reviewer": "adversarial_llm",
+      "model": "gpt-6.1-terra (selected and reported by Codex runner)",
+      "date": "2026-12-22",
+      "prompt_version": "2",
+      "prompt_path": "editorial/review-prompts/prophecy-116-adversarial-2026-12-22.md",
+      "raw_output_path": "editorial/reviews/prophecy-116-adversarial-2026-12-22-raw.md",
+      "objections": [
+        {
+          "objection": "A different quotation source must not become a refutation of every possible prediction argument.",
+          "disposition": "accepted",
+          "reason": "The scope now defines the narrower assessment of the inherited pairing. The verdict separates quotation identification from predictive sufficiency and allows a wider intended allusion."
+        },
+        {
+          "objection": "The causal so and fits Judas wording can overstate the comparison.",
+          "disposition": "accepted",
+          "reason": "Removed the causal inference from the verdict and changed the social heading to an attributed Christian connection; no claim of an exact match remains."
+        },
+        {
+          "objection": "Gill’s argument and evidence for an intended allusion are not reproduced in the bounded packet.",
+          "disposition": "accepted",
+          "reason": "Rechecked the opened introduction and vv. 12–14 exposition. Gill explicitly argues from Ahithophel, companionship, access and shared religious life. The stronger formulation is recorded, while no unverified Johannine allusion is asserted."
+        },
+        {
+          "objection": "The speaker’s own experience and John’s fulfilment language belong to distinguishable interpretive levels.",
+          "disposition": "accepted",
+          "reason": "The record treats the first-person lament as context, not a disproof of divine intention, and does not transfer John’s Psalm 41 fulfilment formula to Psalm 55."
+        },
+        {
+          "objection": "The supplied John passage does not by itself establish shared teaching with Judas; the Ahithophel setting needs qualification.",
+          "disposition": "accepted",
+          "reason": "The slide now uses John’s directly supplied meal scene. The wider teaching comparison remains explicitly attributed to Gill, whose actual v. 14 argument was checked. Ahithophel remains a proposed setting."
+        },
+        {
+          "objection": "Fits Judas may imply more precise correspondence than the evidence demonstrates.",
+          "disposition": "accepted",
+          "reason": "The revised heading describes what Christians connect rather than asserting an exact independent identification."
+        }
+      ]
+    }
+  ],
+  "human_review": {
+    "required": false,
+    "questions": []
+  },
+  "publication_copy": {
+    "title": "Betrayed by a close companion",
+    "scripture_excerpt": "But it is you, a man like myself, my companion and close friend.",
+    "website": {
+      "description": "Did Psalm 55 predict Judas’s betrayal?",
+      "summary": "Psalm 55 describes betrayal by a worship companion. John’s fulfilment quotation comes from Psalm 41.",
+      "christian_case": "Gill reads the trusted companion as a pattern of Judas, who shared Jesus’s company, teaching and meals. John’s supper scene gives the broader betrayal theme an explicit scriptural setting.",
+      "critical_case": "The psalm describes the speaker’s own broken friendship. John 13:18 quotes Psalm 41:9, not Psalm 55. The resemblance supports a Christian pattern but does not by itself establish this psalm as a specific forecast.",
+      "verdict_label": "A betrayal pattern, with a different quotation",
+      "verdict": "Gill documents a coherent Christian pattern of betrayal by a close companion. John explicitly quotes Psalm 41:9. In this pairing, Psalm 55 supplies a related pattern without establishing a specific advance prediction of Judas; a wider intended allusion remains possible."
+    },
+    "carousel": [
+      {
+        "heading": "Did Psalm 55 predict Judas’s betrayal?",
+        "body": "A sufferer says the betrayal hurts because it comes from a close companion. Christians connect that friendship with Jesus and Judas.",
+        "alt_text": "Did Psalm 55 predict Judas’s betrayal? A sufferer says the betrayal hurts because it comes from a close companion. Christians connect that friendship with Jesus and Judas."
+      },
+      {
+        "heading": "Christians connect the trusted companion",
+        "body": "Gill reads the friend as a pattern of Judas. John places Judas at the meal with Jesus before the betrayal.",
+        "alt_text": "Christians connect the trusted companion Gill reads the friend as a pattern of Judas. John places Judas at the meal with Jesus before the betrayal."
+      },
+      {
+        "heading": "John quotes a different psalm",
+        "body": "John’s bread-and-heel quotation comes from Psalm 41. Psalm 55 offers a related betrayal pattern, but John does not establish it as a specific prediction of Judas.",
+        "alt_text": "John quotes a different psalm John’s bread-and-heel quotation comes from Psalm 41. Psalm 55 offers a related betrayal pattern, but John does not establish it as a specific prediction of Judas."
+      }
+    ]
+  }
+}
