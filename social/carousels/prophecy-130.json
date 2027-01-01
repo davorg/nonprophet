@@ -1,0 +1,48 @@
+{
+   "caption" : "Psalm 72 echoes ancestral blessing, and Galatians connects that promise with Christ. Galatians quotes Genesis rather than this psalm. The Christian bridge is substantial without proving a specific forecast.",
+   "claim_id" : "prophecy-130",
+   "editorial_status" : "ready_to_publish",
+   "hashtags" : [
+      "#Bible",
+      "#Jesus",
+      "#Prophecy",
+      "#Christianity",
+      "#NonProphet"
+   ],
+   "schema_version" : 1,
+   "slides" : [
+      {
+         "alt_text" : "Editorial slide: Did Psalm 72 predict worldwide blessing? The psalm prays for all nations to be blessed in the king. Galatians links blessing for the nations with God’s promise to Abraham.",
+         "body" : "The psalm prays for all nations to be blessed in the king. Galatians links blessing for the nations with God’s promise to Abraham.",
+         "heading" : "Did Psalm 72 predict worldwide blessing?",
+         "type" : "editorial"
+      },
+      {
+         "alt_text" : "The BSB text of Ps 72:17: In him may all nations be blessed; may they call him blessed.",
+         "body" : "In him may all nations be blessed; may they call him blessed.",
+         "heading" : "Ps 72:17",
+         "type" : "scripture"
+      },
+      {
+         "alt_text" : "The claimed New Testament fulfilment in Gal 3:8, BSB: The Scripture foresaw that God would justify the Gentiles by faith, and foretold the gospel to Abraham: “All nations will be blessed through you.”",
+         "body" : "The Scripture foresaw that God would justify the Gentiles by faith, and foretold the gospel to Abraham: “All nations will be blessed through you.”",
+         "heading" : "Claimed fulfilment · Gal 3:8",
+         "type" : "scripture"
+      },
+      {
+         "alt_text" : "Editorial slide: Christians connect the promise through Christ Gill reads the king as Abraham’s promised seed. Galatians’ fuller argument identifies Christ with that seed and includes people of faith in the blessing.",
+         "body" : "Gill reads the king as Abraham’s promised seed. Galatians’ fuller argument identifies Christ with that seed and includes people of faith in the blessing.",
+         "heading" : "Christians connect the promise through Christ",
+         "type" : "editorial"
+      },
+      {
+         "alt_text" : "Editorial slide: The bridge runs through Abraham The psalm shares Abraham’s blessing hope. Galatians quotes Genesis and later links the promise to Christ. That supports a Christian royal reading without establishing this prayer as a specific forecast.",
+         "body" : "The psalm shares Abraham’s blessing hope. Galatians quotes Genesis and later links the promise to Christ. That supports a Christian royal reading without establishing this prayer as a specific forecast.",
+         "heading" : "The bridge runs through Abraham",
+         "type" : "editorial"
+      }
+   ],
+   "source_url" : "https://nonprophet.app/claims/prophecy-130/",
+   "title" : "Blessing for all nations",
+   "verdict_category" : "plausible_typology_not_prediction"
+}

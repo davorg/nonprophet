@@ -1,0 +1,48 @@
+{
+   "caption" : "The Magi’s gifts and homage fit Psalm 72’s royal vision. Matthew does not identify them as its named kings, and one visit does not establish all nations’ submission. A Christian pattern remains possible.",
+   "claim_id" : "prophecy-127",
+   "editorial_status" : "ready_to_publish",
+   "hashtags" : [
+      "#Bible",
+      "#Jesus",
+      "#Prophecy",
+      "#Christianity",
+      "#NonProphet"
+   ],
+   "schema_version" : 1,
+   "slides" : [
+      {
+         "alt_text" : "Editorial slide: Did Psalm 72 predict the Magi’s visit? The psalm hopes for foreign kings to bring gifts and bow. Matthew’s Magi travel from the east, honor Jesus and give him treasures.",
+         "body" : "The psalm hopes for foreign kings to bring gifts and bow. Matthew’s Magi travel from the east, honor Jesus and give him treasures.",
+         "heading" : "Did Psalm 72 predict the Magi’s visit?",
+         "type" : "editorial"
+      },
+      {
+         "alt_text" : "The BSB text of Ps 72:10-11: May all kings bow down to him and all nations serve him.",
+         "body" : "May all kings bow down to him and all nations serve him.",
+         "heading" : "Ps 72:10-11",
+         "type" : "scripture"
+      },
+      {
+         "alt_text" : "The claimed New Testament fulfilment in Matt 2:1–11, BSB: Then they opened their treasures and presented Him with gifts of gold and frankincense and myrrh.",
+         "body" : "Then they opened their treasures and presented Him with gifts of gold and frankincense and myrrh.",
+         "heading" : "Claimed fulfilment · Matt 2:1–11",
+         "type" : "scripture"
+      },
+      {
+         "alt_text" : "Editorial slide: Christians see the start of wider homage Gill connects the infant’s gifts with the psalm’s messianic reign. Christians can see the visit as an opening sign of wider homage to Jesus.",
+         "body" : "Gill connects the infant’s gifts with the psalm’s messianic reign. Christians can see the visit as an opening sign of wider homage to Jesus.",
+         "heading" : "Christians see the start of wider homage",
+         "type" : "editorial"
+      },
+      {
+         "alt_text" : "Editorial slide: An opening sign needs an interpretation Royal gifts also appear in Solomon’s story, and Isaiah supplies another possible echo. The Magi can fit an initial Christian fulfilment, but their visit alone does not establish a specific forecast of this event.",
+         "body" : "Royal gifts also appear in Solomon’s story, and Isaiah supplies another possible echo. The Magi can fit an initial Christian fulfilment, but their visit alone does not establish a specific forecast of this event.",
+         "heading" : "An opening sign needs an interpretation",
+         "type" : "editorial"
+      }
+   ],
+   "source_url" : "https://nonprophet.app/claims/prophecy-127/",
+   "title" : "Gifts and homage from distant lands",
+   "verdict_category" : "plausible_typology_not_prediction"
+}

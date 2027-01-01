@@ -1,0 +1,202 @@
+{
+  "schema_version": 1,
+  "claim_id": "prophecy-127",
+  "status": "ready_to_publish",
+  "claim": {
+    "precise": "Psalm 72:10–11’s foreign royal gifts and homage are paired with the Magi’s visit in Matthew 2:1–11 as a prediction that great persons would visit Jesus.",
+    "type": "later_christian_typology",
+    "scope_notes": "The seed says great persons, not necessarily kings: do not refute a stronger kings-only claim it does not state. Matthew calls the visitors Magi, gives neither a number nor their countries, and does not explicitly quote Psalm 72. The psalm’s all-kings and all-nations horizon exceeds one visit; an initial fulfilment reading remains possible. Advance forecast here means a prospective expectation in the earlier passage specific enough to support the proposed event beyond the later application itself. Explicit names and verbatim repetition are not required. The assessment does not disprove a divinely intended theological fulfilment or independently verify the narrated history. Gifts, bowing and foreign recognition supply a real cluster, but similar royal homage also appears in 1 Kings 10. The assessment asks whether this pairing establishes the particular visit as a forecast, rather than requiring a prophecy to name an infant or demanding complete fulfilment in a first instalment."
+  },
+  "context": {
+    "summary": "Psalm 72 prays for a just king whose rule benefits the poor and reaches distant nations, receiving tribute and homage. Matthew presents eastern Magi offering gifts and bowing before the child Jesus; Herod, himself a king, opposes the child rather than joining their homage.",
+    "shared_context_id": "psalm-72"
+  },
+  "strongest_case": {
+    "summary": "Gill treats the psalm as messianic, notes the infant’s gifts at v. 15, and reserves complete royal homage for a later fulfilment. The gifts and bowing in Matthew provide a substantial Christian comparison with the psalm’s international royal hope.",
+    "reasoning": [
+      "The correspondence includes foreign visitors, precious gifts and homage to a king, not merely the existence of visitors.",
+      "NABRE explicitly cross-references Psalm 72 and Isaiah 60 at Matthew 2:11, documenting the literary and reception connection.",
+      "The prayer’s universal and enduring scope gives Christians a reason to look beyond any one ordinary monarch; its future horizon is not dismissed simply because it is a prayer.",
+      "NET’s opening Psalm 72 note calls the royal ideal indirectly messianic, supporting a forward-looking Christian reading. This does not identify the Magi visit as the unique fulfilment of its foreign homage."
+    ],
+    "source_ids": [
+      "src-gill",
+      "src-nabre-matthew-2",
+      "src-bsb-v59",
+      "src-net-psalm-72"
+    ]
+  },
+  "critical_case": {
+    "summary": "The UBS handbook reads the royal gifts as foreign submission. Matthew’s visitors fit a broader homage pattern, but they are not identified as the named kings and countries of the psalm. The visit does not by itself establish that all kings and nations submit to Jesus.",
+    "reasoning": [
+      "NABRE distinguishes Matthew’s Magi from the later interpretation of them as kings, while also recording the Psalm 72 connection.",
+      "The lack of an explicit citation is not proof against an intended allusion; the combined details make that possibility substantial.",
+      "A first instalment of universal homage is a theological interpretation, rather than a demonstration that the complete royal vision occurred in this scene.",
+      "The queen of Sheba’s visit in 1 Kings 10:1–10 provides a biblical royal-gift parallel. The shared features therefore support an expansive royal ideal without alone distinguishing Matthew’s event as the prospectively specified one.",
+      "Isaiah 60:1–6 combines nations, kings, Sheba, gold and frankincense. Its relevance prevents treating the overlapping details as a securely exclusive Psalm 72 allusion; multiple scriptural echoes remain possible."
+    ],
+    "source_ids": [
+      "src-ubs-7210-7211",
+      "src-nabre-matthew-2",
+      "src-bsb-v59"
+    ]
+  },
+  "textual_issues": [],
+  "verdict": {
+    "category": "plausible_typology_not_prediction",
+    "summary": "Foreign gifts and homage fit a substantial Christian reading of the ideal king, with the Magi’s visit as a possible opening sign. The same cluster also belongs to wider royal imagery and other scriptural passages. The pairing does not establish this particular visit as a specific advance forecast; neither the visitors’ title nor the uncompleted universal horizon alone refutes an initial fulfilment reading.",
+    "confidence": "medium"
+  },
+  "sources": [
+    {
+      "id": "src-gill",
+      "tier": 3,
+      "stance": "christian_case",
+      "type": "commentary",
+      "title": "Exposition of the Old Testament (1746–1763)",
+      "author": "John Gill",
+      "publisher": "Bible Hub",
+      "url": "https://biblehub.com/commentaries/gill/psalms/72.htm",
+      "locator": "Introduction; Psalm 72:10–11 and 15",
+      "accessed": "2027-01-01",
+      "checked": true,
+      "notes": "Gill’s own Christian reading was checked directly. His claims about earlier Jewish reception and his polemics are not independently adopted."
+    },
+    {
+      "id": "src-ubs-7210-7211",
+      "tier": 2,
+      "stance": "critical_case",
+      "type": "commentary",
+      "title": "A Handbook on the Book of Psalms (1991)",
+      "author": "Robert G. Bratcher and William D. Reyburn",
+      "publisher": "United Bible Societies; excerpt hosted by TIPs",
+      "url": "https://tips.translation.bible/tip_verse/ps-7210/",
+      "locator": "Translation commentary on Psalm 72:10–11",
+      "accessed": "2027-01-01",
+      "checked": true,
+      "notes": ""
+    },
+    {
+      "id": "src-nabre-matthew-2",
+      "tier": 2,
+      "stance": "background",
+      "type": "commentary",
+      "title": "New American Bible, Revised Edition: text and notes",
+      "author": "NABRE editors",
+      "publisher": "Confraternity of Christian Doctrine; United States Conference of Catholic Bishops",
+      "url": "https://bible.usccb.org/bible/matthew/2",
+      "locator": "Notes on 2:1 and 2:11, especially Psalm 72 and Isaiah 60 parallels and the Magi-as-kings interpretation",
+      "accessed": "2027-01-01",
+      "checked": true,
+      "notes": "Commentary and alternative translation only. The Psalms numbering includes the superscription where relevant; displayed Scripture remains BSB."
+    },
+    {
+      "id": "src-net-psalm-72",
+      "tier": 2,
+      "stance": "background",
+      "type": "commentary",
+      "title": "NET Bible: Psalms, translation and study notes",
+      "author": "NET Bible translation team",
+      "publisher": "Biblical Studies Press, LLC; hosted by YouVersion",
+      "url": "https://www.bible.com/bible/107/PSA.72.NET",
+      "locator": "Psalm 72 opening study note; translation notes at 72:16–17 on grain, the rare continuation verb and blessing language",
+      "accessed": "2027-01-01",
+      "checked": true,
+      "notes": "Opened the chapter with its embedded Hebrew translation and study notes; hosted edition credits 1996–2007. Used as an academically oriented alternative and specialist synthesis, not as displayed Scripture."
+    },
+    {
+      "id": "src-bsb-v59",
+      "tier": 1,
+      "stance": "primary_text",
+      "type": "biblical_text",
+      "title": "Berean Standard Bible v5.9",
+      "author": "BSB Publishing",
+      "publisher": "BSB Publishing",
+      "url": "https://github.com/BSB-publishing/bsb2usfm/releases/tag/v5.9",
+      "locator": "Psalm 72 in full; Matthew 2:1–12; Isaiah 60:1–6; 1 Kings 10:1–10",
+      "accessed": "2027-01-01",
+      "checked": true,
+      "notes": "Read directly in the pinned local corpus, including notes. All displayed Scripture is BSB."
+    }
+  ],
+  "reviews": [
+    {
+      "reviewer": "adversarial_llm",
+      "model": "gpt-6.1-terra (selected and reported by Codex runner)",
+      "date": "2027-01-01",
+      "prompt_version": "2",
+      "prompt_path": "editorial/review-prompts/prophecy-127-adversarial-2027-01-01.md",
+      "raw_output_path": "editorial/reviews/prophecy-127-adversarial-2027-01-01-raw.md",
+      "objections": [
+        {
+          "objection": "The specificity judgment needs an explanation beyond missing infant details.",
+          "disposition": "accepted",
+          "reason": "Read 1 Kings 10:1–10 and added the royal-gift precedent. The cumulative correspondence is acknowledged, but is not treated as sufficient to distinguish this particular visit in advance. The criterion does not require an explicitly named infant."
+        },
+        {
+          "objection": "The seed says great persons, so failure to call the Magi kings is not by itself a refutation.",
+          "disposition": "accepted",
+          "reason": "The website now expressly accepts the broader seed comparison as possible. The verdict and slide no longer make the visitors’ title the decisive objection, and no unsupported social rank is assigned to them."
+        },
+        {
+          "objection": "Incomplete universal homage does not disprove an initial fulfilment claim.",
+          "disposition": "accepted",
+          "reason": "The final verdict explicitly preserves that possibility, and the last slide now assesses an opening-sign interpretation rather than implying all nations had to submit during the visit."
+        },
+        {
+          "objection": "Isaiah 60 complicates a specifically Psalm 72 attribution.",
+          "disposition": "accepted",
+          "reason": "The reasoning and public assessment now disclose Isaiah’s gold/frankincense, nations and kings pattern. Neither a Psalm 72-only allusion nor a proven exclusive Isaiah source is asserted."
+        },
+        {
+          "objection": "Nations honoring Jesus is symbolic interpretation rather than Matthew’s description of national delegations.",
+          "disposition": "accepted",
+          "reason": "The verdict now speaks of foreign gifts and homage, and the slides attribute the wider significance to a Christian reading. No claim of literal national delegations is made."
+        },
+        {
+          "objection": "Source reception evidence does not prove the psalm’s original reference or Matthew’s intent.",
+          "disposition": "accepted",
+          "reason": "Kept the royal-prayer setting distinct from Gill’s messianic reception and the possible allusions. Added NET’s indirect-messianic reading as a documented stronger account, without using it to prove a unique historical reference."
+        },
+        {
+          "objection": "Prayer language, textual forms and chronology are not fully demonstrated in the packet.",
+          "disposition": "accepted",
+          "reason": "Checked NET’s opening note: it allows a blend of prayer and anticipated future reign, with uncertainty over parts of the verb sequence. No rejection depends on may excluding prediction, an exact composition date or an unverified pre-Christian reception claim."
+        }
+      ]
+    }
+  ],
+  "human_review": {
+    "required": false,
+    "questions": []
+  },
+  "publication_copy": {
+    "title": "Gifts and homage from distant lands",
+    "scripture_excerpt": "May all kings bow down to him and all nations serve him.",
+    "website": {
+      "description": "Did Psalm 72 predict the Magi’s visit?",
+      "summary": "The Magi’s gifts and homage fit the royal vision, though Matthew does not call them the named foreign kings.",
+      "christian_case": "Gill connects the infant’s gifts with the wider messianic reign. The psalm’s enduring, just king and foreign homage give Christians a cumulative royal pattern in which the Magi’s gifts and bowing can be an opening sign, with full homage still expected.",
+      "critical_case": "The seed asks only for great visitors; Matthew’s Magi can fit that broad idea without being called kings. The psalm’s gift-and-homage cluster also fits other royal scenes, including Solomon’s, and Isaiah 60 supplies another possible echo. The Magi can signify an initial fulfilment, but the visit alone does not establish this particular event as a specific forecast or the whole royal vision as completed.",
+      "verdict_label": "A Christian pattern of foreign homage",
+      "verdict": "Foreign gifts and homage fit a substantial Christian reading of the ideal king, with the Magi’s visit as a possible opening sign. The same cluster also belongs to wider royal imagery and other scriptural passages. The pairing does not establish this particular visit as a specific advance forecast; neither the visitors’ title nor the uncompleted universal horizon alone refutes an initial fulfilment reading."
+    },
+    "carousel": [
+      {
+        "heading": "Did Psalm 72 predict the Magi’s visit?",
+        "body": "The psalm hopes for foreign kings to bring gifts and bow. Matthew’s Magi travel from the east, honor Jesus and give him treasures.",
+        "alt_text": "Did Psalm 72 predict the Magi’s visit? The psalm hopes for foreign kings to bring gifts and bow. Matthew’s Magi travel from the east, honor Jesus and give him treasures."
+      },
+      {
+        "heading": "Christians see the start of wider homage",
+        "body": "Gill connects the infant’s gifts with the psalm’s messianic reign. Christians can see the visit as an opening sign of wider homage to Jesus.",
+        "alt_text": "Christians see the start of wider homage Gill connects the infant’s gifts with the psalm’s messianic reign. Christians can see the visit as an opening sign of wider homage to Jesus."
+      },
+      {
+        "heading": "An opening sign needs an interpretation",
+        "body": "Royal gifts also appear in Solomon’s story, and Isaiah supplies another possible echo. The Magi can fit an initial Christian fulfilment, but their visit alone does not establish a specific forecast of this event.",
+        "alt_text": "An opening sign needs an interpretation Royal gifts also appear in Solomon’s story, and Isaiah supplies another possible echo. The Magi can fit an initial Christian fulfilment, but their visit alone does not establish a specific forecast of this event."
+      }
+    ]
+  }
+}

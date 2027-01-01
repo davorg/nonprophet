@@ -325,6 +325,109 @@
       "social": false
     }
   ]
+},
+{
+  "claim_id": "prophecy-126",
+  "explanation": "John 17:4 describes a task given by the Father; John 18:11 supplies the stronger suffering connection through the accepted cup. Neither explicitly quotes Psalm 69:26.",
+  "passages": [
+    {
+      "reference": "John 17:4",
+      "verses": [
+        "John.17.4"
+      ],
+      "social": false
+    },
+    {
+      "reference": "John 18:11",
+      "verses": [
+        "John.18.11"
+      ],
+      "social": true
+    }
+  ]
+},
+{
+  "claim_id": "prophecy-127",
+  "explanation": "Matthew describes eastern Magi offering gifts and homage. Psalm 72 is not explicitly quoted, but its international royal gifts provide a substantial possible echo. Matthew does not identify the visitors as the psalm’s named kings.",
+  "passages": [
+    {
+      "reference": "Matthew 2:1–11",
+      "verses": [
+        "Matt.2.1",
+        "Matt.2.2",
+        "Matt.2.3",
+        "Matt.2.4",
+        "Matt.2.5",
+        "Matt.2.6",
+        "Matt.2.7",
+        "Matt.2.8",
+        "Matt.2.9",
+        "Matt.2.10",
+        "Matt.2.11"
+      ],
+      "social": true,
+      "social_text": "Then they opened their treasures and presented Him with gifts of gold and frankincense and myrrh."
+    }
+  ]
+},
+{
+  "claim_id": "prophecy-128",
+  "explanation": "Jesus’s dying kernel and teaching on losing life supply the Christian death-and-fruitfulness pattern. Gill explicitly connects it to Psalm 72:16; John does not name the psalm here.",
+  "passages": [
+    {
+      "reference": "John 12:24–25",
+      "verses": [
+        "John.12.24",
+        "John.12.25"
+      ],
+      "social": true,
+      "social_text": "Truly, truly, I tell you, unless a kernel of wheat falls to the ground and dies, it remains only a seed. But if it dies, it bears much fruit."
+    }
+  ]
+},
+{
+  "claim_id": "prophecy-129",
+  "explanation": "John connects receiving Christ and believing in his name with becoming God’s children by divine birth. He does not quote Psalm 72:17; relating royal name-continuation to spiritual offspring is a further Christian reading.",
+  "passages": [
+    {
+      "reference": "John 1:12–13",
+      "verses": [
+        "John.1.12",
+        "John.1.13"
+      ],
+      "social": true,
+      "social_text": "to those who believed in His name, He gave the right to become children of God"
+    }
+  ]
+},
+{
+  "claim_id": "prophecy-130",
+  "explanation": "Galatians 3:8 explicitly quotes an ancestral promise in Genesis. The later verses connect the blessing and seed with Christ and believers, supplying the wider Christian bridge to Psalm 72’s echo of the same promise.",
+  "passages": [
+    {
+      "reference": "Galatians 3:8",
+      "verses": [
+        "Gal.3.8"
+      ],
+      "social": true
+    },
+    {
+      "reference": "Galatians 3:14–16",
+      "verses": [
+        "Gal.3.14",
+        "Gal.3.15",
+        "Gal.3.16"
+      ],
+      "social": false
+    },
+    {
+      "reference": "Galatians 3:29",
+      "verses": [
+        "Gal.3.29"
+      ],
+      "social": false
+    }
+  ]
 }
    ]
 }

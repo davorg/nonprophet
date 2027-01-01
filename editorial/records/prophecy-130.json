@@ -1,0 +1,210 @@
+{
+  "schema_version": 1,
+  "claim_id": "prophecy-130",
+  "status": "ready_to_publish",
+  "claim": {
+    "precise": "Psalm 72:17’s blessing for all nations through the king is claimed to anticipate Christ’s worldwide blessing, paired with Galatians 3:8.",
+    "type": "later_christian_typology",
+    "scope_notes": "Galatians explicitly cites a promise to Abraham, not this psalm, but the psalm itself echoes ancestral blessing language. Preserve that real canonical bridge and Galatians 3:14, 16 and 29’s Christ connection. The all-nations horizon must not be equated with proof that every person has received the blessing. Advance forecast here means a prospective expectation in the earlier passage specific enough to support the proposed event beyond the later application itself. Explicit names and verbatim repetition are not required. The assessment does not disprove a divinely intended theological fulfilment or independently verify the narrated history. No historical survey of the worldwide reach of Christian blessing is claimed here. The conclusion evaluates the textual pairing, and does not require a single name or one isolated uniquely identifying feature to validate a prediction."
+  },
+  "context": {
+    "summary": "Psalm 72 closes its royal prayer with lasting name, nations’ blessing and praise. Galatians appeals to God’s promise to Abraham to explain Gentile blessing by faith, then identifies blessing in Christ and those belonging to him as Abraham’s seed.",
+    "shared_context_id": "psalm-72"
+  },
+  "strongest_case": {
+    "summary": "Gill identifies the blessed king with Christ as Abraham’s promised seed. The psalm’s ancestral blessing echo and Galatians’ Christ-and-Gentiles argument give this reading a substantial scriptural bridge.",
+    "reasoning": [
+      "NABRE explicitly identifies the psalm’s echo of promises to Abraham, Isaac and Jacob.",
+      "Galatians 3:14 and 16 connect Abraham’s blessing and seed to Christ; v. 29 includes those who belong to him.",
+      "The royal prayer has a genuine future and universal horizon, not only a report about a past king.",
+      "The combination of enduring name, worldwide rule, justice for the needy and blessing supports the Christian ideal-king reading. The question is how that cumulative royal portrait is linked to the proposed fulfilment, not whether any single feature names Jesus."
+    ],
+    "source_ids": [
+      "src-gill",
+      "src-nabre-psalms-72",
+      "src-bsb-v59"
+    ]
+  },
+  "critical_case": {
+    "summary": "The UBS handbook accepts blessing through the king and using him in blessing formulas, so the alternative does not refute a connection with nations. Galatians 3:8 cites Genesis to Abraham; vv. 14, 16 and 29 supply the fuller Christ-and-seed framework. This is a real cumulative Christian bridge without an explicit Psalm 72 fulfilment citation.",
+    "reasoning": [
+      "BSB’s in him may all nations be blessed is a legitimate option rather than a proven mistranslation; the alternative is also recognized in the scholarly sources.",
+      "The ancestral promise and cumulative royal ideal make the connection stronger than an unrelated quotation. They do not by themselves establish how the whole portrait’s universal reign and justice are realised in the cited Christian account.",
+      "The passage concerns blessing reaching nations through faith, not an independently measured claim that all nations or every person have already received it."
+    ],
+    "source_ids": [
+      "src-ubs-7217",
+      "src-net-psalm-72",
+      "src-nabre-psalms-72",
+      "src-bsb-v59"
+    ]
+  },
+  "textual_issues": [
+    {
+      "issue": "Psalm 72:17’s blessing construction can be understood as nations receiving blessing through the king or invoking blessing using him as an example. UBS accepts both; NET prefers the latter while allowing the former. Galatians 3:8’s BSB note directs readers to Genesis 12:3, 18:18 and 22:18, not Psalm 72. BSB’s Or increase note belongs to the earlier continuation-of-name clause, not to the blessing-construction alternative.",
+      "significance": "material",
+      "source_ids": [
+        "src-ubs-7217",
+        "src-net-psalm-72",
+        "src-bsb-v59"
+      ]
+    }
+  ],
+  "verdict": {
+    "category": "plausible_typology_not_prediction",
+    "summary": "The enduring, just king’s worldwide blessing and the ancestral promise support a substantial Christian reading. Galatians 3:8 cites Genesis; vv. 14, 16 and 29 make the fuller Christ-and-seed connection. This bridge does not itself establish Psalm 72 as a specific advance forecast, while its theological fulfilment remains possible.",
+    "confidence": "medium"
+  },
+  "sources": [
+    {
+      "id": "src-gill",
+      "tier": 3,
+      "stance": "christian_case",
+      "type": "commentary",
+      "title": "Exposition of the Old Testament (1746–1763)",
+      "author": "John Gill",
+      "publisher": "Bible Hub",
+      "url": "https://biblehub.com/commentaries/gill/psalms/72.htm",
+      "locator": "Introduction and Psalm 72:17, Christ as Abraham’s seed and blessings for Jews and Gentiles",
+      "accessed": "2027-01-01",
+      "checked": true,
+      "notes": "Gill’s own Christian reading was checked directly. His claims about earlier Jewish reception and his polemics are not independently adopted."
+    },
+    {
+      "id": "src-ubs-7217",
+      "tier": 2,
+      "stance": "critical_case",
+      "type": "commentary",
+      "title": "A Handbook on the Book of Psalms (1991)",
+      "author": "Robert G. Bratcher and William D. Reyburn",
+      "publisher": "United Bible Societies; excerpt hosted by TIPs",
+      "url": "https://tips.translation.bible/story/translation-commentary-on-psalm-7217/",
+      "locator": "Psalm 72:17, especially continuation of the name and both blessing interpretations",
+      "accessed": "2027-01-01",
+      "checked": true,
+      "notes": ""
+    },
+    {
+      "id": "src-net-psalm-72",
+      "tier": 2,
+      "stance": "background",
+      "type": "commentary",
+      "title": "NET Bible: Psalms, translation and study notes",
+      "author": "NET Bible translation team",
+      "publisher": "Biblical Studies Press, LLC; hosted by YouVersion",
+      "url": "https://www.bible.com/bible/107/PSA.72.NET",
+      "locator": "Psalm 72 opening study note; translation notes at 72:16–17 on grain, the rare continuation verb and blessing language",
+      "accessed": "2027-01-01",
+      "checked": true,
+      "notes": "Opened the chapter with its embedded Hebrew translation and study notes; hosted edition credits 1996–2007. Used as an academically oriented alternative and specialist synthesis, not as displayed Scripture."
+    },
+    {
+      "id": "src-nabre-psalms-72",
+      "tier": 2,
+      "stance": "background",
+      "type": "commentary",
+      "title": "New American Bible, Revised Edition: text and notes",
+      "author": "NABRE editors",
+      "publisher": "Confraternity of Christian Doctrine; United States Conference of Catholic Bishops",
+      "url": "https://bible.usccb.org/bible/psalms/72",
+      "locator": "Psalm overview and note at 72:17 on the ancestral promises",
+      "accessed": "2027-01-01",
+      "checked": true,
+      "notes": "Commentary and alternative translation only. The Psalms numbering includes the superscription where relevant; displayed Scripture remains BSB."
+    },
+    {
+      "id": "src-bsb-v59",
+      "tier": 1,
+      "stance": "primary_text",
+      "type": "biblical_text",
+      "title": "Berean Standard Bible v5.9",
+      "author": "BSB Publishing",
+      "publisher": "BSB Publishing",
+      "url": "https://github.com/BSB-publishing/bsb2usfm/releases/tag/v5.9",
+      "locator": "Psalm 72 in full; Genesis 12:3; 18:18; 22:18; Galatians 3:6–18 and 26–29",
+      "accessed": "2027-01-01",
+      "checked": true,
+      "notes": "Read directly in the pinned local corpus, including notes. All displayed Scripture is BSB."
+    }
+  ],
+  "reviews": [
+    {
+      "reviewer": "adversarial_llm",
+      "model": "gpt-6.1-terra (selected and reported by Codex runner)",
+      "date": "2027-01-01",
+      "prompt_version": "2",
+      "prompt_path": "editorial/review-prompts/prophecy-130-adversarial-2027-01-01.md",
+      "raw_output_path": "editorial/reviews/prophecy-130-adversarial-2027-01-01-raw.md",
+      "objections": [
+        {
+          "objection": "A Genesis citation does not exclude the psalm sharing the promise or prospective messianic sense.",
+          "disposition": "accepted",
+          "reason": "The final verdict treats the ancestral echo as a positive Christian bridge. The website says that the lack of a Psalm 72 citation does not negate the shared royal hope."
+        },
+        {
+          "objection": "Uniquely identify Jesus can imply an overly narrow specificity criterion.",
+          "disposition": "accepted",
+          "reason": "Removed that phrase from the critical summary and public copy. The record now explicitly considers the combined royal features without requiring a name or an isolated uniquely identifying detail."
+        },
+        {
+          "objection": "The enduring name, worldwide rule and justice for the needy strengthen the cumulative case.",
+          "disposition": "accepted",
+          "reason": "Added the cumulative portrait to the reasoning, Christian website case and verdict. The critical reasoning distinguishes that support from an established account of how the whole portrait is realised in the cited passages."
+        },
+        {
+          "objection": "The alternative blessing translation is not a refutation, and Or increase belongs to another clause.",
+          "disposition": "accepted",
+          "reason": "The website explicitly preserves a meaningful connection under both blessing readings. The textual issue now identifies BSB’s increase note with the name-continuation clause only; UBS and NET’s actual arguments were checked."
+        },
+        {
+          "objection": "Galatians 3:8 alone does not state the entire Christ-and-seed argument.",
+          "disposition": "accepted",
+          "reason": "The verdict and website now identify vv. 14, 16 and 29 as the fuller bridge, and the Christian slide refers to Galatians’ fuller argument. All these passages remain available as explicit article connections."
+        },
+        {
+          "objection": "Royal prayer, original historical meaning, later interpretation and theological fulfilment need separate claims.",
+          "disposition": "accepted",
+          "reason": "Kept the royal setting distinct from Gill’s Christ reading and added no assertion about an exact composition date or unverified early Jewish reception. The verdict explicitly leaves theological fulfilment possible."
+        },
+        {
+          "objection": "All-nations fulfilment requires defined historical evidence if it is being empirically assessed.",
+          "disposition": "accepted",
+          "reason": "The scope now says that no worldwide historical survey is supplied. The finding concerns textual coherence and advance specificity, not a proved historical failure or exhaustive completion of blessing among every nation or person."
+        }
+      ]
+    }
+  ],
+  "human_review": {
+    "required": false,
+    "questions": []
+  },
+  "publication_copy": {
+    "title": "Blessing for all nations",
+    "scripture_excerpt": "In him may all nations be blessed; may they call him blessed.",
+    "website": {
+      "description": "Did Psalm 72 predict blessing through Jesus?",
+      "summary": "The psalm’s worldwide blessing echoes the ancestral promise, which Galatians applies through Abraham’s seed and Christ.",
+      "christian_case": "Gill identifies the king with Christ as Abraham’s promised seed. The enduring, just ruler’s worldwide blessing and Galatians’ fuller Christ-and-seed argument support a cumulative Christian reading of the royal hope.",
+      "critical_case": "Galatians 3:8 directly cites Genesis; its later verses supply the Christ-and-seed link. Psalm 72’s shared promise and royal ideal make a meaningful bridge, even where the nations use the king as an example in blessings. That wording alternative does not disprove fulfilment. The pairing does not establish this royal prayer as a specific forecast, and no independent survey of worldwide fulfilment is supplied.",
+      "verdict_label": "A Christian bridge through Abraham’s blessing",
+      "verdict": "The enduring, just king’s worldwide blessing and the ancestral promise support a substantial Christian reading. Galatians 3:8 cites Genesis; vv. 14, 16 and 29 make the fuller Christ-and-seed connection. This bridge does not itself establish Psalm 72 as a specific advance forecast, while its theological fulfilment remains possible."
+    },
+    "carousel": [
+      {
+        "heading": "Did Psalm 72 predict worldwide blessing?",
+        "body": "The psalm prays for all nations to be blessed in the king. Galatians links blessing for the nations with God’s promise to Abraham.",
+        "alt_text": "Did Psalm 72 predict worldwide blessing? The psalm prays for all nations to be blessed in the king. Galatians links blessing for the nations with God’s promise to Abraham."
+      },
+      {
+        "heading": "Christians connect the promise through Christ",
+        "body": "Gill reads the king as Abraham’s promised seed. Galatians’ fuller argument identifies Christ with that seed and includes people of faith in the blessing.",
+        "alt_text": "Christians connect the promise through Christ Gill reads the king as Abraham’s promised seed. Galatians’ fuller argument identifies Christ with that seed and includes people of faith in the blessing."
+      },
+      {
+        "heading": "The bridge runs through Abraham",
+        "body": "The psalm shares Abraham’s blessing hope. Galatians quotes Genesis and later links the promise to Christ. That supports a Christian royal reading without establishing this prayer as a specific forecast.",
+        "alt_text": "The bridge runs through Abraham The psalm shares Abraham’s blessing hope. Galatians quotes Genesis and later links the promise to Christ. That supports a Christian royal reading without establishing this prayer as a specific forecast."
+      }
+    ]
+  }
+}

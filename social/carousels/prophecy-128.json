@@ -1,0 +1,48 @@
+{
+   "caption" : "Psalm 72 prays for fruitful grain; John’s seed dies to bear fruit. Gill connects them through Christ, but neither abundance nor the older handful wording states the seed’s falling and death.",
+   "claim_id" : "prophecy-128",
+   "editorial_status" : "ready_to_publish",
+   "hashtags" : [
+      "#Bible",
+      "#Jesus",
+      "#Prophecy",
+      "#Christianity",
+      "#NonProphet"
+   ],
+   "schema_version" : 1,
+   "slides" : [
+      {
+         "alt_text" : "Editorial slide: Did Psalm 72 predict a dying seed? The psalm prays for fruitful grain under a good king. Jesus speaks of a kernel that falls into the ground and dies to bear fruit.",
+         "body" : "The psalm prays for fruitful grain under a good king. Jesus speaks of a kernel that falls into the ground and dies to bear fruit.",
+         "heading" : "Did Psalm 72 predict a dying seed?",
+         "type" : "editorial"
+      },
+      {
+         "alt_text" : "The BSB text of Ps 72:16: May there be an abundance of grain in the land; may it sway atop the hills.",
+         "body" : "May there be an abundance of grain in the land; may it sway atop the hills.",
+         "heading" : "Ps 72:16",
+         "type" : "scripture"
+      },
+      {
+         "alt_text" : "The claimed New Testament fulfilment in Jn 12:24–25, BSB: Truly, truly, I tell you, unless a kernel of wheat falls to the ground and dies, it remains only a seed. But if it dies, it bears much fruit.",
+         "body" : "Truly, truly, I tell you, unless a kernel of wheat falls to the ground and dies, it remains only a seed. But if it dies, it bears much fruit.",
+         "heading" : "Claimed fulfilment · Jn 12:24–25",
+         "type" : "scripture"
+      },
+      {
+         "alt_text" : "Editorial slide: Gill connects the grain with Christ Gill reads the grain through Jesus’s burial and its fruit through followers. John places the saying after Greeks seek Jesus and points toward a wider gathering.",
+         "body" : "Gill reads the grain through Jesus’s burial and its fruit through followers. John places the saying after Greeks seek Jesus and points toward a wider gathering.",
+         "heading" : "Gill connects the grain with Christ",
+         "type" : "editorial"
+      },
+      {
+         "alt_text" : "Editorial slide: The psalm does not describe seed death Neither handful nor abundance describes a kernel falling and dying. John gives that death-and-fruit pattern; Gill connects it with the psalm. This supports a later Christian reading without establishing a specific forecast.",
+         "body" : "Neither handful nor abundance describes a kernel falling and dying. John gives that death-and-fruit pattern; Gill connects it with the psalm. This supports a later Christian reading without establishing a specific forecast.",
+         "heading" : "The psalm does not describe seed death",
+         "type" : "editorial"
+      }
+   ],
+   "source_url" : "https://nonprophet.app/claims/prophecy-128/",
+   "title" : "Fruitful grain and the dying seed",
+   "verdict_category" : "plausible_typology_not_prediction"
+}

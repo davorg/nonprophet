@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "claim_id": "prophecy-126",
+  "status": "ready_to_publish",
+  "claim": {
+    "precise": "Psalm 69:26’s sufferer struck by God is claimed to anticipate the Savior’s God-given suffering, paired with John 17:4 and 18:11.",
+    "type": "later_christian_typology",
+    "scope_notes": "Separate the Father-given work from the Father-given cup: John 17:4 does not itself describe God striking Jesus. John 18:11 provides the clearer suffering connection. The psalm’s complaint is about persecutors aggravating affliction; its plural wounded ones must not be erased. Isaiah 53 supplies wider Christian context rather than a replacement seed citation. Advance forecast here means a prospective expectation in the earlier passage specific enough to support the proposed event beyond the later application itself. Explicit names and verbatim repetition are not required. The assessment does not disprove a divinely intended theological fulfilment or independently verify the narrated history. Absence of a quotation limits the explicit evidence but does not rule out an intended allusion. The conclusion concerns the cited textual forecast claim, not the possibility of shared scriptural meaning."
+  },
+  "context": {
+    "summary": "Psalm 69:26 gives a reason for judgment upon enemies: they persecute someone already struck by God and recount the pain of God’s wounded ones. John 17 describes Jesus’s completed work; John 18 presents him accepting the Father-given cup during arrest rather than resisting with Peter’s sword.",
+    "shared_context_id": "psalm-69"
+  },
+  "strongest_case": {
+    "summary": "Gill identifies the struck sufferer with the Messiah bearing suffering under God’s purpose. John’s Father-given cup supplies a coherent Christian connection with divinely appointed suffering, while the wider Isaiah 53 passage gives a familiar scriptural framework.",
+    "reasoning": [
+      "The cup is accepted during hostile arrest as an impending ordeal; the later crucifixion in John 19:16–18 confirms the wider narrative’s destination.",
+      "Divine purpose and hostile human action can coexist in a Christian account; their combination is not a contradiction.",
+      "The reading is documented in an exposition of this exact psalm verse rather than inferred from a generic statement about suffering.",
+      "John 2:17 and Romans 15:3 directly apply Psalm 69:9 to Jesus; Isaiah 53:4–6 gives a wider suffering-for-others framework. These strengthen Christian reception without making John 18 an explicit citation of v. 26.",
+      "Gill relates the struck individual to Christ and the wounded ones to his suffering followers. His representative reading does not erase the second clause’s plurality."
+    ],
+    "source_ids": [
+      "src-gill",
+      "src-bsb-v59"
+    ]
+  },
+  "critical_case": {
+    "summary": "NET reads the verse as enemies exploiting the psalmist’s divine discipline, in the context of his admitted guilt and unjust human accusations. John’s cup fits the broader theme of suffering within God’s purpose but neither cited verse quotes Psalm 69:26 or identifies it as a forecast.",
+    "reasoning": [
+      "The verse explains why persecutors deserve judgment, rather than introducing a future Savior or explicitly saying that he is given to the world.",
+      "John 17:4 reports a God-given task; equating that with the psalm’s strike requires an additional interpretation.",
+      "A sinless-Christ reading must address the psalm’s guilt language; Gill elsewhere explains such guilt as borne for others, while selective typology can also distinguish speakers and circumstances.",
+      "Added persecution describes the first clause and the enemies’ conduct in context. BSB’s second clause says recount the pain; it is not silently translated as physically increasing every wound."
+    ],
+    "source_ids": [
+      "src-net-psalm-69",
+      "src-bsb-v59"
+    ]
+  },
+  "textual_issues": [
+    {
+      "issue": "BSB has the one You struck and those You wounded, without a note at v. 26. NET retains this singular/plural movement and interprets it as divine discipline aggravated by human harassment. The plural does not exclude a representative individual, but it must not be silently reduced to Jesus alone.",
+      "significance": "material",
+      "source_ids": [
+        "src-net-psalm-69",
+        "src-bsb-v59"
+      ]
+    }
+  ],
+  "verdict": {
+    "category": "plausible_typology_not_prediction",
+    "summary": "The Father-given cup and wider scriptural suffering pattern support a coherent Christian reading of the struck person and wounded ones. The psalm laments hostile treatment, while John’s cited verses do not establish that it prospectively identifies Jesus’s ordeal. This limits the advance-forecast claim without disproving theological fulfilment.",
+    "confidence": "medium"
+  },
+  "sources": [
+    {
+      "id": "src-gill",
+      "tier": 3,
+      "stance": "christian_case",
+      "type": "commentary",
+      "title": "Exposition of the Old Testament (1746–1763)",
+      "author": "John Gill",
+      "publisher": "Bible Hub",
+      "url": "https://biblehub.com/commentaries/gill/psalms/69.htm",
+      "locator": "Psalm 69:26; v. 5 on guilt borne for others",
+      "accessed": "2027-01-01",
+      "checked": true,
+      "notes": "Gill’s own Christian reading was checked directly. His claims about earlier Jewish reception and his polemics are not independently adopted."
+    },
+    {
+      "id": "src-net-psalm-69",
+      "tier": 2,
+      "stance": "background",
+      "type": "commentary",
+      "title": "NET Bible: Psalms, translation and study notes",
+      "author": "NET Bible translation team",
+      "publisher": "Biblical Studies Press, LLC; hosted by YouVersion",
+      "url": "https://www.bible.com/bible/107/PSA.69.NET",
+      "locator": "Psalm 69:5 and 26, including the study note on discipline and hostile harassment",
+      "accessed": "2027-01-01",
+      "checked": true,
+      "notes": "Opened the chapter with its embedded Hebrew translation and study notes; hosted edition credits 1996–2007. Used as an academically oriented alternative and specialist synthesis, not as displayed Scripture."
+    },
+    {
+      "id": "src-bsb-v59",
+      "tier": 1,
+      "stance": "primary_text",
+      "type": "biblical_text",
+      "title": "Berean Standard Bible v5.9",
+      "author": "BSB Publishing",
+      "publisher": "BSB Publishing",
+      "url": "https://github.com/BSB-publishing/bsb2usfm/releases/tag/v5.9",
+      "locator": "Psalm 69 in full, especially vv. 5 and 22–29; John 17:1–5; 18:1–11; Isaiah 53:4–6; John 2:13–22; Romans 15:1–4; John 19:16–18",
+      "accessed": "2027-01-01",
+      "checked": true,
+      "notes": "Read directly in the pinned local corpus, including notes. All displayed Scripture is BSB."
+    }
+  ],
+  "reviews": [
+    {
+      "reviewer": "adversarial_llm",
+      "model": "gpt-6.1-terra (selected and reported by Codex runner)",
+      "date": "2027-01-01",
+      "prompt_version": "2",
+      "prompt_path": "editorial/review-prompts/prophecy-126-adversarial-2027-01-01.md",
+      "raw_output_path": "editorial/reviews/prophecy-126-adversarial-2027-01-01-raw.md",
+      "objections": [
+        {
+          "objection": "The wider suffering pattern and other NT uses deserve more weight.",
+          "disposition": "accepted",
+          "reason": "Read John 2:13–22 and Romans 15:1–4 directly and added their application of Psalm 69:9 to the reasoning, with Isaiah 53’s wider framework. They support the pattern without proving a v. 26 citation."
+        },
+        {
+          "objection": "The forecast standard should not be mistaken for rejection of all divine fulfilment.",
+          "disposition": "accepted",
+          "reason": "The final verdict expressly limits its conclusion to prospective identification of this ordeal and leaves theological fulfilment open. The scope retains the distinction between textual forecast and independent historical verification."
+        },
+        {
+          "objection": "Lack of quotation does not rule out allusion or theological fulfilment.",
+          "disposition": "accepted",
+          "reason": "Added that explicit limitation to the scope and website. The verdict does not use the quotation’s absence as a disproof."
+        },
+        {
+          "objection": "The guilt difficulty and Gill’s representative response are absent from public copy.",
+          "disposition": "accepted",
+          "reason": "The website now presents both the complication and the response, without making guilt a decisive objection to selective typology. Gill v. 5 was checked directly in the opened exposition."
+        },
+        {
+          "objection": "The public assessment omits wounded people in the plural.",
+          "disposition": "accepted",
+          "reason": "Added the plurality to the website, verdict and final slide. The reasoning also identifies Gill’s Christ-and-followers reading instead of implying the verse can concern only Jesus."
+        },
+        {
+          "objection": "Added persecution must not silently substitute for recounting pain in the second clause.",
+          "disposition": "accepted",
+          "reason": "The critical reasoning now distinguishes the first clause’s harassment from the second clause’s recounting. NET’s v. 26 notes were checked; no argument depends on replacing BSB’s verb."
+        },
+        {
+          "objection": "The packet stops at arrest and omits contexts of other NT Psalm 69 uses.",
+          "disposition": "accepted",
+          "reason": "Read the missing citation contexts and John 19:16–18. Expanded the primary source locator and clarified the arrest scene as an impending ordeal rather than pretending it already narrates crucifixion."
+        }
+      ]
+    }
+  ],
+  "human_review": {
+    "required": false,
+    "questions": []
+  },
+  "publication_copy": {
+    "title": "The sufferer God struck",
+    "scripture_excerpt": "For they persecute the one You struck and recount the pain of those You wounded.",
+    "website": {
+      "description": "Did Psalm 69 predict God-appointed suffering for Jesus?",
+      "summary": "The psalm’s struck sufferer is paired with Jesus’s work and the cup given by the Father, two distinct kinds of statement.",
+      "christian_case": "Gill identifies the sufferer as the Messiah and the wounded ones with his followers. The Father-given cup, Isaiah’s suffering-for-others language and other NT uses of Psalm 69 give Christians a wider scriptural pattern.",
+      "critical_case": "The psalm condemns persecution of the struck person and speaks of wounded people in the plural. Its guilt language complicates identifying every line with a sinless Christ, although Gill explains guilt as borne for others and selective application remains possible. John’s cup fits the suffering theme; the task in John 17:4 is less direct. The pairing does not establish a specific forecast, but absence of quotation does not exclude an allusion or theological fulfilment.",
+      "verdict_label": "A Christian pattern of appointed suffering",
+      "verdict": "The Father-given cup and wider scriptural suffering pattern support a coherent Christian reading of the struck person and wounded ones. The psalm laments hostile treatment, while John’s cited verses do not establish that it prospectively identifies Jesus’s ordeal. This limits the advance-forecast claim without disproving theological fulfilment."
+    },
+    "carousel": [
+      {
+        "heading": "Did Psalm 69 predict Jesus’s suffering?",
+        "body": "The psalm condemns enemies who persecute someone God has already struck. Jesus accepts the cup his Father has given him.",
+        "alt_text": "Did Psalm 69 predict Jesus’s suffering? The psalm condemns enemies who persecute someone God has already struck. Jesus accepts the cup his Father has given him."
+      },
+      {
+        "heading": "Christians connect suffering and God’s purpose",
+        "body": "Gill reads the sufferer as the Messiah. The Father-given cup and Isaiah’s suffering language support a wider Christian pattern.",
+        "alt_text": "Christians connect suffering and God’s purpose Gill reads the sufferer as the Messiah. The Father-given cup and Isaiah’s suffering language support a wider Christian pattern."
+      },
+      {
+        "heading": "The connection requires interpretation",
+        "body": "The psalm speaks of a struck person and wounded people. John’s cup fits the suffering pattern without quoting this verse. The comparison does not show that this particular ordeal was forecast in advance.",
+        "alt_text": "The connection requires interpretation The psalm speaks of a struck person and wounded people. John’s cup fits the suffering pattern without quoting this verse. The comparison does not show that this particular ordeal was forecast in advance."
+      }
+    ]
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "schema_version": 1,
+  "claim_id": "prophecy-129",
+  "status": "ready_to_publish",
+  "claim": {
+    "precise": "Psalm 72:17’s enduring or increasing royal name is claimed to predict spiritual offspring through belief in Christ’s name, paired with John 1:12–13.",
+    "type": "textual_translation",
+    "scope_notes": "Do not dismiss the offspring reading as an invented meaning: the Hebrew verb is rare and has real propagation/descendant associations. Distinguish royal name or dynasty continuing, Gill’s spiritual reading, and John’s children of God born by divine action. An explicit mechanism of belief producing new birth is not supplied simply by a lexical association. Advance forecast here means a prospective expectation in the earlier passage specific enough to support the proposed event beyond the later application itself. Explicit names and verbatim repetition are not required. The assessment does not disprove a divinely intended theological fulfilment or independently verify the narrated history. The whole verse’s nations-blessing horizon is part of the strongest case; the critique does not restrict the proposed fulfilment to a word match. John associates faith with the right to become God’s children and assigns birth to God, rather than stating that a human act mechanically generates the king’s children."
+  },
+  "context": {
+    "summary": "The psalm prays for the king’s lasting name and worldwide blessing. John’s prologue says that receivers who believe in Jesus’s name become children of God, born by God rather than human descent or will. The two uses of name and offspring language require an interpretive bridge.",
+    "shared_context_id": "psalm-72"
+  },
+  "strongest_case": {
+    "summary": "Gill reads the continuing name as spiritual offspring and Gospel proclamation generating children. John’s belief-in-the-name and divine birth offer Christians a clear theological counterpart to that reading.",
+    "reasoning": [
+      "NET’s note recognizes propagation and descendants as possible lexical senses, while preferring a dynasty interpretation in context.",
+      "The Christian interpretation therefore has a genuine lexical foothold; it is not produced merely by replacing a word in the English translation.",
+      "John explicitly connects receiving Jesus and faith in his name with the right to become God’s children.",
+      "An enduring royal name together with worldwide blessing gives the spiritual reading a cumulative horizon beyond biological continuation. Both blessing-through-the-king and exemplary-king readings leave a real relationship between king and nations."
+    ],
+    "source_ids": [
+      "src-gill",
+      "src-net-psalm-72",
+      "src-bsb-v59"
+    ]
+  },
+  "critical_case": {
+    "summary": "The UBS handbook relates the continuing name to royal fame and dynasty; NET also interprets the rare verb in dynastic context. This can involve descendants without specifying faith, a gospel proclamation or new birth. John identifies the children as God’s and does not quote Psalm 72:17.",
+    "reasoning": [
+      "BSB’s continue has an increase alternative, so the English display is not treated as excluding propagation imagery.",
+      "A king’s enduring name is not automatically the same proposition as new believers being born of God.",
+      "Spiritual continuity through Christ can be a coherent theological reading without a lexical argument proving the detailed inherited claim.",
+      "The broader royal hope does not by itself settle how John’s God-born children relate to the king’s spiritual offspring. That is a theological bridge, not a grammatical identity between the passages or evidence John intended to explain Psalm 72."
+    ],
+    "source_ids": [
+      "src-ubs-7217",
+      "src-net-psalm-72",
+      "src-bsb-v59"
+    ]
+  },
+  "textual_issues": [
+    {
+      "issue": "BSB renders continue and notes Or increase. NET discusses the consonantal/marginal forms of the rare verb and its propagation/descendant associations, rendering the line as enduring dynasty. UBS offers flourishing name/fame and dynastic continuation. None of these lexical observations alone specifies belief causing spiritual birth. NET distinguishes the Kethib forms יָנִין / יְנַיֵן from the Qere יִנּוֹן, while acknowledging the verb’s rarity. These forms are reported from the note, not independently reconstructed here.",
+      "significance": "material",
+      "source_ids": [
+        "src-net-psalm-72",
+        "src-ubs-7217",
+        "src-bsb-v59"
+      ]
+    }
+  ],
+  "verdict": {
+    "category": "mixed_or_indeterminate",
+    "summary": "The enduring name, possible offspring sense and worldwide blessing give Gill’s spiritual reading a real cumulative basis. John associates faith with the right to become God’s children and birth by God. The royal prayer does not specify that account, and the connection remains a Christian interpretation rather than an established advance forecast or intended Johannine allusion.",
+    "confidence": "medium"
+  },
+  "sources": [
+    {
+      "id": "src-gill",
+      "tier": 3,
+      "stance": "christian_case",
+      "type": "commentary",
+      "title": "Exposition of the Old Testament (1746–1763)",
+      "author": "John Gill",
+      "publisher": "Bible Hub",
+      "url": "https://biblehub.com/commentaries/gill/psalms/72.htm",
+      "locator": "Psalm 72:17, continuation in spiritual children and the name preached as Gospel",
+      "accessed": "2027-01-01",
+      "checked": true,
+      "notes": "Gill’s own Christian reading was checked directly. His claims about earlier Jewish reception and his polemics are not independently adopted."
+    },
+    {
+      "id": "src-ubs-7217",
+      "tier": 2,
+      "stance": "critical_case",
+      "type": "commentary",
+      "title": "A Handbook on the Book of Psalms (1991)",
+      "author": "Robert G. Bratcher and William D. Reyburn",
+      "publisher": "United Bible Societies; excerpt hosted by TIPs",
+      "url": "https://tips.translation.bible/story/translation-commentary-on-psalm-7217/",
+      "locator": "Psalm 72:17, especially continuation of the name and both blessing interpretations",
+      "accessed": "2027-01-01",
+      "checked": true,
+      "notes": ""
+    },
+    {
+      "id": "src-net-psalm-72",
+      "tier": 2,
+      "stance": "background",
+      "type": "commentary",
+      "title": "NET Bible: Psalms, translation and study notes",
+      "author": "NET Bible translation team",
+      "publisher": "Biblical Studies Press, LLC; hosted by YouVersion",
+      "url": "https://www.bible.com/bible/107/PSA.72.NET",
+      "locator": "Psalm 72 opening study note; translation notes at 72:16–17 on grain, the rare continuation verb and blessing language",
+      "accessed": "2027-01-01",
+      "checked": true,
+      "notes": "Opened the chapter with its embedded Hebrew translation and study notes; hosted edition credits 1996–2007. Used as an academically oriented alternative and specialist synthesis, not as displayed Scripture."
+    },
+    {
+      "id": "src-bsb-v59",
+      "tier": 1,
+      "stance": "primary_text",
+      "type": "biblical_text",
+      "title": "Berean Standard Bible v5.9",
+      "author": "BSB Publishing",
+      "publisher": "BSB Publishing",
+      "url": "https://github.com/BSB-publishing/bsb2usfm/releases/tag/v5.9",
+      "locator": "Psalm 72 in full; John 1:9–13 and 20:30–31",
+      "accessed": "2027-01-01",
+      "checked": true,
+      "notes": "Read directly in the pinned local corpus, including notes. All displayed Scripture is BSB."
+    }
+  ],
+  "reviews": [
+    {
+      "reviewer": "adversarial_llm",
+      "model": "gpt-6.1-terra (selected and reported by Codex runner)",
+      "date": "2027-01-01",
+      "prompt_version": "2",
+      "prompt_path": "editorial/review-prompts/prophecy-129-adversarial-2027-01-01.md",
+      "raw_output_path": "editorial/reviews/prophecy-129-adversarial-2027-01-01-raw.md",
+      "objections": [
+        {
+          "objection": "The blessing of nations gives the offspring reading a wider horizon than one verb.",
+          "disposition": "accepted",
+          "reason": "Added the worldwide blessing to the strongest reasoning, website and slides. Both instrumental blessing and use of the king in blessing formulas preserve a real royal/nations relationship; neither is treated as a dismissal of the larger case."
+        },
+        {
+          "objection": "Testing the rare verb alone does not assess the strongest cumulative interpretation.",
+          "disposition": "accepted",
+          "reason": "Rewrote the verdict around the enduring name, propagation association and worldwide blessing together. The limitation concerns what the royal prayer specifies beyond the later application, not a supposed requirement that one verb state an entire theology."
+        },
+        {
+          "objection": "Belief producing offspring is stronger than John’s right-to-become and God-born language.",
+          "disposition": "accepted",
+          "reason": "Changed the public copy to John’s actual association and agency. God’s children are distinguished from the proposed king’s spiritual offspring, with their connection identified as a further theological step rather than a mechanism supplied by the psalm."
+        },
+        {
+          "objection": "A theological counterpart does not prove John intended to interpret the psalm.",
+          "disposition": "accepted",
+          "reason": "The verdict and website now explicitly leave intended Johannine allusion unestablished. Later Christian reception remains distinct from original meaning and authorial dependence."
+        },
+        {
+          "objection": "The lexical evidence needs the actual forms and cautious treatment.",
+          "disposition": "accepted",
+          "reason": "Rechecked NET’s v. 17 note and added its Kethib/Qere forms and its recognition of rarity. UBS’s flourishing-name/dynasty reading is retained; no uncertain offspring translation is declared settled."
+        },
+        {
+          "objection": "Gill’s reasoning and claims of earlier reception are only thinly supplied.",
+          "disposition": "accepted",
+          "reason": "Checked Gill’s v. 17 exposition: it reasons from a parent’s name in descendants to spiritual children, then prefers the name preached as Gospel generating children. This is recorded as his interpretation; no unverified Targumic or pre-Christian reception claim is adopted."
+        }
+      ]
+    }
+  ],
+  "human_review": {
+    "required": false,
+    "questions": []
+  },
+  "publication_copy": {
+    "title": "His name and spiritual children",
+    "scripture_excerpt": "May his name endure forever; may his name continue as long as the sun shines.",
+    "website": {
+      "description": "Did Psalm 72 predict new birth through Jesus’s name?",
+      "summary": "The enduring name, possible offspring associations and worldwide blessing can support a Christian spiritual reading, without specifying John’s divine birth.",
+      "christian_case": "Gill reads the lasting name through spiritual offspring and Gospel proclamation. The verse’s worldwide blessing broadens the royal hope, while John links faith in Jesus’s name with the right to become God’s children.",
+      "critical_case": "The rare verb has genuine propagation associations, but its royal context also supports enduring name or dynasty. The wider nations-blessing hope strengthens the spiritual reading without specifying faith or divine birth. John calls the children God’s and assigns birth to God. Connecting them with the king’s offspring is a theological step, not a demonstrated quotation or allusion.",
+      "verdict_label": "A real offspring association; a further spiritual reading",
+      "verdict": "The enduring name, possible offspring sense and worldwide blessing give Gill’s spiritual reading a real cumulative basis. John associates faith with the right to become God’s children and birth by God. The royal prayer does not specify that account, and the connection remains a Christian interpretation rather than an established advance forecast or intended Johannine allusion."
+    },
+    "carousel": [
+      {
+        "heading": "Did a royal name predict new birth?",
+        "body": "Psalm 72 prays for a king’s lasting name. John says those who receive Jesus and believe in his name have the right to become children of God.",
+        "alt_text": "Did a royal name predict new birth? Psalm 72 prays for a king’s lasting name. John says those who receive Jesus and believe in his name have the right to become children of God."
+      },
+      {
+        "heading": "Christians connect the name with children",
+        "body": "Gill reads the name through spiritual offspring. Increase and descendants are genuine word associations, and the verse also looks toward blessing for nations.",
+        "alt_text": "Christians connect the name with children Gill reads the name through spiritual offspring. Increase and descendants are genuine word associations, and the verse also looks toward blessing for nations."
+      },
+      {
+        "heading": "Royal hope and birth need a bridge",
+        "body": "The psalm’s name and worldwide blessing support a wider royal hope. John links faith with the right to become God’s children and says they are born of God. That does not settle a forecast of spiritual birth.",
+        "alt_text": "Royal hope and birth need a bridge The psalm’s name and worldwide blessing support a wider royal hope. John links faith with the right to become God’s children and says they are born of God. That does not settle a forecast of spiritual birth."
+      }
+    ]
+  }
+}

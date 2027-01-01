@@ -1,0 +1,48 @@
+{
+   "caption" : "Psalm 69’s struck sufferer is compared with Jesus accepting his Father’s cup. The Christian suffering pattern is coherent, but the cited verses do not establish a specific advance forecast.",
+   "claim_id" : "prophecy-126",
+   "editorial_status" : "ready_to_publish",
+   "hashtags" : [
+      "#Bible",
+      "#Jesus",
+      "#Prophecy",
+      "#Christianity",
+      "#NonProphet"
+   ],
+   "schema_version" : 1,
+   "slides" : [
+      {
+         "alt_text" : "Editorial slide: Did Psalm 69 predict Jesus’s suffering? The psalm condemns enemies who persecute someone God has already struck. Jesus accepts the cup his Father has given him.",
+         "body" : "The psalm condemns enemies who persecute someone God has already struck. Jesus accepts the cup his Father has given him.",
+         "heading" : "Did Psalm 69 predict Jesus’s suffering?",
+         "type" : "editorial"
+      },
+      {
+         "alt_text" : "The BSB text of Ps 69:26: For they persecute the one You struck and recount the pain of those You wounded.",
+         "body" : "For they persecute the one You struck and recount the pain of those You wounded.",
+         "heading" : "Ps 69:26",
+         "type" : "scripture"
+      },
+      {
+         "alt_text" : "The claimed New Testament fulfilment in Jn 18:11, BSB: “Put your sword back in its sheath!” Jesus said to Peter. “Shall I not drink the cup the Father has given Me?”",
+         "body" : "“Put your sword back in its sheath!” Jesus said to Peter. “Shall I not drink the cup the Father has given Me?”",
+         "heading" : "Claimed fulfilment · Jn 18:11",
+         "type" : "scripture"
+      },
+      {
+         "alt_text" : "Editorial slide: Christians connect suffering and God’s purpose Gill reads the sufferer as the Messiah. The Father-given cup and Isaiah’s suffering language support a wider Christian pattern.",
+         "body" : "Gill reads the sufferer as the Messiah. The Father-given cup and Isaiah’s suffering language support a wider Christian pattern.",
+         "heading" : "Christians connect suffering and God’s purpose",
+         "type" : "editorial"
+      },
+      {
+         "alt_text" : "Editorial slide: The connection requires interpretation The psalm speaks of a struck person and wounded people. John’s cup fits the suffering pattern without quoting this verse. The comparison does not show that this particular ordeal was forecast in advance.",
+         "body" : "The psalm speaks of a struck person and wounded people. John’s cup fits the suffering pattern without quoting this verse. The comparison does not show that this particular ordeal was forecast in advance.",
+         "heading" : "The connection requires interpretation",
+         "type" : "editorial"
+      }
+   ],
+   "source_url" : "https://nonprophet.app/claims/prophecy-126/",
+   "title" : "The sufferer God struck",
+   "verdict_category" : "plausible_typology_not_prediction"
+}
